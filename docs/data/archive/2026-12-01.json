@@ -1,7 +1,505 @@
 {
-  "updated_at": "2026-12-01T12:59:13+09:00",
-  "count": 91,
+  "updated_at": "2026-12-01T13:01:22+09:00",
+  "count": 109,
   "items": [
+    {
+      "id": "140120261201589812",
+      "time": "2026-12-01T13:00:00+09:00",
+      "code": "147A",
+      "company": "Ｇ－ソラコム",
+      "title": "IRに関するよくあるご質問とご回答（通期業績予想の修正と下期の見通しについて）",
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120261201589812.pdf",
+      "xbrl_url": "",
+      "exchange": "東証",
+      "markets": "",
+      "source": "scraper",
+      "category": "業績修正",
+      "score": 84,
+      "impact": "high",
+      "direction": "unknown",
+      "urgent": true,
+      "confidence": 83,
+      "is_correction": false,
+      "tags": [],
+      "reasons": [
+        "業績予想の修正"
+      ],
+      "summary": "業績予想の修正。上下いずれかを本文で要確認。",
+      "analyzed_by": "rules",
+      "analyzed_at": "2026-12-01T13:01:09+09:00"
+    },
+    {
+      "id": "140120261201589478",
+      "time": "2026-12-01T13:00:00+09:00",
+      "code": "1480",
+      "company": "ＮＦ企業価値",
+      "title": "NEXT FUNDS 野村企業価値分配指数連動型上場投信 決算短信",
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120261201589478.pdf",
+      "xbrl_url": "",
+      "exchange": "東証",
+      "markets": "",
+      "source": "scraper",
+      "category": "決算",
+      "score": 53,
+      "impact": "medium",
+      "direction": "neutral",
+      "urgent": false,
+      "confidence": 65,
+      "is_correction": false,
+      "tags": [],
+      "reasons": [
+        "決算短信"
+      ],
+      "summary": "決算発表。コンセンサス比で方向が決まる(本文要確認)。",
+      "analyzed_by": "rules",
+      "analyzed_at": "2026-12-01T13:01:09+09:00"
+    },
+    {
+      "id": "140120261201589678",
+      "time": "2026-12-01T13:00:00+09:00",
+      "code": "1951",
+      "company": "エクシオグループ",
+      "title": "自己株式の取得状況に関するお知らせ",
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120261201589678.pdf",
+      "xbrl_url": "",
+      "exchange": "東証",
+      "markets": "",
+      "source": "scraper",
+      "category": "自社株買い",
+      "score": 53,
+      "impact": "medium",
+      "direction": "positive",
+      "urgent": false,
+      "confidence": 51,
+      "is_correction": true,
+      "tags": [
+        "自己株式の取得"
+      ],
+      "reasons": [
+        "自己株式の取得",
+        "減衰:状況に関するお知らせ"
+      ],
+      "summary": "自己株式取得は需給改善・株主還元でポジティブ。",
+      "analyzed_by": "rules",
+      "analyzed_at": "2026-12-01T13:01:09+09:00"
+    },
+    {
+      "id": "140120261126586842",
+      "time": "2026-12-01T13:00:00+09:00",
+      "code": "1952",
+      "company": "新日空調",
+      "title": "自己株式の取得状況に関するお知らせ",
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120261126586842.pdf",
+      "xbrl_url": "",
+      "exchange": "東証",
+      "markets": "",
+      "source": "scraper",
+      "category": "自社株買い",
+      "score": 53,
+      "impact": "medium",
+      "direction": "positive",
+      "urgent": false,
+      "confidence": 51,
+      "is_correction": true,
+      "tags": [
+        "自己株式の取得"
+      ],
+      "reasons": [
+        "自己株式の取得",
+        "減衰:状況に関するお知らせ"
+      ],
+      "summary": "自己株式取得は需給改善・株主還元でポジティブ。",
+      "analyzed_by": "rules",
+      "analyzed_at": "2026-12-01T13:01:09+09:00"
+    },
+    {
+      "id": "140120261201589475",
+      "time": "2026-12-01T13:00:00+09:00",
+      "code": "2251",
+      "company": "ＪＧＢダブルインバ",
+      "title": "NEXT FUNDS JPX国債先物ダブルインバース指数連動型上場投信 決算短信",
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120261201589475.pdf",
+      "xbrl_url": "",
+      "exchange": "東証",
+      "markets": "",
+      "source": "scraper",
+      "category": "決算",
+      "score": 53,
+      "impact": "medium",
+      "direction": "neutral",
+      "urgent": false,
+      "confidence": 65,
+      "is_correction": false,
+      "tags": [],
+      "reasons": [
+        "決算短信"
+      ],
+      "summary": "決算発表。コンセンサス比で方向が決まる(本文要確認)。",
+      "analyzed_by": "rules",
+      "analyzed_at": "2026-12-01T13:01:09+09:00"
+    },
+    {
+      "id": "140120261201589482",
+      "time": "2026-12-01T13:00:00+09:00",
+      "code": "2518",
+      "company": "ＮＦ日本株女性活躍",
+      "title": "NEXT FUNDS MSCI日本株女性活躍指数（セレクト）連動型上場投信 決算短信",
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120261201589482.pdf",
+      "xbrl_url": "",
+      "exchange": "東証",
+      "markets": "",
+      "source": "scraper",
+      "category": "決算",
+      "score": 53,
+      "impact": "medium",
+      "direction": "neutral",
+      "urgent": false,
+      "confidence": 65,
+      "is_correction": false,
+      "tags": [],
+      "reasons": [
+        "決算短信"
+      ],
+      "summary": "決算発表。コンセンサス比で方向が決まる(本文要確認)。",
+      "analyzed_by": "rules",
+      "analyzed_at": "2026-12-01T13:01:09+09:00"
+    },
+    {
+      "id": "140120261201589278",
+      "time": "2026-12-01T13:00:00+09:00",
+      "code": "286A",
+      "company": "Ｇ－ユカリア",
+      "title": "自己株式の取得状況に関するお知らせ",
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120261201589278.pdf",
+      "xbrl_url": "",
+      "exchange": "東証",
+      "markets": "",
+      "source": "scraper",
+      "category": "自社株買い",
+      "score": 53,
+      "impact": "medium",
+      "direction": "positive",
+      "urgent": false,
+      "confidence": 51,
+      "is_correction": true,
+      "tags": [
+        "自己株式の取得"
+      ],
+      "reasons": [
+        "自己株式の取得",
+        "減衰:状況に関するお知らせ"
+      ],
+      "summary": "自己株式取得は需給改善・株主還元でポジティブ。",
+      "analyzed_by": "rules",
+      "analyzed_at": "2026-12-01T13:01:09+09:00"
+    },
+    {
+      "id": "140120261201589729",
+      "time": "2026-12-01T13:00:00+09:00",
+      "code": "3083",
+      "company": "スターシーズ",
+      "title": "第三者割当により発行された第８回～第10回新株予約権（行使価額固定型）の 月間行使状況に関するお知らせ",
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120261201589729.pdf",
+      "xbrl_url": "",
+      "exchange": "東証",
+      "markets": "",
+      "source": "scraper",
+      "category": "増資・希薄化",
+      "score": 57,
+      "impact": "medium",
+      "direction": "negative",
+      "urgent": false,
+      "confidence": 54,
+      "is_correction": true,
+      "tags": [
+        "第三者割当",
+        "新株予約権"
+      ],
+      "reasons": [
+        "第三者割当",
+        "減衰:状況に関するお知らせ"
+      ],
+      "summary": "新株発行・希薄化は短期的に売られやすい。",
+      "analyzed_by": "rules",
+      "analyzed_at": "2026-12-01T13:01:09+09:00"
+    },
+    {
+      "id": "140120261126586878",
+      "time": "2026-12-01T13:00:00+09:00",
+      "code": "3710",
+      "company": "ジョルダン",
+      "title": "公認会計士等の異動に関するお知らせ",
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120261126586878.pdf",
+      "xbrl_url": "",
+      "exchange": "東証",
+      "markets": "",
+      "source": "scraper",
+      "category": "その他開示",
+      "score": 35,
+      "impact": "low",
+      "direction": "unknown",
+      "urgent": false,
+      "confidence": 40,
+      "is_correction": false,
+      "tags": [],
+      "reasons": [
+        "その他開示"
+      ],
+      "summary": "定例・補足的な開示。株価への影響は限定的とみられる。",
+      "analyzed_by": "rules",
+      "analyzed_at": "2026-12-01T13:01:09+09:00"
+    },
+    {
+      "id": "140120261201589766",
+      "time": "2026-12-01T13:00:00+09:00",
+      "code": "4375",
+      "company": "Ｇ－セーフィー",
+      "title": "経営体制強化にむけた役員人事のお知らせ",
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120261201589766.pdf",
+      "xbrl_url": "",
+      "exchange": "東証",
+      "markets": "",
+      "source": "scraper",
+      "category": "その他開示",
+      "score": 17,
+      "impact": "low",
+      "direction": "unknown",
+      "urgent": false,
+      "confidence": 30,
+      "is_correction": true,
+      "tags": [],
+      "reasons": [
+        "減衰:人事"
+      ],
+      "summary": "定例・補足的な開示。株価への影響は限定的とみられる。",
+      "analyzed_by": "rules",
+      "analyzed_at": "2026-12-01T13:01:09+09:00"
+    },
+    {
+      "id": "140120261201589756",
+      "time": "2026-12-01T13:00:00+09:00",
+      "code": "7035",
+      "company": "ａｎｆａｃ",
+      "title": "支配株主等に関する事項について",
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120261201589756.pdf",
+      "xbrl_url": "",
+      "exchange": "東証",
+      "markets": "",
+      "source": "scraper",
+      "category": "その他開示",
+      "score": 0,
+      "impact": "low",
+      "direction": "unknown",
+      "urgent": false,
+      "confidence": 30,
+      "is_correction": true,
+      "tags": [],
+      "reasons": [
+        "減衰:支配株主等に関する事項"
+      ],
+      "summary": "定例・補足的な開示。株価への影響は限定的とみられる。",
+      "analyzed_by": "rules",
+      "analyzed_at": "2026-12-01T13:01:09+09:00"
+    },
+    {
+      "id": "140120261201589504",
+      "time": "2026-12-01T13:00:00+09:00",
+      "code": "7539",
+      "company": "アイナボＨＤ",
+      "title": "2026年９月期決算説明動画及び書き起こし資料公開に関するお知らせ",
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120261201589504.pdf",
+      "xbrl_url": "",
+      "exchange": "東証",
+      "markets": "",
+      "source": "scraper",
+      "category": "その他開示",
+      "score": 35,
+      "impact": "low",
+      "direction": "unknown",
+      "urgent": false,
+      "confidence": 40,
+      "is_correction": false,
+      "tags": [],
+      "reasons": [
+        "その他開示"
+      ],
+      "summary": "定例・補足的な開示。株価への影響は限定的とみられる。",
+      "analyzed_by": "rules",
+      "analyzed_at": "2026-12-01T13:01:09+09:00"
+    },
+    {
+      "id": "140120261201589580",
+      "time": "2026-12-01T13:00:00+09:00",
+      "code": "7628",
+      "company": "オーハシテクニカ",
+      "title": "自己株式の取得状況に関するお知らせ",
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120261201589580.pdf",
+      "xbrl_url": "",
+      "exchange": "東証",
+      "markets": "",
+      "source": "scraper",
+      "category": "自社株買い",
+      "score": 53,
+      "impact": "medium",
+      "direction": "positive",
+      "urgent": false,
+      "confidence": 51,
+      "is_correction": true,
+      "tags": [
+        "自己株式の取得"
+      ],
+      "reasons": [
+        "自己株式の取得",
+        "減衰:状況に関するお知らせ"
+      ],
+      "summary": "自己株式取得は需給改善・株主還元でポジティブ。",
+      "analyzed_by": "rules",
+      "analyzed_at": "2026-12-01T13:01:09+09:00"
+    },
+    {
+      "id": "140120261201589402",
+      "time": "2026-12-01T13:00:00+09:00",
+      "code": "7686",
+      "company": "ひとまいる",
+      "title": "第３回新株予約権（行使価額修正条項付）の月間行使状況に関するお知らせ",
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120261201589402.pdf",
+      "xbrl_url": "",
+      "exchange": "東証",
+      "markets": "",
+      "source": "scraper",
+      "category": "増資・希薄化",
+      "score": 57,
+      "impact": "medium",
+      "direction": "negative",
+      "urgent": false,
+      "confidence": 54,
+      "is_correction": true,
+      "tags": [
+        "新株予約権"
+      ],
+      "reasons": [
+        "行使価額修正",
+        "減衰:状況に関するお知らせ"
+      ],
+      "summary": "新株発行・希薄化は短期的に売られやすい。",
+      "analyzed_by": "rules",
+      "analyzed_at": "2026-12-01T13:01:09+09:00"
+    },
+    {
+      "id": "140120261126587009",
+      "time": "2026-12-01T13:00:00+09:00",
+      "code": "8032",
+      "company": "紙パル商",
+      "title": "自己株式の取得状況に関するお知らせ",
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120261126587009.pdf",
+      "xbrl_url": "",
+      "exchange": "東証",
+      "markets": "",
+      "source": "scraper",
+      "category": "自社株買い",
+      "score": 53,
+      "impact": "medium",
+      "direction": "positive",
+      "urgent": false,
+      "confidence": 51,
+      "is_correction": true,
+      "tags": [
+        "自己株式の取得"
+      ],
+      "reasons": [
+        "自己株式の取得",
+        "減衰:状況に関するお知らせ"
+      ],
+      "summary": "自己株式取得は需給改善・株主還元でポジティブ。",
+      "analyzed_by": "rules",
+      "analyzed_at": "2026-12-01T13:01:09+09:00"
+    },
+    {
+      "id": "140120261130589096",
+      "time": "2026-12-01T13:00:00+09:00",
+      "code": "8078",
+      "company": "阪和興",
+      "title": "自己株式の取得状況に関するお知らせ",
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120261130589096.pdf",
+      "xbrl_url": "",
+      "exchange": "東証",
+      "markets": "",
+      "source": "scraper",
+      "category": "自社株買い",
+      "score": 53,
+      "impact": "medium",
+      "direction": "positive",
+      "urgent": false,
+      "confidence": 51,
+      "is_correction": true,
+      "tags": [
+        "自己株式の取得"
+      ],
+      "reasons": [
+        "自己株式の取得",
+        "減衰:状況に関するお知らせ"
+      ],
+      "summary": "自己株式取得は需給改善・株主還元でポジティブ。",
+      "analyzed_by": "rules",
+      "analyzed_at": "2026-12-01T13:01:09+09:00"
+    },
+    {
+      "id": "140120261201589311",
+      "time": "2026-12-01T13:00:00+09:00",
+      "code": "9303",
+      "company": "住友倉",
+      "title": "自己株式の取得状況に関するお知らせ",
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120261201589311.pdf",
+      "xbrl_url": "",
+      "exchange": "東証",
+      "markets": "",
+      "source": "scraper",
+      "category": "自社株買い",
+      "score": 53,
+      "impact": "medium",
+      "direction": "positive",
+      "urgent": false,
+      "confidence": 51,
+      "is_correction": true,
+      "tags": [
+        "自己株式の取得"
+      ],
+      "reasons": [
+        "自己株式の取得",
+        "減衰:状況に関するお知らせ"
+      ],
+      "summary": "自己株式取得は需給改善・株主還元でポジティブ。",
+      "analyzed_by": "rules",
+      "analyzed_at": "2026-12-01T13:01:09+09:00"
+    },
+    {
+      "id": "140120261130588585",
+      "time": "2026-12-01T13:00:00+09:00",
+      "code": "9791",
+      "company": "ビケンテクノ",
+      "title": "株主優待制度の変更（拡充）に関するお知らせ",
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120261130588585.pdf",
+      "xbrl_url": "",
+      "exchange": "東証",
+      "markets": "",
+      "source": "scraper",
+      "category": "株主還元・優待",
+      "score": 58,
+      "impact": "medium",
+      "direction": "positive",
+      "urgent": false,
+      "confidence": 66,
+      "is_correction": false,
+      "tags": [
+        "株主優待"
+      ],
+      "reasons": [
+        "株主優待"
+      ],
+      "summary": "株主優待の新設・変更。個人投資家の関心材料。",
+      "analyzed_by": "rules",
+      "analyzed_at": "2026-12-01T13:01:09+09:00"
+    },
     {
       "id": "140120261201589747",
       "time": "2026-12-01T12:40:00+09:00",
@@ -25,7 +523,7 @@
       ],
       "summary": "ETF/ETNの定例開示。個別株の材料性は無い。",
       "analyzed_by": "rules",
-      "analyzed_at": "2026-12-01T12:58:59+09:00"
+      "analyzed_at": "2026-12-01T13:01:09+09:00"
     },
     {
       "id": "140120261201589722",
@@ -50,7 +548,7 @@
       ],
       "summary": "ETF/ETNの定例開示。個別株の材料性は無い。",
       "analyzed_by": "rules",
-      "analyzed_at": "2026-12-01T12:58:59+09:00"
+      "analyzed_at": "2026-12-01T13:01:09+09:00"
     },
     {
       "id": "140120261130589242",
@@ -77,7 +575,7 @@
       ],
       "summary": "受注・契約締結。規模次第で業績寄与。",
       "analyzed_by": "rules",
-      "analyzed_at": "2026-12-01T12:58:59+09:00"
+      "analyzed_at": "2026-12-01T13:01:09+09:00"
     },
     {
       "id": "140120261201589637",
@@ -105,7 +603,7 @@
       ],
       "summary": "自己株式取得は需給改善・株主還元でポジティブ。",
       "analyzed_by": "rules",
-      "analyzed_at": "2026-12-01T12:58:59+09:00"
+      "analyzed_at": "2026-12-01T13:01:09+09:00"
     },
     {
       "id": "140120261201589454",
@@ -133,7 +631,7 @@
       ],
       "summary": "自己株式取得は需給改善・株主還元でポジティブ。",
       "analyzed_by": "rules",
-      "analyzed_at": "2026-12-01T12:58:59+09:00"
+      "analyzed_at": "2026-12-01T13:01:09+09:00"
     },
     {
       "id": "140120261201589719",
@@ -158,7 +656,7 @@
       ],
       "summary": "ETF/ETNの定例開示。個別株の材料性は無い。",
       "analyzed_by": "rules",
-      "analyzed_at": "2026-12-01T12:58:59+09:00"
+      "analyzed_at": "2026-12-01T13:01:09+09:00"
     },
     {
       "id": "140120261201589713",
@@ -183,7 +681,7 @@
       ],
       "summary": "ETF/ETNの定例開示。個別株の材料性は無い。",
       "analyzed_by": "rules",
-      "analyzed_at": "2026-12-01T12:58:59+09:00"
+      "analyzed_at": "2026-12-01T13:01:09+09:00"
     },
     {
       "id": "140120261201589592",
@@ -211,7 +709,7 @@
       ],
       "summary": "自己株式取得は需給改善・株主還元でポジティブ。",
       "analyzed_by": "rules",
-      "analyzed_at": "2026-12-01T12:58:59+09:00"
+      "analyzed_at": "2026-12-01T13:01:09+09:00"
     },
     {
       "id": "140120261127587930",
@@ -236,7 +734,7 @@
       ],
       "summary": "定例・補足的な開示。株価への影響は限定的とみられる。",
       "analyzed_by": "rules",
-      "analyzed_at": "2026-12-01T12:58:59+09:00"
+      "analyzed_at": "2026-12-01T13:01:09+09:00"
     },
     {
       "id": "140120261201589529",
@@ -264,7 +762,7 @@
       ],
       "summary": "自己株式取得は需給改善・株主還元でポジティブ。",
       "analyzed_by": "rules",
-      "analyzed_at": "2026-12-01T12:58:59+09:00"
+      "analyzed_at": "2026-12-01T13:01:09+09:00"
     },
     {
       "id": "140120261201589578",
@@ -293,7 +791,7 @@
       ],
       "summary": "自己株式取得は需給改善・株主還元でポジティブ。",
       "analyzed_by": "rules",
-      "analyzed_at": "2026-12-01T12:58:59+09:00"
+      "analyzed_at": "2026-12-01T13:01:09+09:00"
     },
     {
       "id": "140120261201589684",
@@ -321,7 +819,7 @@
       ],
       "summary": "自己株式取得は需給改善・株主還元でポジティブ。",
       "analyzed_by": "rules",
-      "analyzed_at": "2026-12-01T12:58:59+09:00"
+      "analyzed_at": "2026-12-01T13:01:09+09:00"
     },
     {
       "id": "140120261201589711",
@@ -346,7 +844,7 @@
       ],
       "summary": "月次・速報。トレンド確認材料。",
       "analyzed_by": "rules",
-      "analyzed_at": "2026-12-01T12:58:59+09:00"
+      "analyzed_at": "2026-12-01T13:01:09+09:00"
     },
     {
       "id": "140120261201589514",
@@ -374,7 +872,7 @@
       ],
       "summary": "自己株式取得は需給改善・株主還元でポジティブ。",
       "analyzed_by": "rules",
-      "analyzed_at": "2026-12-01T12:58:59+09:00"
+      "analyzed_at": "2026-12-01T13:01:09+09:00"
     },
     {
       "id": "140120261201589523",
@@ -402,7 +900,7 @@
       ],
       "summary": "自己株式取得は需給改善・株主還元でポジティブ。",
       "analyzed_by": "rules",
-      "analyzed_at": "2026-12-01T12:58:59+09:00"
+      "analyzed_at": "2026-12-01T13:01:09+09:00"
     },
     {
       "id": "140120261201589676",
@@ -430,7 +928,7 @@
       ],
       "summary": "自己株式取得は需給改善・株主還元でポジティブ。",
       "analyzed_by": "rules",
-      "analyzed_at": "2026-12-01T12:58:59+09:00"
+      "analyzed_at": "2026-12-01T13:01:09+09:00"
     },
     {
       "id": "140120261201589506",
@@ -455,7 +953,7 @@
       ],
       "summary": "ETF/ETNの定例開示。個別株の材料性は無い。",
       "analyzed_by": "rules",
-      "analyzed_at": "2026-12-01T12:58:59+09:00"
+      "analyzed_at": "2026-12-01T13:01:09+09:00"
     },
     {
       "id": "140120261127587468",
@@ -481,7 +979,7 @@
       ],
       "summary": "上方修正(+12.0%)。業績予想の修正。上下いずれかを本文で要確認。",
       "analyzed_by": "rules+pdf",
-      "analyzed_at": "2026-12-01T12:58:59+09:00",
+      "analyzed_at": "2026-12-01T13:01:09+09:00",
       "content_analysis": {
         "direction": "positive",
         "score_bonus": 0,
@@ -515,7 +1013,7 @@
       ],
       "summary": "自己株式取得は需給改善・株主還元でポジティブ。",
       "analyzed_by": "rules",
-      "analyzed_at": "2026-12-01T12:58:59+09:00"
+      "analyzed_at": "2026-12-01T13:01:09+09:00"
     },
     {
       "id": "140120261127587516",
@@ -542,7 +1040,7 @@
       ],
       "summary": "株主優待の新設・変更。個人投資家の関心材料。",
       "analyzed_by": "rules",
-      "analyzed_at": "2026-12-01T12:58:59+09:00"
+      "analyzed_at": "2026-12-01T13:01:09+09:00"
     },
     {
       "id": "140120261201589639",
@@ -567,7 +1065,7 @@
       ],
       "summary": "定例・補足的な開示。株価への影響は限定的とみられる。",
       "analyzed_by": "rules",
-      "analyzed_at": "2026-12-01T12:58:59+09:00"
+      "analyzed_at": "2026-12-01T13:01:09+09:00"
     },
     {
       "id": "140120261201589323",
@@ -595,7 +1093,7 @@
       ],
       "summary": "自己株式取得は需給改善・株主還元でポジティブ。",
       "analyzed_by": "rules",
-      "analyzed_at": "2026-12-01T12:58:59+09:00"
+      "analyzed_at": "2026-12-01T13:01:09+09:00"
     },
     {
       "id": "140120261201589511",
@@ -624,7 +1122,7 @@
       ],
       "summary": "新株発行・希薄化は短期的に売られやすい。",
       "analyzed_by": "rules",
-      "analyzed_at": "2026-12-01T12:58:59+09:00"
+      "analyzed_at": "2026-12-01T13:01:09+09:00"
     },
     {
       "id": "140120261130589164",
@@ -652,7 +1150,7 @@
       ],
       "summary": "自己株式取得は需給改善・株主還元でポジティブ。",
       "analyzed_by": "rules",
-      "analyzed_at": "2026-12-01T12:58:59+09:00"
+      "analyzed_at": "2026-12-01T13:01:09+09:00"
     },
     {
       "id": "140120261201589615",
@@ -680,7 +1178,7 @@
       ],
       "summary": "新株発行・希薄化は短期的に売られやすい。",
       "analyzed_by": "rules",
-      "analyzed_at": "2026-12-01T12:58:59+09:00"
+      "analyzed_at": "2026-12-01T13:01:09+09:00"
     },
     {
       "id": "140120261201589552",
@@ -708,7 +1206,7 @@
       ],
       "summary": "自己株式取得は需給改善・株主還元でポジティブ。",
       "analyzed_by": "rules",
-      "analyzed_at": "2026-12-01T12:58:59+09:00"
+      "analyzed_at": "2026-12-01T13:01:09+09:00"
     },
     {
       "id": "140120261201589584",
@@ -736,7 +1234,7 @@
       ],
       "summary": "自己株式取得は需給改善・株主還元でポジティブ。",
       "analyzed_by": "rules",
-      "analyzed_at": "2026-12-01T12:58:59+09:00"
+      "analyzed_at": "2026-12-01T13:01:09+09:00"
     },
     {
       "id": "140120261117582291",
@@ -761,7 +1259,7 @@
       ],
       "summary": "定例・補足的な開示。株価への影響は限定的とみられる。",
       "analyzed_by": "rules",
-      "analyzed_at": "2026-12-01T12:58:59+09:00"
+      "analyzed_at": "2026-12-01T13:01:09+09:00"
     },
     {
       "id": "140120261201589282",
@@ -786,7 +1284,7 @@
       ],
       "summary": "定例・補足的な開示。株価への影響は限定的とみられる。",
       "analyzed_by": "rules",
-      "analyzed_at": "2026-12-01T12:58:59+09:00"
+      "analyzed_at": "2026-12-01T13:01:09+09:00"
     },
     {
       "id": "140120261201589491",
@@ -814,7 +1312,7 @@
       ],
       "summary": "自己株式取得は需給改善・株主還元でポジティブ。",
       "analyzed_by": "rules",
-      "analyzed_at": "2026-12-01T12:58:59+09:00"
+      "analyzed_at": "2026-12-01T13:01:09+09:00"
     },
     {
       "id": "140120261201589338",
@@ -842,7 +1340,7 @@
       ],
       "summary": "自己株式取得は需給改善・株主還元でポジティブ。",
       "analyzed_by": "rules",
-      "analyzed_at": "2026-12-01T12:58:59+09:00"
+      "analyzed_at": "2026-12-01T13:01:09+09:00"
     },
     {
       "id": "140120261201589271",
@@ -868,7 +1366,7 @@
       ],
       "summary": "M&A・経営統合。条件次第で株価インパクト大。",
       "analyzed_by": "rules",
-      "analyzed_at": "2026-12-01T12:58:59+09:00"
+      "analyzed_at": "2026-12-01T13:01:09+09:00"
     },
     {
       "id": "140120261130589103",
@@ -896,7 +1394,7 @@
       ],
       "summary": "自己株式取得は需給改善・株主還元でポジティブ。",
       "analyzed_by": "rules",
-      "analyzed_at": "2026-12-01T12:58:59+09:00"
+      "analyzed_at": "2026-12-01T13:01:09+09:00"
     },
     {
       "id": "140120261201589486",
@@ -925,7 +1423,7 @@
       ],
       "summary": "新株発行・希薄化は短期的に売られやすい。",
       "analyzed_by": "rules",
-      "analyzed_at": "2026-12-01T12:58:59+09:00"
+      "analyzed_at": "2026-12-01T13:01:09+09:00"
     },
     {
       "id": "140120261201589423",
@@ -953,7 +1451,7 @@
       ],
       "summary": "自己株式取得は需給改善・株主還元でポジティブ。",
       "analyzed_by": "rules",
-      "analyzed_at": "2026-12-01T12:58:59+09:00"
+      "analyzed_at": "2026-12-01T13:01:09+09:00"
     },
     {
       "id": "140120261201589582",
@@ -981,7 +1479,7 @@
       ],
       "summary": "自己株式取得は需給改善・株主還元でポジティブ。",
       "analyzed_by": "rules",
-      "analyzed_at": "2026-12-01T12:58:59+09:00"
+      "analyzed_at": "2026-12-01T13:01:09+09:00"
     },
     {
       "id": "140120261201589384",
@@ -1009,7 +1507,7 @@
       ],
       "summary": "自己株式取得は需給改善・株主還元でポジティブ。",
       "analyzed_by": "rules",
-      "analyzed_at": "2026-12-01T12:58:59+09:00"
+      "analyzed_at": "2026-12-01T13:01:09+09:00"
     },
     {
       "id": "140120261201589446",
@@ -1037,7 +1535,7 @@
       ],
       "summary": "自己株式取得は需給改善・株主還元でポジティブ。",
       "analyzed_by": "rules",
-      "analyzed_at": "2026-12-01T12:58:59+09:00"
+      "analyzed_at": "2026-12-01T13:01:09+09:00"
     },
     {
       "id": "140120261130588212",
@@ -1065,7 +1563,7 @@
       ],
       "summary": "自己株式取得は需給改善・株主還元でポジティブ。",
       "analyzed_by": "rules",
-      "analyzed_at": "2026-12-01T12:58:59+09:00"
+      "analyzed_at": "2026-12-01T13:01:09+09:00"
     },
     {
       "id": "140120261130588810",
@@ -1093,7 +1591,7 @@
       ],
       "summary": "自己株式取得は需給改善・株主還元でポジティブ。",
       "analyzed_by": "rules",
-      "analyzed_at": "2026-12-01T12:58:59+09:00"
+      "analyzed_at": "2026-12-01T13:01:09+09:00"
     },
     {
       "id": "140120261201589466",
@@ -1121,7 +1619,7 @@
       ],
       "summary": "自己株式取得は需給改善・株主還元でポジティブ。",
       "analyzed_by": "rules",
-      "analyzed_at": "2026-12-01T12:58:59+09:00"
+      "analyzed_at": "2026-12-01T13:01:09+09:00"
     },
     {
       "id": "140120261201589458",
@@ -1146,7 +1644,7 @@
       ],
       "summary": "主要株主・親会社の異動。支配構造の変化。",
       "analyzed_by": "rules",
-      "analyzed_at": "2026-12-01T12:58:59+09:00"
+      "analyzed_at": "2026-12-01T13:01:09+09:00"
     },
     {
       "id": "140120261130588316",
@@ -1174,7 +1672,7 @@
       ],
       "summary": "自己株式取得は需給改善・株主還元でポジティブ。",
       "analyzed_by": "rules",
-      "analyzed_at": "2026-12-01T12:58:59+09:00"
+      "analyzed_at": "2026-12-01T13:01:09+09:00"
     },
     {
       "id": "140120261201589312",
@@ -1202,7 +1700,7 @@
       ],
       "summary": "自己株式取得は需給改善・株主還元でポジティブ。",
       "analyzed_by": "rules",
-      "analyzed_at": "2026-12-01T12:58:59+09:00"
+      "analyzed_at": "2026-12-01T13:01:09+09:00"
     },
     {
       "id": "140120261201589304",
@@ -1230,7 +1728,7 @@
       ],
       "summary": "自己株式取得は需給改善・株主還元でポジティブ。",
       "analyzed_by": "rules",
-      "analyzed_at": "2026-12-01T12:58:59+09:00"
+      "analyzed_at": "2026-12-01T13:01:09+09:00"
     },
     {
       "id": "140120261201589462",
@@ -1255,7 +1753,7 @@
       ],
       "summary": "月次・速報。トレンド確認材料。",
       "analyzed_by": "rules",
-      "analyzed_at": "2026-12-01T12:58:59+09:00"
+      "analyzed_at": "2026-12-01T13:01:09+09:00"
     },
     {
       "id": "140120261201589327",
@@ -1280,7 +1778,7 @@
       ],
       "summary": "ETF/ETNの定例開示。個別株の材料性は無い。",
       "analyzed_by": "rules",
-      "analyzed_at": "2026-12-01T12:58:59+09:00"
+      "analyzed_at": "2026-12-01T13:01:09+09:00"
     },
     {
       "id": "140120261201589340",
@@ -1305,7 +1803,7 @@
       ],
       "summary": "ETF/ETNの定例開示。個別株の材料性は無い。",
       "analyzed_by": "rules",
-      "analyzed_at": "2026-12-01T12:58:59+09:00"
+      "analyzed_at": "2026-12-01T13:01:09+09:00"
     },
     {
       "id": "140120261130589163",
@@ -1333,7 +1831,7 @@
       ],
       "summary": "自己株式取得は需給改善・株主還元でポジティブ。",
       "analyzed_by": "rules",
-      "analyzed_at": "2026-12-01T12:58:59+09:00"
+      "analyzed_at": "2026-12-01T13:01:09+09:00"
     },
     {
       "id": "140120261201589398",
@@ -1358,7 +1856,7 @@
       ],
       "summary": "株式の売出し・分売は短期的な需給悪化要因。",
       "analyzed_by": "rules",
-      "analyzed_at": "2026-12-01T12:58:59+09:00"
+      "analyzed_at": "2026-12-01T13:01:09+09:00"
     },
     {
       "id": "140120261201589309",
@@ -1387,7 +1885,7 @@
       ],
       "summary": "新株発行・希薄化は短期的に売られやすい。",
       "analyzed_by": "rules",
-      "analyzed_at": "2026-12-01T12:58:59+09:00"
+      "analyzed_at": "2026-12-01T13:01:09+09:00"
     },
     {
       "id": "140120261201589391",
@@ -1415,7 +1913,7 @@
       ],
       "summary": "自己株式取得は需給改善・株主還元でポジティブ。",
       "analyzed_by": "rules",
-      "analyzed_at": "2026-12-01T12:58:59+09:00"
+      "analyzed_at": "2026-12-01T13:01:09+09:00"
     },
     {
       "id": "140120261201589334",
@@ -1443,7 +1941,7 @@
       ],
       "summary": "自己株式取得は需給改善・株主還元でポジティブ。",
       "analyzed_by": "rules",
-      "analyzed_at": "2026-12-01T12:58:59+09:00"
+      "analyzed_at": "2026-12-01T13:01:09+09:00"
     },
     {
       "id": "140120261201589370",
@@ -1468,7 +1966,7 @@
       ],
       "summary": "決算発表。コンセンサス比で方向が決まる(本文要確認)。",
       "analyzed_by": "rules",
-      "analyzed_at": "2026-12-01T12:58:59+09:00",
+      "analyzed_at": "2026-12-01T13:01:09+09:00",
       "earnings": {
         "period": "2026年10月期",
         "figures": [
@@ -1504,7 +2002,7 @@
       ],
       "summary": "決算発表。コンセンサス比で方向が決まる(本文要確認)。",
       "analyzed_by": "rules",
-      "analyzed_at": "2026-12-01T12:58:59+09:00",
+      "analyzed_at": "2026-12-01T13:01:09+09:00",
       "earnings": {
         "period": "2026年10月期",
         "figures": [
@@ -1543,7 +2041,7 @@
       ],
       "summary": "自己株式取得は需給改善・株主還元でポジティブ。",
       "analyzed_by": "rules",
-      "analyzed_at": "2026-12-01T12:58:59+09:00"
+      "analyzed_at": "2026-12-01T13:01:09+09:00"
     },
     {
       "id": "140120261130588584",
@@ -1571,7 +2069,7 @@
       ],
       "summary": "自己株式取得は需給改善・株主還元でポジティブ。",
       "analyzed_by": "rules",
-      "analyzed_at": "2026-12-01T12:58:59+09:00"
+      "analyzed_at": "2026-12-01T13:01:09+09:00"
     },
     {
       "id": "140120261201589291",
@@ -1596,7 +2094,7 @@
       ],
       "summary": "ETF/ETNの定例開示。個別株の材料性は無い。",
       "analyzed_by": "rules",
-      "analyzed_at": "2026-12-01T12:58:59+09:00"
+      "analyzed_at": "2026-12-01T13:01:09+09:00"
     },
     {
       "id": "140120261130589204",
@@ -1624,7 +2122,7 @@
       ],
       "summary": "自己株式取得は需給改善・株主還元でポジティブ。",
       "analyzed_by": "rules",
-      "analyzed_at": "2026-12-01T12:58:59+09:00"
+      "analyzed_at": "2026-12-01T13:01:09+09:00"
     },
     {
       "id": "140120261130588391",
@@ -1652,7 +2150,7 @@
       ],
       "summary": "自己株式取得は需給改善・株主還元でポジティブ。",
       "analyzed_by": "rules",
-      "analyzed_at": "2026-12-01T12:58:59+09:00"
+      "analyzed_at": "2026-12-01T13:01:09+09:00"
     },
     {
       "id": "140120261130588966",
@@ -1677,7 +2175,7 @@
       ],
       "summary": "定例・補足的な開示。株価への影響は限定的とみられる。",
       "analyzed_by": "rules",
-      "analyzed_at": "2026-12-01T12:58:59+09:00"
+      "analyzed_at": "2026-12-01T13:01:09+09:00"
     },
     {
       "id": "140120261201589345",
@@ -1705,7 +2203,7 @@
       ],
       "summary": "自己株式取得は需給改善・株主還元でポジティブ。",
       "analyzed_by": "rules",
-      "analyzed_at": "2026-12-01T12:58:59+09:00"
+      "analyzed_at": "2026-12-01T13:01:09+09:00"
     },
     {
       "id": "140120261130589025",
@@ -1733,7 +2231,7 @@
       ],
       "summary": "自己株式取得は需給改善・株主還元でポジティブ。",
       "analyzed_by": "rules",
-      "analyzed_at": "2026-12-01T12:58:59+09:00"
+      "analyzed_at": "2026-12-01T13:01:09+09:00"
     },
     {
       "id": "140120261201589339",
@@ -1761,7 +2259,7 @@
       ],
       "summary": "自己株式取得は需給改善・株主還元でポジティブ。",
       "analyzed_by": "rules",
-      "analyzed_at": "2026-12-01T12:58:59+09:00"
+      "analyzed_at": "2026-12-01T13:01:09+09:00"
     },
     {
       "id": "140120261201589360",
@@ -1789,7 +2287,7 @@
       ],
       "summary": "自己株式取得は需給改善・株主還元でポジティブ。",
       "analyzed_by": "rules",
-      "analyzed_at": "2026-12-01T12:58:59+09:00"
+      "analyzed_at": "2026-12-01T13:01:09+09:00"
     },
     {
       "id": "140120261201589408",
@@ -1814,7 +2312,7 @@
       ],
       "summary": "ガバナンス・IR方針系の定例開示。影響は限定的。",
       "analyzed_by": "rules",
-      "analyzed_at": "2026-12-01T12:58:59+09:00"
+      "analyzed_at": "2026-12-01T13:01:09+09:00"
     },
     {
       "id": "140120261201589285",
@@ -1842,7 +2340,7 @@
       ],
       "summary": "自己株式取得は需給改善・株主還元でポジティブ。",
       "analyzed_by": "rules",
-      "analyzed_at": "2026-12-01T12:58:59+09:00"
+      "analyzed_at": "2026-12-01T13:01:09+09:00"
     },
     {
       "id": "140120261130588899",
@@ -1867,7 +2365,7 @@
       ],
       "summary": "定例・補足的な開示。株価への影響は限定的とみられる。",
       "analyzed_by": "rules",
-      "analyzed_at": "2026-12-01T12:58:59+09:00"
+      "analyzed_at": "2026-12-01T13:01:09+09:00"
     },
     {
       "id": "140120261201589316",
@@ -1895,7 +2393,7 @@
       ],
       "summary": "自己株式取得は需給改善・株主還元でポジティブ。",
       "analyzed_by": "rules",
-      "analyzed_at": "2026-12-01T12:58:59+09:00"
+      "analyzed_at": "2026-12-01T13:01:09+09:00"
     },
     {
       "id": "140120261126586771",
@@ -1921,7 +2419,7 @@
       ],
       "summary": "希望退職・事業再編。短期はコスト、中期は収益改善期待も。",
       "analyzed_by": "rules",
-      "analyzed_at": "2026-12-01T12:58:59+09:00"
+      "analyzed_at": "2026-12-01T13:01:09+09:00"
     },
     {
       "id": "140120261201589294",
@@ -1946,7 +2444,7 @@
       ],
       "summary": "定例・補足的な開示。株価への影響は限定的とみられる。",
       "analyzed_by": "rules",
-      "analyzed_at": "2026-12-01T12:58:59+09:00"
+      "analyzed_at": "2026-12-01T13:01:09+09:00"
     },
     {
       "id": "140120261130589086",
@@ -1974,7 +2472,7 @@
       ],
       "summary": "自己株式取得は需給改善・株主還元でポジティブ。",
       "analyzed_by": "rules",
-      "analyzed_at": "2026-12-01T12:58:59+09:00"
+      "analyzed_at": "2026-12-01T13:01:09+09:00"
     },
     {
       "id": "140120261130589036",
@@ -1999,7 +2497,7 @@
       ],
       "summary": "定例・補足的な開示。株価への影響は限定的とみられる。",
       "analyzed_by": "rules",
-      "analyzed_at": "2026-12-01T12:58:59+09:00"
+      "analyzed_at": "2026-12-01T13:01:09+09:00"
     },
     {
       "id": "140120261130589065",
@@ -2024,7 +2522,7 @@
       ],
       "summary": "定例・補足的な開示。株価への影響は限定的とみられる。",
       "analyzed_by": "rules",
-      "analyzed_at": "2026-12-01T12:58:59+09:00"
+      "analyzed_at": "2026-12-01T13:01:09+09:00"
     },
     {
       "id": "140120261130589231",
@@ -2052,7 +2550,7 @@
       ],
       "summary": "自己株式取得は需給改善・株主還元でポジティブ。",
       "analyzed_by": "rules",
-      "analyzed_at": "2026-12-01T12:58:59+09:00"
+      "analyzed_at": "2026-12-01T13:01:09+09:00"
     },
     {
       "id": "140120261201589284",
@@ -2077,7 +2575,7 @@
       ],
       "summary": "定例・補足的な開示。株価への影響は限定的とみられる。",
       "analyzed_by": "rules",
-      "analyzed_at": "2026-12-01T12:58:59+09:00"
+      "analyzed_at": "2026-12-01T13:01:09+09:00"
     },
     {
       "id": "140120261201589275",
@@ -2105,7 +2603,7 @@
       ],
       "summary": "自己株式取得は需給改善・株主還元でポジティブ。",
       "analyzed_by": "rules",
-      "analyzed_at": "2026-12-01T12:58:59+09:00"
+      "analyzed_at": "2026-12-01T13:01:09+09:00"
     },
     {
       "id": "140120261130589181",
@@ -2133,7 +2631,7 @@
       ],
       "summary": "自己株式取得は需給改善・株主還元でポジティブ。",
       "analyzed_by": "rules",
-      "analyzed_at": "2026-12-01T12:58:59+09:00"
+      "analyzed_at": "2026-12-01T13:01:09+09:00"
     },
     {
       "id": "140120261130589061",
@@ -2161,7 +2659,7 @@
       ],
       "summary": "新株発行・希薄化は短期的に売られやすい。",
       "analyzed_by": "rules",
-      "analyzed_at": "2026-12-01T12:58:59+09:00"
+      "analyzed_at": "2026-12-01T13:01:09+09:00"
     },
     {
       "id": "140120261201589277",
@@ -2186,7 +2684,7 @@
       ],
       "summary": "ETF/ETNの定例開示。個別株の材料性は無い。",
       "analyzed_by": "rules",
-      "analyzed_at": "2026-12-01T12:58:59+09:00"
+      "analyzed_at": "2026-12-01T13:01:09+09:00"
     },
     {
       "id": "140120261201589279",
@@ -2211,7 +2709,7 @@
       ],
       "summary": "ETF/ETNの定例開示。個別株の材料性は無い。",
       "analyzed_by": "rules",
-      "analyzed_at": "2026-12-01T12:58:59+09:00"
+      "analyzed_at": "2026-12-01T13:01:09+09:00"
     },
     {
       "id": "140120261130588792",
@@ -2236,7 +2734,7 @@
       ],
       "summary": "M&A・経営統合。条件次第で株価インパクト大。",
       "analyzed_by": "rules",
-      "analyzed_at": "2026-12-01T12:58:59+09:00"
+      "analyzed_at": "2026-12-01T13:01:09+09:00"
     },
     {
       "id": "140120261130589253",
@@ -2261,7 +2759,7 @@
       ],
       "summary": "定例・補足的な開示。株価への影響は限定的とみられる。",
       "analyzed_by": "rules",
-      "analyzed_at": "2026-12-01T12:58:59+09:00"
+      "analyzed_at": "2026-12-01T13:01:09+09:00"
     },
     {
       "id": "140120261130589145",
@@ -2286,7 +2784,7 @@
       ],
       "summary": "M&A・経営統合。条件次第で株価インパクト大。",
       "analyzed_by": "rules",
-      "analyzed_at": "2026-12-01T12:58:59+09:00"
+      "analyzed_at": "2026-12-01T13:01:09+09:00"
     },
     {
       "id": "140120261130589224",
@@ -2315,7 +2813,7 @@
       ],
       "summary": "新株発行・希薄化は短期的に売られやすい。",
       "analyzed_by": "rules",
-      "analyzed_at": "2026-12-01T12:58:59+09:00"
+      "analyzed_at": "2026-12-01T13:01:09+09:00"
     },
     {
       "id": "140120261130589168",
@@ -2343,7 +2841,7 @@
       ],
       "summary": "自己株式取得は需給改善・株主還元でポジティブ。",
       "analyzed_by": "rules",
-      "analyzed_at": "2026-12-01T12:58:59+09:00"
+      "analyzed_at": "2026-12-01T13:01:09+09:00"
     },
     {
       "id": "140120261130588386",
@@ -2368,7 +2866,7 @@
       ],
       "summary": "定例・補足的な開示。株価への影響は限定的とみられる。",
       "analyzed_by": "rules",
-      "analyzed_at": "2026-12-01T12:58:59+09:00"
+      "analyzed_at": "2026-12-01T13:01:09+09:00"
     },
     {
       "id": "140120261130589057",
@@ -2396,7 +2894,7 @@
       ],
       "summary": "自己株式取得は需給改善・株主還元でポジティブ。",
       "analyzed_by": "rules",
-      "analyzed_at": "2026-12-01T12:58:59+09:00"
+      "analyzed_at": "2026-12-01T13:01:09+09:00"
     },
     {
       "id": "140120261130588835",
@@ -2421,7 +2919,7 @@
       ],
       "summary": "定例・補足的な開示。株価への影響は限定的とみられる。",
       "analyzed_by": "rules",
-      "analyzed_at": "2026-12-01T12:58:59+09:00"
+      "analyzed_at": "2026-12-01T13:01:09+09:00"
     },
     {
       "id": "9753869c8d441b89",

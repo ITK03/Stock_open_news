@@ -1,7 +1,97 @@
 {
-  "updated_at": "2026-12-10T11:29:42+09:00",
-  "count": 17,
+  "updated_at": "2026-12-10T11:31:38+09:00",
+  "count": 20,
   "items": [
+    {
+      "id": "140120261210594288",
+      "time": "2026-12-10T11:30:00+09:00",
+      "code": "20704",
+      "company": "Ｎ－三菱ＵＦＪ証ＨＤ",
+      "title": "上場ETN（発行者：三菱UFJ証券ホールディングス株式会社）に関する日々の開示事項",
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120261210594288.pdf",
+      "xbrl_url": "",
+      "exchange": "東証",
+      "markets": "",
+      "source": "scraper",
+      "category": "ETF・定例",
+      "score": 7,
+      "impact": "low",
+      "direction": "neutral",
+      "urgent": false,
+      "confidence": 65,
+      "is_correction": false,
+      "tags": [],
+      "reasons": [
+        "日々の開示事項"
+      ],
+      "summary": "ETF/ETNの定例開示。個別株の材料性は無い。",
+      "analyzed_by": "rules",
+      "analyzed_at": "2026-12-10T11:31:32+09:00"
+    },
+    {
+      "id": "140120261209594075",
+      "time": "2026-12-10T11:30:00+09:00",
+      "code": "3953",
+      "company": "大村紙業",
+      "title": "配当予想の修正（記念配当）に関するお知らせ",
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120261209594075.pdf",
+      "xbrl_url": "https://www.release.tdnet.info/inbs/091220261209594075.zip",
+      "exchange": "東証",
+      "markets": "",
+      "source": "scraper",
+      "category": "配当",
+      "score": 84,
+      "impact": "high",
+      "direction": "positive",
+      "urgent": true,
+      "confidence": 88,
+      "is_correction": false,
+      "tags": [],
+      "reasons": [
+        "配当予想の修正",
+        "本文:増配"
+      ],
+      "summary": "増配。配当予想の修正。増減を本文で要確認。",
+      "analyzed_by": "rules+pdf",
+      "analyzed_at": "2026-12-10T11:31:32+09:00",
+      "content_analysis": {
+        "direction": "positive",
+        "score_bonus": 4,
+        "note": "増配",
+        "confidence": 88,
+        "source": "pdf"
+      }
+    },
+    {
+      "id": "140120261210594359",
+      "time": "2026-12-10T11:30:00+09:00",
+      "code": "4582",
+      "company": "Ｇ－シンバイオ製薬",
+      "title": "第三者割当により発行された第70回新株予約権（行使価額修正条項付）の行使完了及び月間行使状況に関するお知らせ",
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120261210594359.pdf",
+      "xbrl_url": "",
+      "exchange": "東証",
+      "markets": "",
+      "source": "scraper",
+      "category": "増資・希薄化",
+      "score": 57,
+      "impact": "medium",
+      "direction": "negative",
+      "urgent": false,
+      "confidence": 54,
+      "is_correction": true,
+      "tags": [
+        "第三者割当",
+        "新株予約権"
+      ],
+      "reasons": [
+        "第三者割当",
+        "減衰:状況に関するお知らせ"
+      ],
+      "summary": "新株発行・希薄化は短期的に売られやすい。",
+      "analyzed_by": "rules",
+      "analyzed_at": "2026-12-10T11:31:32+09:00"
+    },
     {
       "id": "140120261210594335",
       "time": "2026-12-10T11:10:00+09:00",
@@ -25,7 +115,7 @@
       ],
       "summary": "定例・補足的な開示。株価への影響は限定的とみられる。",
       "analyzed_by": "rules",
-      "analyzed_at": "2026-12-10T11:29:36+09:00"
+      "analyzed_at": "2026-12-10T11:31:32+09:00"
     },
     {
       "id": "140120261210594246",
@@ -50,7 +140,7 @@
       ],
       "summary": "ETF/ETNの定例開示。個別株の材料性は無い。",
       "analyzed_by": "rules",
-      "analyzed_at": "2026-12-10T11:29:36+09:00"
+      "analyzed_at": "2026-12-10T11:31:32+09:00"
     },
     {
       "id": "140120261210594205",
@@ -78,7 +168,7 @@
       ],
       "summary": "自己株式取得は需給改善・株主還元でポジティブ。",
       "analyzed_by": "rules",
-      "analyzed_at": "2026-12-10T11:29:36+09:00"
+      "analyzed_at": "2026-12-10T11:31:32+09:00"
     },
     {
       "id": "140120261210594223",
@@ -103,7 +193,7 @@
       ],
       "summary": "ETF/ETNの定例開示。個別株の材料性は無い。",
       "analyzed_by": "rules",
-      "analyzed_at": "2026-12-10T11:29:36+09:00"
+      "analyzed_at": "2026-12-10T11:31:32+09:00"
     },
     {
       "id": "140120261210594195",
@@ -128,7 +218,7 @@
       ],
       "summary": "定例・補足的な開示。株価への影響は限定的とみられる。",
       "analyzed_by": "rules",
-      "analyzed_at": "2026-12-10T11:29:36+09:00"
+      "analyzed_at": "2026-12-10T11:31:32+09:00"
     },
     {
       "id": "140120261209593644",
@@ -153,7 +243,7 @@
       ],
       "summary": "定例・補足的な開示。株価への影響は限定的とみられる。",
       "analyzed_by": "rules",
-      "analyzed_at": "2026-12-10T11:29:36+09:00"
+      "analyzed_at": "2026-12-10T11:31:32+09:00"
     },
     {
       "id": "140120261210594174",
@@ -178,7 +268,7 @@
       ],
       "summary": "ETF/ETNの定例開示。個別株の材料性は無い。",
       "analyzed_by": "rules",
-      "analyzed_at": "2026-12-10T11:29:36+09:00"
+      "analyzed_at": "2026-12-10T11:31:32+09:00"
     },
     {
       "id": "140120261210594172",
@@ -203,7 +293,7 @@
       ],
       "summary": "非上場親会社の決算情報。株価影響は限定的。",
       "analyzed_by": "rules",
-      "analyzed_at": "2026-12-10T11:29:36+09:00"
+      "analyzed_at": "2026-12-10T11:31:32+09:00"
     },
     {
       "id": "140120261209594126",
@@ -228,7 +318,7 @@
       ],
       "summary": "定例・補足的な開示。株価への影響は限定的とみられる。",
       "analyzed_by": "rules",
-      "analyzed_at": "2026-12-10T11:29:36+09:00"
+      "analyzed_at": "2026-12-10T11:31:32+09:00"
     },
     {
       "id": "140120261209593885",
@@ -253,7 +343,7 @@
       ],
       "summary": "定例・補足的な開示。株価への影響は限定的とみられる。",
       "analyzed_by": "rules",
-      "analyzed_at": "2026-12-10T11:29:36+09:00"
+      "analyzed_at": "2026-12-10T11:31:32+09:00"
     },
     {
       "id": "140120261209593733",
@@ -278,7 +368,7 @@
       ],
       "summary": "定例・補足的な開示。株価への影響は限定的とみられる。",
       "analyzed_by": "rules",
-      "analyzed_at": "2026-12-10T11:29:36+09:00"
+      "analyzed_at": "2026-12-10T11:31:32+09:00"
     },
     {
       "id": "140120261209594035",
@@ -304,7 +394,7 @@
       ],
       "summary": "前年比+1.6%。月次・速報。トレンド確認材料。",
       "analyzed_by": "rules+pdf",
-      "analyzed_at": "2026-12-10T11:29:36+09:00",
+      "analyzed_at": "2026-12-10T11:31:32+09:00",
       "content_analysis": {
         "direction": "positive",
         "score_bonus": 0,
@@ -338,7 +428,7 @@
       ],
       "summary": "前年比+1.6%。月次・速報。トレンド確認材料。",
       "analyzed_by": "rules+pdf",
-      "analyzed_at": "2026-12-10T11:29:36+09:00",
+      "analyzed_at": "2026-12-10T11:31:32+09:00",
       "content_analysis": {
         "direction": "positive",
         "score_bonus": 0,
@@ -370,7 +460,7 @@
       ],
       "summary": "ETF/ETNの定例開示。個別株の材料性は無い。",
       "analyzed_by": "rules",
-      "analyzed_at": "2026-12-10T11:29:36+09:00"
+      "analyzed_at": "2026-12-10T11:31:32+09:00"
     },
     {
       "id": "140120261210594167",
@@ -395,7 +485,7 @@
       ],
       "summary": "ETF/ETNの定例開示。個別株の材料性は無い。",
       "analyzed_by": "rules",
-      "analyzed_at": "2026-12-10T11:29:36+09:00"
+      "analyzed_at": "2026-12-10T11:31:32+09:00"
     },
     {
       "id": "9753869c8d441b89",

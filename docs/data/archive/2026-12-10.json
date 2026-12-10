@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10T14:49:36+09:00",
+  "updated_at": "2026-12-10T14:52:18+09:00",
   "count": 51,
   "items": [
     {
@@ -8,11 +8,10 @@
       "code": "13054",
       "company": "Ｅ－ダイワＥＴＦ",
       "title": "上場ETF（管理会社：大和アセットマネジメント）に関する日々の開示事項",
-      "pdf_url": "https://www.release.tdnet.info/inbs/140120261210594553.pdf",
-      "xbrl_url": "",
+      "pdf_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261210594553.pdf",
       "exchange": "東証",
       "markets": "",
-      "source": "scraper",
+      "source": "yanoshin",
       "category": "ETF・定例",
       "score": 7,
       "impact": "low",
@@ -26,7 +25,7 @@
       ],
       "summary": "ETF/ETNの定例開示。個別株の材料性は無い。",
       "analyzed_by": "rules",
-      "analyzed_at": "2026-12-10T14:49:22+09:00"
+      "analyzed_at": "2026-12-10T14:52:07+09:00"
     },
     {
       "id": "140120261210594567",
@@ -34,11 +33,10 @@
       "code": "3512",
       "company": "日フエルト",
       "title": "自己株式の取得状況及び取得終了に関するお知らせ",
-      "pdf_url": "https://www.release.tdnet.info/inbs/140120261210594567.pdf",
-      "xbrl_url": "",
+      "pdf_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261210594567.pdf",
       "exchange": "東証",
       "markets": "",
-      "source": "scraper",
+      "source": "yanoshin",
       "category": "自社株買い",
       "score": 51,
       "impact": "medium",
@@ -55,7 +53,7 @@
       ],
       "summary": "自己株式取得は需給改善・株主還元でポジティブ。",
       "analyzed_by": "rules",
-      "analyzed_at": "2026-12-10T14:49:22+09:00"
+      "analyzed_at": "2026-12-10T14:52:07+09:00"
     },
     {
       "id": "140120261209594105",
@@ -63,11 +61,10 @@
       "code": "3750",
       "company": "ＡＤＲバイオメディカ",
       "title": "第三者割当による新株式の発行（現物出資（デット・エクイティ・スワップ））に関するお知らせ",
-      "pdf_url": "https://www.release.tdnet.info/inbs/140120261209594105.pdf",
-      "xbrl_url": "",
+      "pdf_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261209594105.pdf",
       "exchange": "東証",
       "markets": "",
-      "source": "scraper",
+      "source": "yanoshin",
       "category": "増資・希薄化",
       "score": 85,
       "impact": "high",
@@ -83,7 +80,7 @@
       ],
       "summary": "新株発行・希薄化は短期的に売られやすい。",
       "analyzed_by": "rules",
-      "analyzed_at": "2026-12-10T14:49:22+09:00"
+      "analyzed_at": "2026-12-10T14:52:07+09:00"
     },
     {
       "id": "140120261209593928",
@@ -91,11 +88,10 @@
       "code": "4026",
       "company": "神島化学工業",
       "title": "2027年４月期 第２四半期（中間期）決算短信〔日本基準〕(非連結)",
-      "pdf_url": "https://www.release.tdnet.info/inbs/140120261209593928.pdf",
-      "xbrl_url": "https://www.release.tdnet.info/inbs/081220261209593928.zip",
+      "pdf_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261209593928.pdf",
       "exchange": "東証",
       "markets": "",
-      "source": "scraper",
+      "source": "yanoshin",
       "category": "決算",
       "score": 53,
       "impact": "medium",
@@ -109,7 +105,7 @@
       ],
       "summary": "決算発表。コンセンサス比で方向が決まる(本文要確認)。",
       "analyzed_by": "rules",
-      "analyzed_at": "2026-12-10T14:49:22+09:00",
+      "analyzed_at": "2026-12-10T14:52:07+09:00",
       "earnings": {
         "period": "2027年４月期\n第２四半期",
         "figures": [
@@ -131,11 +127,10 @@
       "code": "4026",
       "company": "神島化学工業",
       "title": "通期業績予想の修正、剰余金の配当（中間配当）の決定および期末配当予想の修正に関するお知らせ",
-      "pdf_url": "https://www.release.tdnet.info/inbs/140120261209593931.pdf",
-      "xbrl_url": "",
+      "pdf_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261209593931.pdf",
       "exchange": "東証",
       "markets": "",
-      "source": "scraper",
+      "source": "yanoshin",
       "category": "業績修正",
       "score": 96,
       "impact": "high",
@@ -150,7 +145,7 @@
       ],
       "summary": "上方修正(+613.0%)。業績予想の修正。上下いずれかを本文で要確認。",
       "analyzed_by": "rules+pdf",
-      "analyzed_at": "2026-12-10T14:49:22+09:00",
+      "analyzed_at": "2026-12-10T14:52:07+09:00",
       "content_analysis": {
         "direction": "positive",
         "score_bonus": 12,
@@ -182,7 +177,7 @@
       ],
       "summary": "決算発表。コンセンサス比で方向が決まる(本文要確認)。",
       "analyzed_by": "rules",
-      "analyzed_at": "2026-12-10T14:49:22+09:00",
+      "analyzed_at": "2026-12-10T14:52:07+09:00",
       "earnings": {
         "period": "2027年1月期第3四半期",
         "figures": [
@@ -218,7 +213,7 @@
       ],
       "summary": "決算発表。コンセンサス比で方向が決まる(本文要確認)。",
       "analyzed_by": "rules",
-      "analyzed_at": "2026-12-10T14:49:22+09:00"
+      "analyzed_at": "2026-12-10T14:52:07+09:00"
     },
     {
       "id": "140120261210594294",
@@ -246,7 +241,7 @@
       ],
       "summary": "自己株式取得は需給改善・株主還元でポジティブ。",
       "analyzed_by": "rules",
-      "analyzed_at": "2026-12-10T14:49:22+09:00"
+      "analyzed_at": "2026-12-10T14:52:07+09:00"
     },
     {
       "id": "140120261209594150",
@@ -272,7 +267,7 @@
       ],
       "summary": "自己株式の処分。目的(提携/報酬等)を要確認。",
       "analyzed_by": "rules",
-      "analyzed_at": "2026-12-10T14:49:22+09:00"
+      "analyzed_at": "2026-12-10T14:52:07+09:00"
     },
     {
       "id": "140120261209594079",
@@ -297,7 +292,7 @@
       ],
       "summary": "決算発表。コンセンサス比で方向が決まる(本文要確認)。",
       "analyzed_by": "rules",
-      "analyzed_at": "2026-12-10T14:49:22+09:00",
+      "analyzed_at": "2026-12-10T14:52:07+09:00",
       "earnings": {
         "period": "2027年７月期  第１四半期",
         "figures": [
@@ -332,7 +327,7 @@
       ],
       "summary": "定例・補足的な開示。株価への影響は限定的とみられる。",
       "analyzed_by": "rules",
-      "analyzed_at": "2026-12-10T14:49:22+09:00"
+      "analyzed_at": "2026-12-10T14:52:07+09:00"
     },
     {
       "id": "140120261210594467",
@@ -357,7 +352,7 @@
       ],
       "summary": "定例・補足的な開示。株価への影響は限定的とみられる。",
       "analyzed_by": "rules",
-      "analyzed_at": "2026-12-10T14:49:22+09:00"
+      "analyzed_at": "2026-12-10T14:52:07+09:00"
     },
     {
       "id": "140120261207592677",
@@ -385,7 +380,7 @@
       ],
       "summary": "自己株式取得は需給改善・株主還元でポジティブ。",
       "analyzed_by": "rules",
-      "analyzed_at": "2026-12-10T14:49:22+09:00"
+      "analyzed_at": "2026-12-10T14:52:07+09:00"
     },
     {
       "id": "140120261210594215",
@@ -410,7 +405,7 @@
       ],
       "summary": "月次・速報。トレンド確認材料。",
       "analyzed_by": "rules",
-      "analyzed_at": "2026-12-10T14:49:22+09:00"
+      "analyzed_at": "2026-12-10T14:52:07+09:00"
     },
     {
       "id": "140120261210594418",
@@ -435,7 +430,7 @@
       ],
       "summary": "ETF/ETNの定例開示。個別株の材料性は無い。",
       "analyzed_by": "rules",
-      "analyzed_at": "2026-12-10T14:49:22+09:00"
+      "analyzed_at": "2026-12-10T14:52:07+09:00"
     },
     {
       "id": "140120261210594437",
@@ -460,7 +455,7 @@
       ],
       "summary": "ETF/ETNの定例開示。個別株の材料性は無い。",
       "analyzed_by": "rules",
-      "analyzed_at": "2026-12-10T14:49:22+09:00"
+      "analyzed_at": "2026-12-10T14:52:07+09:00"
     },
     {
       "id": "140120261210594436",
@@ -485,7 +480,7 @@
       ],
       "summary": "ETF/ETNの定例開示。個別株の材料性は無い。",
       "analyzed_by": "rules",
-      "analyzed_at": "2026-12-10T14:49:22+09:00"
+      "analyzed_at": "2026-12-10T14:52:07+09:00"
     },
     {
       "id": "140120261210594435",
@@ -510,7 +505,7 @@
       ],
       "summary": "ETF/ETNの定例開示。個別株の材料性は無い。",
       "analyzed_by": "rules",
-      "analyzed_at": "2026-12-10T14:49:22+09:00"
+      "analyzed_at": "2026-12-10T14:52:07+09:00"
     },
     {
       "id": "140120261129588183",
@@ -535,7 +530,7 @@
       ],
       "summary": "決算発表。コンセンサス比で方向が決まる(本文要確認)。",
       "analyzed_by": "rules",
-      "analyzed_at": "2026-12-10T14:49:22+09:00",
+      "analyzed_at": "2026-12-10T14:52:07+09:00",
       "earnings": {
         "period": "2027年７月期\n第１四半期",
         "figures": [
@@ -571,7 +566,7 @@
       ],
       "summary": "決算発表。コンセンサス比で方向が決まる(本文要確認)。",
       "analyzed_by": "rules",
-      "analyzed_at": "2026-12-10T14:49:22+09:00",
+      "analyzed_at": "2026-12-10T14:52:07+09:00",
       "earnings": {
         "period": "2027年7月期 第１四半期",
         "figures": [],
@@ -601,7 +596,7 @@
       ],
       "summary": "営業増益(+41.5%)。決算発表。コンセンサス比で方向が決まる(本文要確認)。",
       "analyzed_by": "rules",
-      "analyzed_at": "2026-12-10T14:49:22+09:00",
+      "analyzed_at": "2026-12-10T14:52:07+09:00",
       "earnings": {
         "period": null,
         "figures": [
@@ -652,7 +647,7 @@
       ],
       "summary": "決算発表。コンセンサス比で方向が決まる(本文要確認)。",
       "analyzed_by": "rules",
-      "analyzed_at": "2026-12-10T14:49:22+09:00",
+      "analyzed_at": "2026-12-10T14:52:07+09:00",
       "earnings": {
         "period": "2027年1月期",
         "figures": [
@@ -687,7 +682,7 @@
       ],
       "summary": "定例・補足的な開示。株価への影響は限定的とみられる。",
       "analyzed_by": "rules",
-      "analyzed_at": "2026-12-10T14:49:22+09:00"
+      "analyzed_at": "2026-12-10T14:52:07+09:00"
     },
     {
       "id": "140120261209593611",
@@ -712,7 +707,7 @@
       ],
       "summary": "決算発表。コンセンサス比で方向が決まる(本文要確認)。",
       "analyzed_by": "rules",
-      "analyzed_at": "2026-12-10T14:49:22+09:00",
+      "analyzed_at": "2026-12-10T14:52:07+09:00",
       "earnings": {
         "period": "2026年10月期",
         "figures": [
@@ -753,7 +748,7 @@
       ],
       "summary": "業績予想の上方修正。想定比のサプライズ次第で買い材料。",
       "analyzed_by": "rules",
-      "analyzed_at": "2026-12-10T14:49:22+09:00"
+      "analyzed_at": "2026-12-10T14:52:07+09:00"
     },
     {
       "id": "140120261209594118",
@@ -779,7 +774,7 @@
       ],
       "summary": "営業増益(+98.4%)。決算発表。コンセンサス比で方向が決まる(本文要確認)。",
       "analyzed_by": "rules",
-      "analyzed_at": "2026-12-10T14:49:22+09:00",
+      "analyzed_at": "2026-12-10T14:52:07+09:00",
       "earnings": {
         "period": "2026年10月期",
         "figures": [
@@ -825,7 +820,7 @@
       ],
       "summary": "営業増益(+8%)。決算発表。コンセンサス比で方向が決まる(本文要確認)。",
       "analyzed_by": "rules",
-      "analyzed_at": "2026-12-10T14:49:22+09:00",
+      "analyzed_at": "2026-12-10T14:52:07+09:00",
       "earnings": {
         "period": null,
         "figures": [
@@ -866,7 +861,7 @@
       ],
       "summary": "定例・補足的な開示。株価への影響は限定的とみられる。",
       "analyzed_by": "rules",
-      "analyzed_at": "2026-12-10T14:49:22+09:00"
+      "analyzed_at": "2026-12-10T14:52:07+09:00"
     },
     {
       "id": "140120261207592571",
@@ -891,7 +886,7 @@
       ],
       "summary": "決算発表。コンセンサス比で方向が決まる(本文要確認)。",
       "analyzed_by": "rules",
-      "analyzed_at": "2026-12-10T14:49:22+09:00",
+      "analyzed_at": "2026-12-10T14:52:07+09:00",
       "earnings": {
         "period": "2027年７月期\n第１四半期",
         "figures": [
@@ -927,7 +922,7 @@
       ],
       "summary": "決算発表。コンセンサス比で方向が決まる(本文要確認)。",
       "analyzed_by": "rules",
-      "analyzed_at": "2026-12-10T14:49:22+09:00",
+      "analyzed_at": "2026-12-10T14:52:07+09:00",
       "earnings": {
         "period": "2027年７月期\n第１四半期",
         "figures": [],
@@ -957,7 +952,7 @@
       ],
       "summary": "月次・速報。トレンド確認材料。",
       "analyzed_by": "rules",
-      "analyzed_at": "2026-12-10T14:49:22+09:00"
+      "analyzed_at": "2026-12-10T14:52:07+09:00"
     },
     {
       "id": "140120261210594288",
@@ -982,7 +977,7 @@
       ],
       "summary": "ETF/ETNの定例開示。個別株の材料性は無い。",
       "analyzed_by": "rules",
-      "analyzed_at": "2026-12-10T14:49:22+09:00"
+      "analyzed_at": "2026-12-10T14:52:07+09:00"
     },
     {
       "id": "140120261209594075",
@@ -1008,7 +1003,7 @@
       ],
       "summary": "増配。配当予想の修正。増減を本文で要確認。",
       "analyzed_by": "rules+pdf",
-      "analyzed_at": "2026-12-10T14:49:22+09:00",
+      "analyzed_at": "2026-12-10T14:52:07+09:00",
       "content_analysis": {
         "direction": "positive",
         "score_bonus": 4,
@@ -1044,7 +1039,7 @@
       ],
       "summary": "新株発行・希薄化は短期的に売られやすい。",
       "analyzed_by": "rules",
-      "analyzed_at": "2026-12-10T14:49:22+09:00"
+      "analyzed_at": "2026-12-10T14:52:07+09:00"
     },
     {
       "id": "140120261210594335",
@@ -1069,7 +1064,7 @@
       ],
       "summary": "定例・補足的な開示。株価への影響は限定的とみられる。",
       "analyzed_by": "rules",
-      "analyzed_at": "2026-12-10T14:49:22+09:00"
+      "analyzed_at": "2026-12-10T14:52:07+09:00"
     },
     {
       "id": "140120261210594246",
@@ -1094,7 +1089,7 @@
       ],
       "summary": "ETF/ETNの定例開示。個別株の材料性は無い。",
       "analyzed_by": "rules",
-      "analyzed_at": "2026-12-10T14:49:22+09:00"
+      "analyzed_at": "2026-12-10T14:52:07+09:00"
     },
     {
       "id": "140120261210594205",
@@ -1122,7 +1117,7 @@
       ],
       "summary": "自己株式取得は需給改善・株主還元でポジティブ。",
       "analyzed_by": "rules",
-      "analyzed_at": "2026-12-10T14:49:22+09:00"
+      "analyzed_at": "2026-12-10T14:52:07+09:00"
     },
     {
       "id": "140120261210594223",
@@ -1147,7 +1142,7 @@
       ],
       "summary": "ETF/ETNの定例開示。個別株の材料性は無い。",
       "analyzed_by": "rules",
-      "analyzed_at": "2026-12-10T14:49:22+09:00"
+      "analyzed_at": "2026-12-10T14:52:07+09:00"
     },
     {
       "id": "140120261210594195",
@@ -1172,7 +1167,7 @@
       ],
       "summary": "定例・補足的な開示。株価への影響は限定的とみられる。",
       "analyzed_by": "rules",
-      "analyzed_at": "2026-12-10T14:49:22+09:00"
+      "analyzed_at": "2026-12-10T14:52:07+09:00"
     },
     {
       "id": "140120261209593644",
@@ -1197,7 +1192,7 @@
       ],
       "summary": "定例・補足的な開示。株価への影響は限定的とみられる。",
       "analyzed_by": "rules",
-      "analyzed_at": "2026-12-10T14:49:22+09:00"
+      "analyzed_at": "2026-12-10T14:52:07+09:00"
     },
     {
       "id": "140120261210594174",
@@ -1222,7 +1217,7 @@
       ],
       "summary": "ETF/ETNの定例開示。個別株の材料性は無い。",
       "analyzed_by": "rules",
-      "analyzed_at": "2026-12-10T14:49:22+09:00"
+      "analyzed_at": "2026-12-10T14:52:07+09:00"
     },
     {
       "id": "140120261210594172",
@@ -1247,7 +1242,7 @@
       ],
       "summary": "非上場親会社の決算情報。株価影響は限定的。",
       "analyzed_by": "rules",
-      "analyzed_at": "2026-12-10T14:49:22+09:00"
+      "analyzed_at": "2026-12-10T14:52:07+09:00"
     },
     {
       "id": "140120261209594126",
@@ -1272,7 +1267,7 @@
       ],
       "summary": "定例・補足的な開示。株価への影響は限定的とみられる。",
       "analyzed_by": "rules",
-      "analyzed_at": "2026-12-10T14:49:22+09:00"
+      "analyzed_at": "2026-12-10T14:52:07+09:00"
     },
     {
       "id": "140120261209593885",
@@ -1297,7 +1292,7 @@
       ],
       "summary": "定例・補足的な開示。株価への影響は限定的とみられる。",
       "analyzed_by": "rules",
-      "analyzed_at": "2026-12-10T14:49:22+09:00"
+      "analyzed_at": "2026-12-10T14:52:07+09:00"
     },
     {
       "id": "140120261209593733",
@@ -1322,7 +1317,7 @@
       ],
       "summary": "定例・補足的な開示。株価への影響は限定的とみられる。",
       "analyzed_by": "rules",
-      "analyzed_at": "2026-12-10T14:49:22+09:00"
+      "analyzed_at": "2026-12-10T14:52:07+09:00"
     },
     {
       "id": "140120261209594035",
@@ -1348,7 +1343,7 @@
       ],
       "summary": "前年比+1.6%。月次・速報。トレンド確認材料。",
       "analyzed_by": "rules+pdf",
-      "analyzed_at": "2026-12-10T14:49:22+09:00",
+      "analyzed_at": "2026-12-10T14:52:07+09:00",
       "content_analysis": {
         "direction": "positive",
         "score_bonus": 0,
@@ -1382,7 +1377,7 @@
       ],
       "summary": "前年比+1.6%。月次・速報。トレンド確認材料。",
       "analyzed_by": "rules+pdf",
-      "analyzed_at": "2026-12-10T14:49:22+09:00",
+      "analyzed_at": "2026-12-10T14:52:07+09:00",
       "content_analysis": {
         "direction": "positive",
         "score_bonus": 0,
@@ -1414,7 +1409,7 @@
       ],
       "summary": "ETF/ETNの定例開示。個別株の材料性は無い。",
       "analyzed_by": "rules",
-      "analyzed_at": "2026-12-10T14:49:22+09:00"
+      "analyzed_at": "2026-12-10T14:52:07+09:00"
     },
     {
       "id": "140120261210594167",
@@ -1439,7 +1434,7 @@
       ],
       "summary": "ETF/ETNの定例開示。個別株の材料性は無い。",
       "analyzed_by": "rules",
-      "analyzed_at": "2026-12-10T14:49:22+09:00"
+      "analyzed_at": "2026-12-10T14:52:07+09:00"
     },
     {
       "id": "9753869c8d441b89",

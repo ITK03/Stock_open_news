@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-09T00:00:20+09:00",
+  "updated_at": "2026-12-11T13:08:57+09:00",
   "count": 169,
   "items": [
     {
-      "id": "140120261207592832",
+      "id": "1299867",
       "time": "2026-12-07T19:30:00+09:00",
       "code": "2612",
       "company": "かどや製油",
@@ -27,10 +27,10 @@
       ],
       "summary": "公開買付け(TOB/MBO)。買付価格次第で株価が大きく動く。",
       "analyzed_by": "rules",
-      "analyzed_at": "2026-12-08T23:59:47+09:00"
+      "analyzed_at": "2026-12-11T13:08:57+09:00"
     },
     {
-      "id": "140120261207592730",
+      "id": "1299868",
       "time": "2026-12-07T19:30:00+09:00",
       "code": "3839",
       "company": "ＯＤＫ",
@@ -52,10 +52,10 @@
       ],
       "summary": "定例・補足的な開示。株価への影響は限定的とみられる。",
       "analyzed_by": "rules",
-      "analyzed_at": "2026-12-08T23:59:47+09:00"
+      "analyzed_at": "2026-12-11T13:08:57+09:00"
     },
     {
-      "id": "140120261201590019",
+      "id": "1299865",
       "time": "2026-12-07T18:00:00+09:00",
       "code": "1950",
       "company": "日本電設",
@@ -65,11 +65,11 @@
       "markets": "",
       "source": "yanoshin",
       "category": "配当",
-      "score": 59,
+      "score": 55,
       "impact": "medium",
-      "direction": "positive",
+      "direction": "unknown",
       "urgent": false,
-      "confidence": 88,
+      "confidence": 71,
       "is_correction": true,
       "tags": [
         "株式分割",
@@ -77,22 +77,14 @@
       ],
       "reasons": [
         "配当予想の修正",
-        "減衰:定款",
-        "本文:増配"
+        "減衰:定款"
       ],
-      "summary": "増配。配当予想の修正。増減を本文で要確認。",
-      "analyzed_by": "rules+pdf",
-      "analyzed_at": "2026-12-08T23:59:47+09:00",
-      "content_analysis": {
-        "direction": "positive",
-        "score_bonus": 4,
-        "note": "増配",
-        "confidence": 88,
-        "source": "pdf"
-      }
+      "summary": "配当予想の修正。増減を本文で要確認。",
+      "analyzed_by": "rules",
+      "analyzed_at": "2026-12-11T13:08:57+09:00"
     },
     {
-      "id": "140120261201590001",
+      "id": "1299866",
       "time": "2026-12-07T18:00:00+09:00",
       "code": "1950",
       "company": "日本電設",
@@ -116,10 +108,10 @@
       ],
       "summary": "M&A・経営統合。条件次第で株価インパクト大。",
       "analyzed_by": "rules",
-      "analyzed_at": "2026-12-08T23:59:47+09:00"
+      "analyzed_at": "2026-12-11T13:08:57+09:00"
     },
     {
-      "id": "140120261204592148",
+      "id": "1299856",
       "time": "2026-12-07T17:45:00+09:00",
       "code": "3848",
       "company": "データアプリ",
@@ -143,10 +135,10 @@
       ],
       "summary": "特別利益の計上。一時的な利益押し上げ要因。",
       "analyzed_by": "rules",
-      "analyzed_at": "2026-12-08T23:59:47+09:00"
+      "analyzed_at": "2026-12-11T13:08:57+09:00"
     },
     {
-      "id": "140120261204592077",
+      "id": "1299857",
       "time": "2026-12-07T17:45:00+09:00",
       "code": "3848",
       "company": "データアプリ",
@@ -158,28 +150,20 @@
       "category": "業績修正",
       "score": 84,
       "impact": "high",
-      "direction": "positive",
+      "direction": "unknown",
       "urgent": true,
-      "confidence": 88,
+      "confidence": 83,
       "is_correction": false,
       "tags": [],
       "reasons": [
-        "業績予想の修正",
-        "本文:上方修正(+0.0%)"
+        "業績予想の修正"
       ],
-      "summary": "上方修正(+0.0%)。業績予想の修正。上下いずれかを本文で要確認。",
-      "analyzed_by": "rules+pdf",
-      "analyzed_at": "2026-12-08T23:59:47+09:00",
-      "content_analysis": {
-        "direction": "positive",
-        "score_bonus": 0,
-        "note": "上方修正(+0.0%)",
-        "confidence": 88,
-        "source": "pdf"
-      }
+      "summary": "業績予想の修正。上下いずれかを本文で要確認。",
+      "analyzed_by": "rules",
+      "analyzed_at": "2026-12-11T13:08:57+09:00"
     },
     {
-      "id": "140120261206592306",
+      "id": "1299858",
       "time": "2026-12-07T17:45:00+09:00",
       "code": "7504",
       "company": "高速",
@@ -204,7 +188,7 @@
       ],
       "summary": "特別利益の計上。一時的な利益押し上げ要因。",
       "analyzed_by": "rules",
-      "analyzed_at": "2026-12-08T23:59:47+09:00"
+      "analyzed_at": "2026-12-11T13:08:57+09:00"
     },
     {
       "id": "140120261207592812",
@@ -357,31 +341,6 @@
       "analyzed_at": "2026-12-08T23:59:47+09:00"
     },
     {
-      "id": "140120261207592753",
-      "time": "2026-12-07T17:00:00+09:00",
-      "code": "245A",
-      "company": "Ｇ－ＩＮＧＳ",
-      "title": "2027年８月期11月度 直営店売上高速報、店舗数推移について",
-      "pdf_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261207592753.pdf",
-      "exchange": "東証",
-      "markets": "",
-      "source": "yanoshin",
-      "category": "月次",
-      "score": 50,
-      "impact": "medium",
-      "direction": "unknown",
-      "urgent": false,
-      "confidence": 65,
-      "is_correction": false,
-      "tags": [],
-      "reasons": [
-        "売上高速報"
-      ],
-      "summary": "月次・速報。トレンド確認材料。",
-      "analyzed_by": "rules",
-      "analyzed_at": "2026-12-08T23:59:47+09:00"
-    },
-    {
       "id": "140120261204592269",
       "time": "2026-12-07T17:00:00+09:00",
       "code": "2982",
@@ -432,7 +391,32 @@
       "analyzed_at": "2026-12-08T23:59:47+09:00"
     },
     {
-      "id": "140120261207592738",
+      "id": "1299845",
+      "time": "2026-12-07T17:00:00+09:00",
+      "code": "245A",
+      "company": "Ｇ－ＩＮＧＳ",
+      "title": "2027年８月期11月度 直営店売上高速報、店舗数推移について",
+      "pdf_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261207592753.pdf",
+      "exchange": "東証",
+      "markets": "",
+      "source": "yanoshin",
+      "category": "月次",
+      "score": 50,
+      "impact": "medium",
+      "direction": "unknown",
+      "urgent": false,
+      "confidence": 65,
+      "is_correction": false,
+      "tags": [],
+      "reasons": [
+        "売上高速報"
+      ],
+      "summary": "月次・速報。トレンド確認材料。",
+      "analyzed_by": "rules",
+      "analyzed_at": "2026-12-11T13:08:57+09:00"
+    },
+    {
+      "id": "1299848",
       "time": "2026-12-07T17:00:00+09:00",
       "code": "3001",
       "company": "片倉",
@@ -457,10 +441,10 @@
       ],
       "summary": "自己株式取得は需給改善・株主還元でポジティブ。",
       "analyzed_by": "rules",
-      "analyzed_at": "2026-12-08T23:59:47+09:00"
+      "analyzed_at": "2026-12-11T13:08:57+09:00"
     },
     {
-      "id": "140120261207592423",
+      "id": "1299849",
       "time": "2026-12-07T17:00:00+09:00",
       "code": "3279",
       "company": "Ｒ－ＡＰＩ",
@@ -482,10 +466,10 @@
       ],
       "summary": "社債発行・借入等の資金調達。財務面の動き。",
       "analyzed_by": "rules",
-      "analyzed_at": "2026-12-08T23:59:47+09:00"
+      "analyzed_at": "2026-12-11T13:08:57+09:00"
     },
     {
-      "id": "140120261207592382",
+      "id": "1299850",
       "time": "2026-12-07T17:00:00+09:00",
       "code": "8897",
       "company": "ミラースＨＤ",
@@ -507,10 +491,10 @@
       ],
       "summary": "定例・補足的な開示。株価への影響は限定的とみられる。",
       "analyzed_by": "rules",
-      "analyzed_at": "2026-12-08T23:59:47+09:00"
+      "analyzed_at": "2026-12-11T13:08:57+09:00"
     },
     {
-      "id": "140120261207592388",
+      "id": "1299851",
       "time": "2026-12-07T17:00:00+09:00",
       "code": "9889",
       "company": "ＪＢＣＣ　ＨＤ",
@@ -532,10 +516,10 @@
       ],
       "summary": "定例・補足的な開示。株価への影響は限定的とみられる。",
       "analyzed_by": "rules",
-      "analyzed_at": "2026-12-08T23:59:47+09:00"
+      "analyzed_at": "2026-12-11T13:08:57+09:00"
     },
     {
-      "id": "140120261207592395",
+      "id": "1299852",
       "time": "2026-12-07T17:00:00+09:00",
       "code": "9889",
       "company": "ＪＢＣＣ　ＨＤ",
@@ -558,7 +542,7 @@
       ],
       "summary": "自己株式取得は需給改善・株主還元でポジティブ。",
       "analyzed_by": "rules",
-      "analyzed_at": "2026-12-08T23:59:47+09:00"
+      "analyzed_at": "2026-12-11T13:08:57+09:00"
     },
     {
       "id": "140120261207592752",
@@ -586,7 +570,7 @@
       "analyzed_at": "2026-12-08T23:59:47+09:00"
     },
     {
-      "id": "140120261207592767",
+      "id": "1299854",
       "time": "2026-12-07T16:45:00+09:00",
       "code": "1762",
       "company": "高松Ｇ",
@@ -608,10 +592,10 @@
       ],
       "summary": "定例・補足的な開示。株価への影響は限定的とみられる。",
       "analyzed_by": "rules",
-      "analyzed_at": "2026-12-08T23:59:47+09:00"
+      "analyzed_at": "2026-12-11T13:08:57+09:00"
     },
     {
-      "id": "140120261207592745",
+      "id": "1299855",
       "time": "2026-12-07T16:40:00+09:00",
       "code": "3800",
       "company": "ユニリタ",
@@ -633,10 +617,10 @@
       ],
       "summary": "定例・補足的な開示。株価への影響は限定的とみられる。",
       "analyzed_by": "rules",
-      "analyzed_at": "2026-12-08T23:59:47+09:00"
+      "analyzed_at": "2026-12-11T13:08:57+09:00"
     },
     {
-      "id": "140120261207592740",
+      "id": "1299841",
       "time": "2026-12-07T16:30:00+09:00",
       "code": "296A",
       "company": "Ｇ－令和ＡＨ",
@@ -658,10 +642,10 @@
       ],
       "summary": "株式の売出し・分売は短期的な需給悪化要因。",
       "analyzed_by": "rules",
-      "analyzed_at": "2026-12-08T23:59:47+09:00"
+      "analyzed_at": "2026-12-11T13:08:57+09:00"
     },
     {
-      "id": "140120261207592413",
+      "id": "1299842",
       "time": "2026-12-07T16:30:00+09:00",
       "code": "3113",
       "company": "ＵＮＩＶＡ・Ｏａｋ",
@@ -686,10 +670,10 @@
       ],
       "summary": "特別利益の計上。一時的な利益押し上げ要因。",
       "analyzed_by": "rules",
-      "analyzed_at": "2026-12-08T23:59:47+09:00"
+      "analyzed_at": "2026-12-11T13:08:57+09:00"
     },
     {
-      "id": "140120261207592727",
+      "id": "1299843",
       "time": "2026-12-07T16:30:00+09:00",
       "code": "3547",
       "company": "ユニシアＨＤ",
@@ -699,30 +683,22 @@
       "markets": "",
       "source": "yanoshin",
       "category": "月次",
-      "score": 54,
+      "score": 50,
       "impact": "medium",
-      "direction": "positive",
+      "direction": "unknown",
       "urgent": false,
-      "confidence": 80,
+      "confidence": 65,
       "is_correction": false,
       "tags": [],
       "reasons": [
-        "月次",
-        "本文:前年比+25.3%"
+        "月次"
       ],
-      "summary": "前年比+25.3%。月次・速報。トレンド確認材料。",
-      "analyzed_by": "rules+pdf",
-      "analyzed_at": "2026-12-08T23:59:47+09:00",
-      "content_analysis": {
-        "direction": "positive",
-        "score_bonus": 4,
-        "note": "前年比+25.3%",
-        "confidence": 80,
-        "source": "pdf"
-      }
+      "summary": "月次・速報。トレンド確認材料。",
+      "analyzed_by": "rules",
+      "analyzed_at": "2026-12-11T13:08:57+09:00"
     },
     {
-      "id": "140120261207592584",
+      "id": "1299844",
       "time": "2026-12-07T16:30:00+09:00",
       "code": "7273",
       "company": "イクヨ",
@@ -744,10 +720,10 @@
       ],
       "summary": "定例・補足的な開示。株価への影響は限定的とみられる。",
       "analyzed_by": "rules",
-      "analyzed_at": "2026-12-08T23:59:47+09:00"
+      "analyzed_at": "2026-12-11T13:08:57+09:00"
     },
     {
-      "id": "140120261203591266",
+      "id": "1299840",
       "time": "2026-12-07T16:20:00+09:00",
       "code": "8006",
       "company": "ユアサフナ",
@@ -769,118 +745,7 @@
       ],
       "summary": "定例・補足的な開示。株価への影響は限定的とみられる。",
       "analyzed_by": "rules",
-      "analyzed_at": "2026-12-08T23:59:47+09:00"
-    },
-    {
-      "id": "140120261207592719",
-      "time": "2026-12-07T16:00:00+09:00",
-      "code": "1992",
-      "company": "神田通機",
-      "title": "株主優待制度の変更・拡充に関するお知らせ",
-      "pdf_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261207592719.pdf",
-      "exchange": "東証",
-      "markets": "",
-      "source": "yanoshin",
-      "category": "株主還元・優待",
-      "score": 58,
-      "impact": "medium",
-      "direction": "positive",
-      "urgent": false,
-      "confidence": 66,
-      "is_correction": false,
-      "tags": [
-        "株主優待"
-      ],
-      "reasons": [
-        "株主優待"
-      ],
-      "summary": "株主優待の新設・変更。個人投資家の関心材料。",
-      "analyzed_by": "rules",
-      "analyzed_at": "2026-12-08T23:59:47+09:00"
-    },
-    {
-      "id": "140120261207592312",
-      "time": "2026-12-07T16:00:00+09:00",
-      "code": "2464",
-      "company": "Ａｏｂａ‐ＢＢＴ",
-      "title": "自己株式の取得状況に関するお知らせ",
-      "pdf_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261207592312.pdf",
-      "exchange": "東証",
-      "markets": "",
-      "source": "yanoshin",
-      "category": "自社株買い",
-      "score": 53,
-      "impact": "medium",
-      "direction": "positive",
-      "urgent": false,
-      "confidence": 51,
-      "is_correction": true,
-      "tags": [
-        "自己株式の取得"
-      ],
-      "reasons": [
-        "自己株式の取得",
-        "減衰:状況に関するお知らせ"
-      ],
-      "summary": "自己株式取得は需給改善・株主還元でポジティブ。",
-      "analyzed_by": "rules",
-      "analyzed_at": "2026-12-08T23:59:47+09:00"
-    },
-    {
-      "id": "140120261204591895",
-      "time": "2026-12-07T16:00:00+09:00",
-      "code": "2928",
-      "company": "Ａ－ＲＩＺＡＰ　Ｇ",
-      "title": "自己株式の取得状況に関するお知らせ",
-      "pdf_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261204591895.pdf",
-      "exchange": "東証",
-      "markets": "",
-      "source": "yanoshin",
-      "category": "自社株買い",
-      "score": 53,
-      "impact": "medium",
-      "direction": "positive",
-      "urgent": false,
-      "confidence": 51,
-      "is_correction": true,
-      "tags": [
-        "自己株式の取得"
-      ],
-      "reasons": [
-        "自己株式の取得",
-        "減衰:状況に関するお知らせ"
-      ],
-      "summary": "自己株式取得は需給改善・株主還元でポジティブ。",
-      "analyzed_by": "rules",
-      "analyzed_at": "2026-12-08T23:59:47+09:00"
-    },
-    {
-      "id": "140120261207592672",
-      "time": "2026-12-07T16:00:00+09:00",
-      "code": "3121",
-      "company": "マーチャント",
-      "title": "自己株式の取得状況及び取得終了に関するお知らせ",
-      "pdf_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261207592672.pdf",
-      "exchange": "東証",
-      "markets": "",
-      "source": "yanoshin",
-      "category": "自社株買い",
-      "score": 51,
-      "impact": "medium",
-      "direction": "positive",
-      "urgent": false,
-      "confidence": 51,
-      "is_correction": true,
-      "tags": [
-        "自己株式の取得"
-      ],
-      "reasons": [
-        "自己株式の取得",
-        "減衰:取得状況"
-      ],
-      "summary": "自己株式取得は需給改善・株主還元でポジティブ。",
-      "analyzed_by": "rules",
-      "analyzed_at": "2026-12-08T23:59:47+09:00"
+      "analyzed_at": "2026-12-11T13:08:57+09:00"
     },
     {
       "id": "140120261207592717",
@@ -904,174 +769,6 @@
         "減衰:説明会"
       ],
       "summary": "定例・補足的な開示。株価への影響は限定的とみられる。",
-      "analyzed_by": "rules",
-      "analyzed_at": "2026-12-08T23:59:47+09:00"
-    },
-    {
-      "id": "140120261207592642",
-      "time": "2026-12-07T16:00:00+09:00",
-      "code": "3967",
-      "company": "Ｇ－エルテス",
-      "title": "当社役職員による当社株式取得に関するお知らせ",
-      "pdf_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261207592642.pdf",
-      "exchange": "東証",
-      "markets": "",
-      "source": "yanoshin",
-      "category": "M&A・統合",
-      "score": 83,
-      "impact": "high",
-      "direction": "positive",
-      "urgent": true,
-      "confidence": 55,
-      "is_correction": false,
-      "tags": [],
-      "reasons": [
-        "株式取得"
-      ],
-      "summary": "M&A・経営統合。条件次第で株価インパクト大。",
-      "analyzed_by": "rules",
-      "analyzed_at": "2026-12-08T23:59:47+09:00"
-    },
-    {
-      "id": "140120261204592218",
-      "time": "2026-12-07T16:00:00+09:00",
-      "code": "4071",
-      "company": "プラスアルファ",
-      "title": "連結子会社からの配当金受領、連結子会社の異動（株式譲渡）及び特別利益の計上に関するお知らせ",
-      "pdf_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261204592218.pdf",
-      "exchange": "東証",
-      "markets": "",
-      "source": "yanoshin",
-      "category": "特別利益",
-      "score": 68,
-      "impact": "medium",
-      "direction": "positive",
-      "urgent": false,
-      "confidence": 54,
-      "is_correction": false,
-      "tags": [
-        "特別利益"
-      ],
-      "reasons": [
-        "特別利益"
-      ],
-      "summary": "特別利益の計上。一時的な利益押し上げ要因。",
-      "analyzed_by": "rules",
-      "analyzed_at": "2026-12-08T23:59:47+09:00"
-    },
-    {
-      "id": "140120261203591595",
-      "time": "2026-12-07T16:00:00+09:00",
-      "code": "4071",
-      "company": "プラスアルファ",
-      "title": "2027年9月期連結業績予想の修正および 配当予想の修正（特別配当）に関するお知らせ",
-      "pdf_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261203591595.pdf",
-      "exchange": "東証",
-      "markets": "",
-      "source": "yanoshin",
-      "category": "業績修正",
-      "score": 84,
-      "impact": "high",
-      "direction": "negative",
-      "urgent": true,
-      "confidence": 88,
-      "is_correction": false,
-      "tags": [],
-      "reasons": [
-        "業績予想の修正",
-        "本文:下方修正(-3.8%)"
-      ],
-      "summary": "下方修正(-3.8%)。業績予想の修正。上下いずれかを本文で要確認。",
-      "analyzed_by": "rules+pdf",
-      "analyzed_at": "2026-12-08T23:59:47+09:00",
-      "content_analysis": {
-        "direction": "negative",
-        "score_bonus": 0,
-        "note": "下方修正(-3.8%)",
-        "confidence": 88,
-        "source": "pdf"
-      }
-    },
-    {
-      "id": "140120261207592498",
-      "time": "2026-12-07T16:00:00+09:00",
-      "code": "4404",
-      "company": "ミヨシ油脂",
-      "title": "自己株式の消却に関するお知らせ",
-      "pdf_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261207592498.pdf",
-      "exchange": "東証",
-      "markets": "",
-      "source": "yanoshin",
-      "category": "自社株消却",
-      "score": 67,
-      "impact": "medium",
-      "direction": "positive",
-      "urgent": false,
-      "confidence": 56,
-      "is_correction": false,
-      "tags": [
-        "自己株式の消却"
-      ],
-      "reasons": [
-        "自己株式の消却"
-      ],
-      "summary": "自己株式の消却。発行株数の減少で1株価値にプラス。",
-      "analyzed_by": "rules",
-      "analyzed_at": "2026-12-08T23:59:47+09:00"
-    },
-    {
-      "id": "140120261204592143",
-      "time": "2026-12-07T16:00:00+09:00",
-      "code": "5892",
-      "company": "Ｇ－ｙｕｔｏｒｉ",
-      "title": "連結子会社（完全子会社）の吸収合併（簡易合併・略式合併）、特定子会社の異動及び特別利益（抱合せ株式消滅差益）の計上見込み（個別）に関するお知らせ",
-      "pdf_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261204592143.pdf",
-      "exchange": "東証",
-      "markets": "",
-      "source": "yanoshin",
-      "category": "M&A・統合",
-      "score": 80,
-      "impact": "high",
-      "direction": "unknown",
-      "urgent": true,
-      "confidence": 83,
-      "is_correction": false,
-      "tags": [
-        "特別利益",
-        "合併"
-      ],
-      "reasons": [
-        "合併"
-      ],
-      "summary": "M&A・経営統合。条件次第で株価インパクト大。",
-      "analyzed_by": "rules",
-      "analyzed_at": "2026-12-08T23:59:47+09:00"
-    },
-    {
-      "id": "140120261207592714",
-      "time": "2026-12-07T16:00:00+09:00",
-      "code": "6294",
-      "company": "オカダアイヨン",
-      "title": "自己株式の取得状況に関するお知らせ",
-      "pdf_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261207592714.pdf",
-      "exchange": "東証",
-      "markets": "",
-      "source": "yanoshin",
-      "category": "自社株買い",
-      "score": 53,
-      "impact": "medium",
-      "direction": "positive",
-      "urgent": false,
-      "confidence": 51,
-      "is_correction": true,
-      "tags": [
-        "自己株式の取得"
-      ],
-      "reasons": [
-        "自己株式の取得",
-        "減衰:状況に関するお知らせ"
-      ],
-      "summary": "自己株式取得は需給改善・株主還元でポジティブ。",
       "analyzed_by": "rules",
       "analyzed_at": "2026-12-08T23:59:47+09:00"
     },
@@ -1101,34 +798,6 @@
       "analyzed_at": "2026-12-08T23:59:47+09:00"
     },
     {
-      "id": "140120261207592620",
-      "time": "2026-12-07T16:00:00+09:00",
-      "code": "6537",
-      "company": "Ｇ－ＷＡＳＨハウス",
-      "title": "第三者割当による第15回新株予約権の発行に関するお知らせ",
-      "pdf_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261207592620.pdf",
-      "exchange": "東証",
-      "markets": "",
-      "source": "yanoshin",
-      "category": "増資・希薄化",
-      "score": 85,
-      "impact": "high",
-      "direction": "negative",
-      "urgent": true,
-      "confidence": 54,
-      "is_correction": false,
-      "tags": [
-        "第三者割当",
-        "新株予約権"
-      ],
-      "reasons": [
-        "第三者割当"
-      ],
-      "summary": "新株発行・希薄化は短期的に売られやすい。",
-      "analyzed_by": "rules",
-      "analyzed_at": "2026-12-08T23:59:47+09:00"
-    },
-    {
       "id": "140120261207592667",
       "time": "2026-12-07T16:00:00+09:00",
       "code": "6537",
@@ -1148,164 +817,6 @@
       "tags": [],
       "reasons": [
         "減衰:補足説明"
-      ],
-      "summary": "定例・補足的な開示。株価への影響は限定的とみられる。",
-      "analyzed_by": "rules",
-      "analyzed_at": "2026-12-08T23:59:47+09:00"
-    },
-    {
-      "id": "140120261202590545",
-      "time": "2026-12-07T16:00:00+09:00",
-      "code": "6977",
-      "company": "日抵抗器",
-      "title": "株式併合並びに単元株式の定めの廃止及び定款の一部変更に関する臨時株主総会開催のお知らせ",
-      "pdf_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261202590545.pdf",
-      "exchange": "東証",
-      "markets": "",
-      "source": "yanoshin",
-      "category": "株式併合",
-      "score": 43,
-      "impact": "low",
-      "direction": "negative",
-      "urgent": false,
-      "confidence": 58,
-      "is_correction": true,
-      "tags": [
-        "株式併合"
-      ],
-      "reasons": [
-        "株式併合",
-        "減衰:定款"
-      ],
-      "summary": "株式併合。発行株数の減少。目的を要確認。",
-      "analyzed_by": "rules",
-      "analyzed_at": "2026-12-08T23:59:47+09:00"
-    },
-    {
-      "id": "140120261202590553",
-      "time": "2026-12-07T16:00:00+09:00",
-      "code": "6977",
-      "company": "日抵抗器",
-      "title": "自己株式の消却に関するお知らせ",
-      "pdf_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261202590553.pdf",
-      "exchange": "東証",
-      "markets": "",
-      "source": "yanoshin",
-      "category": "自社株消却",
-      "score": 67,
-      "impact": "medium",
-      "direction": "positive",
-      "urgent": false,
-      "confidence": 56,
-      "is_correction": false,
-      "tags": [
-        "自己株式の消却"
-      ],
-      "reasons": [
-        "自己株式の消却"
-      ],
-      "summary": "自己株式の消却。発行株数の減少で1株価値にプラス。",
-      "analyzed_by": "rules",
-      "analyzed_at": "2026-12-08T23:59:47+09:00"
-    },
-    {
-      "id": "140120261207592709",
-      "time": "2026-12-07T16:00:00+09:00",
-      "code": "7610",
-      "company": "テイツー",
-      "title": "2026年11月の月次売上概況のお知らせ",
-      "pdf_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261207592709.pdf",
-      "exchange": "東証",
-      "markets": "",
-      "source": "yanoshin",
-      "category": "月次",
-      "score": 50,
-      "impact": "medium",
-      "direction": "unknown",
-      "urgent": false,
-      "confidence": 65,
-      "is_correction": false,
-      "tags": [],
-      "reasons": [
-        "月次"
-      ],
-      "summary": "月次・速報。トレンド確認材料。",
-      "analyzed_by": "rules",
-      "analyzed_at": "2026-12-08T23:59:47+09:00"
-    },
-    {
-      "id": "140120261207592554",
-      "time": "2026-12-07T16:00:00+09:00",
-      "code": "7678",
-      "company": "あさくま",
-      "title": "2027年1月期 11月度売上高前年対比等のお知らせ",
-      "pdf_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261207592554.pdf",
-      "exchange": "東証",
-      "markets": "",
-      "source": "yanoshin",
-      "category": "その他開示",
-      "score": 35,
-      "impact": "low",
-      "direction": "unknown",
-      "urgent": false,
-      "confidence": 40,
-      "is_correction": false,
-      "tags": [],
-      "reasons": [
-        "その他開示"
-      ],
-      "summary": "定例・補足的な開示。株価への影響は限定的とみられる。",
-      "analyzed_by": "rules",
-      "analyzed_at": "2026-12-08T23:59:47+09:00"
-    },
-    {
-      "id": "140120261207592493",
-      "time": "2026-12-07T16:00:00+09:00",
-      "code": "7984",
-      "company": "コクヨ",
-      "title": "（開示事項の経過）Thien Long Group Corporationの連結子会社化 （特定子会社の異動）の確定に関するお知らせ",
-      "pdf_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261207592493.pdf",
-      "exchange": "東証",
-      "markets": "",
-      "source": "yanoshin",
-      "category": "M&A・統合",
-      "score": 45,
-      "impact": "medium",
-      "direction": "unknown",
-      "urgent": false,
-      "confidence": 71,
-      "is_correction": true,
-      "tags": [
-        "子会社化"
-      ],
-      "reasons": [
-        "子会社化",
-        "減衰:開示事項の経過"
-      ],
-      "summary": "M&A・経営統合。条件次第で株価インパクト大。",
-      "analyzed_by": "rules",
-      "analyzed_at": "2026-12-08T23:59:47+09:00"
-    },
-    {
-      "id": "140120261207592446",
-      "time": "2026-12-07T16:00:00+09:00",
-      "code": "8739",
-      "company": "スパークス",
-      "title": "2026年11月度（速報値）月末運用資産残高のお知らせ",
-      "pdf_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261207592446.pdf",
-      "exchange": "東証",
-      "markets": "",
-      "source": "yanoshin",
-      "category": "その他開示",
-      "score": 35,
-      "impact": "low",
-      "direction": "unknown",
-      "urgent": false,
-      "confidence": 40,
-      "is_correction": false,
-      "tags": [],
-      "reasons": [
-        "その他開示"
       ],
       "summary": "定例・補足的な開示。株価への影響は限定的とみられる。",
       "analyzed_by": "rules",
@@ -1337,7 +848,464 @@
       "analyzed_at": "2026-12-08T23:59:47+09:00"
     },
     {
-      "id": "140120261207592346",
+      "id": "1299817",
+      "time": "2026-12-07T16:00:00+09:00",
+      "code": "1992",
+      "company": "神田通機",
+      "title": "株主優待制度の変更・拡充に関するお知らせ",
+      "pdf_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261207592719.pdf",
+      "exchange": "東証",
+      "markets": "",
+      "source": "yanoshin",
+      "category": "株主還元・優待",
+      "score": 58,
+      "impact": "medium",
+      "direction": "positive",
+      "urgent": false,
+      "confidence": 66,
+      "is_correction": false,
+      "tags": [
+        "株主優待"
+      ],
+      "reasons": [
+        "株主優待"
+      ],
+      "summary": "株主優待の新設・変更。個人投資家の関心材料。",
+      "analyzed_by": "rules",
+      "analyzed_at": "2026-12-11T13:08:57+09:00"
+    },
+    {
+      "id": "1299818",
+      "time": "2026-12-07T16:00:00+09:00",
+      "code": "2464",
+      "company": "Ａｏｂａ‐ＢＢＴ",
+      "title": "自己株式の取得状況に関するお知らせ",
+      "pdf_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261207592312.pdf",
+      "exchange": "東証",
+      "markets": "",
+      "source": "yanoshin",
+      "category": "自社株買い",
+      "score": 53,
+      "impact": "medium",
+      "direction": "positive",
+      "urgent": false,
+      "confidence": 51,
+      "is_correction": true,
+      "tags": [
+        "自己株式の取得"
+      ],
+      "reasons": [
+        "自己株式の取得",
+        "減衰:状況に関するお知らせ"
+      ],
+      "summary": "自己株式取得は需給改善・株主還元でポジティブ。",
+      "analyzed_by": "rules",
+      "analyzed_at": "2026-12-11T13:08:57+09:00"
+    },
+    {
+      "id": "1299819",
+      "time": "2026-12-07T16:00:00+09:00",
+      "code": "2928",
+      "company": "Ａ－ＲＩＺＡＰ　Ｇ",
+      "title": "自己株式の取得状況に関するお知らせ",
+      "pdf_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261204591895.pdf",
+      "exchange": "東証",
+      "markets": "",
+      "source": "yanoshin",
+      "category": "自社株買い",
+      "score": 53,
+      "impact": "medium",
+      "direction": "positive",
+      "urgent": false,
+      "confidence": 51,
+      "is_correction": true,
+      "tags": [
+        "自己株式の取得"
+      ],
+      "reasons": [
+        "自己株式の取得",
+        "減衰:状況に関するお知らせ"
+      ],
+      "summary": "自己株式取得は需給改善・株主還元でポジティブ。",
+      "analyzed_by": "rules",
+      "analyzed_at": "2026-12-11T13:08:57+09:00"
+    },
+    {
+      "id": "1299820",
+      "time": "2026-12-07T16:00:00+09:00",
+      "code": "3121",
+      "company": "マーチャント",
+      "title": "自己株式の取得状況及び取得終了に関するお知らせ",
+      "pdf_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261207592672.pdf",
+      "exchange": "東証",
+      "markets": "",
+      "source": "yanoshin",
+      "category": "自社株買い",
+      "score": 51,
+      "impact": "medium",
+      "direction": "positive",
+      "urgent": false,
+      "confidence": 51,
+      "is_correction": true,
+      "tags": [
+        "自己株式の取得"
+      ],
+      "reasons": [
+        "自己株式の取得",
+        "減衰:取得状況"
+      ],
+      "summary": "自己株式取得は需給改善・株主還元でポジティブ。",
+      "analyzed_by": "rules",
+      "analyzed_at": "2026-12-11T13:08:57+09:00"
+    },
+    {
+      "id": "1299822",
+      "time": "2026-12-07T16:00:00+09:00",
+      "code": "3967",
+      "company": "Ｇ－エルテス",
+      "title": "当社役職員による当社株式取得に関するお知らせ",
+      "pdf_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261207592642.pdf",
+      "exchange": "東証",
+      "markets": "",
+      "source": "yanoshin",
+      "category": "M&A・統合",
+      "score": 83,
+      "impact": "high",
+      "direction": "positive",
+      "urgent": true,
+      "confidence": 55,
+      "is_correction": false,
+      "tags": [],
+      "reasons": [
+        "株式取得"
+      ],
+      "summary": "M&A・経営統合。条件次第で株価インパクト大。",
+      "analyzed_by": "rules",
+      "analyzed_at": "2026-12-11T13:08:57+09:00"
+    },
+    {
+      "id": "1299823",
+      "time": "2026-12-07T16:00:00+09:00",
+      "code": "4071",
+      "company": "プラスアルファ",
+      "title": "連結子会社からの配当金受領、連結子会社の異動（株式譲渡）及び特別利益の計上に関するお知らせ",
+      "pdf_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261204592218.pdf",
+      "exchange": "東証",
+      "markets": "",
+      "source": "yanoshin",
+      "category": "特別利益",
+      "score": 68,
+      "impact": "medium",
+      "direction": "positive",
+      "urgent": false,
+      "confidence": 54,
+      "is_correction": false,
+      "tags": [
+        "特別利益"
+      ],
+      "reasons": [
+        "特別利益"
+      ],
+      "summary": "特別利益の計上。一時的な利益押し上げ要因。",
+      "analyzed_by": "rules",
+      "analyzed_at": "2026-12-11T13:08:57+09:00"
+    },
+    {
+      "id": "1299824",
+      "time": "2026-12-07T16:00:00+09:00",
+      "code": "4071",
+      "company": "プラスアルファ",
+      "title": "2027年9月期連結業績予想の修正および 配当予想の修正（特別配当）に関するお知らせ",
+      "pdf_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261203591595.pdf",
+      "exchange": "東証",
+      "markets": "",
+      "source": "yanoshin",
+      "category": "業績修正",
+      "score": 84,
+      "impact": "high",
+      "direction": "unknown",
+      "urgent": true,
+      "confidence": 83,
+      "is_correction": false,
+      "tags": [],
+      "reasons": [
+        "業績予想の修正"
+      ],
+      "summary": "業績予想の修正。上下いずれかを本文で要確認。",
+      "analyzed_by": "rules",
+      "analyzed_at": "2026-12-11T13:08:57+09:00"
+    },
+    {
+      "id": "1299825",
+      "time": "2026-12-07T16:00:00+09:00",
+      "code": "4404",
+      "company": "ミヨシ油脂",
+      "title": "自己株式の消却に関するお知らせ",
+      "pdf_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261207592498.pdf",
+      "exchange": "東証",
+      "markets": "",
+      "source": "yanoshin",
+      "category": "自社株消却",
+      "score": 67,
+      "impact": "medium",
+      "direction": "positive",
+      "urgent": false,
+      "confidence": 56,
+      "is_correction": false,
+      "tags": [
+        "自己株式の消却"
+      ],
+      "reasons": [
+        "自己株式の消却"
+      ],
+      "summary": "自己株式の消却。発行株数の減少で1株価値にプラス。",
+      "analyzed_by": "rules",
+      "analyzed_at": "2026-12-11T13:08:57+09:00"
+    },
+    {
+      "id": "1299826",
+      "time": "2026-12-07T16:00:00+09:00",
+      "code": "5892",
+      "company": "Ｇ－ｙｕｔｏｒｉ",
+      "title": "連結子会社（完全子会社）の吸収合併（簡易合併・略式合併）、特定子会社の異動及び特別利益（抱合せ株式消滅差益）の計上見込み（個別）に関するお知らせ",
+      "pdf_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261204592143.pdf",
+      "exchange": "東証",
+      "markets": "",
+      "source": "yanoshin",
+      "category": "M&A・統合",
+      "score": 80,
+      "impact": "high",
+      "direction": "unknown",
+      "urgent": true,
+      "confidence": 83,
+      "is_correction": false,
+      "tags": [
+        "特別利益",
+        "合併"
+      ],
+      "reasons": [
+        "合併"
+      ],
+      "summary": "M&A・経営統合。条件次第で株価インパクト大。",
+      "analyzed_by": "rules",
+      "analyzed_at": "2026-12-11T13:08:57+09:00"
+    },
+    {
+      "id": "1299827",
+      "time": "2026-12-07T16:00:00+09:00",
+      "code": "6294",
+      "company": "オカダアイヨン",
+      "title": "自己株式の取得状況に関するお知らせ",
+      "pdf_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261207592714.pdf",
+      "exchange": "東証",
+      "markets": "",
+      "source": "yanoshin",
+      "category": "自社株買い",
+      "score": 53,
+      "impact": "medium",
+      "direction": "positive",
+      "urgent": false,
+      "confidence": 51,
+      "is_correction": true,
+      "tags": [
+        "自己株式の取得"
+      ],
+      "reasons": [
+        "自己株式の取得",
+        "減衰:状況に関するお知らせ"
+      ],
+      "summary": "自己株式取得は需給改善・株主還元でポジティブ。",
+      "analyzed_by": "rules",
+      "analyzed_at": "2026-12-11T13:08:57+09:00"
+    },
+    {
+      "id": "1299829",
+      "time": "2026-12-07T16:00:00+09:00",
+      "code": "6537",
+      "company": "Ｇ－ＷＡＳＨハウス",
+      "title": "第三者割当による第15回新株予約権の発行に関するお知らせ",
+      "pdf_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261207592620.pdf",
+      "exchange": "東証",
+      "markets": "",
+      "source": "yanoshin",
+      "category": "増資・希薄化",
+      "score": 85,
+      "impact": "high",
+      "direction": "negative",
+      "urgent": true,
+      "confidence": 54,
+      "is_correction": false,
+      "tags": [
+        "第三者割当",
+        "新株予約権"
+      ],
+      "reasons": [
+        "第三者割当"
+      ],
+      "summary": "新株発行・希薄化は短期的に売られやすい。",
+      "analyzed_by": "rules",
+      "analyzed_at": "2026-12-11T13:08:57+09:00"
+    },
+    {
+      "id": "1299831",
+      "time": "2026-12-07T16:00:00+09:00",
+      "code": "6977",
+      "company": "日抵抗器",
+      "title": "株式併合並びに単元株式の定めの廃止及び定款の一部変更に関する臨時株主総会開催のお知らせ",
+      "pdf_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261202590545.pdf",
+      "exchange": "東証",
+      "markets": "",
+      "source": "yanoshin",
+      "category": "株式併合",
+      "score": 43,
+      "impact": "low",
+      "direction": "negative",
+      "urgent": false,
+      "confidence": 58,
+      "is_correction": true,
+      "tags": [
+        "株式併合"
+      ],
+      "reasons": [
+        "株式併合",
+        "減衰:定款"
+      ],
+      "summary": "株式併合。発行株数の減少。目的を要確認。",
+      "analyzed_by": "rules",
+      "analyzed_at": "2026-12-11T13:08:57+09:00"
+    },
+    {
+      "id": "1299832",
+      "time": "2026-12-07T16:00:00+09:00",
+      "code": "6977",
+      "company": "日抵抗器",
+      "title": "自己株式の消却に関するお知らせ",
+      "pdf_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261202590553.pdf",
+      "exchange": "東証",
+      "markets": "",
+      "source": "yanoshin",
+      "category": "自社株消却",
+      "score": 67,
+      "impact": "medium",
+      "direction": "positive",
+      "urgent": false,
+      "confidence": 56,
+      "is_correction": false,
+      "tags": [
+        "自己株式の消却"
+      ],
+      "reasons": [
+        "自己株式の消却"
+      ],
+      "summary": "自己株式の消却。発行株数の減少で1株価値にプラス。",
+      "analyzed_by": "rules",
+      "analyzed_at": "2026-12-11T13:08:57+09:00"
+    },
+    {
+      "id": "1299833",
+      "time": "2026-12-07T16:00:00+09:00",
+      "code": "7610",
+      "company": "テイツー",
+      "title": "2026年11月の月次売上概況のお知らせ",
+      "pdf_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261207592709.pdf",
+      "exchange": "東証",
+      "markets": "",
+      "source": "yanoshin",
+      "category": "月次",
+      "score": 50,
+      "impact": "medium",
+      "direction": "unknown",
+      "urgent": false,
+      "confidence": 65,
+      "is_correction": false,
+      "tags": [],
+      "reasons": [
+        "月次"
+      ],
+      "summary": "月次・速報。トレンド確認材料。",
+      "analyzed_by": "rules",
+      "analyzed_at": "2026-12-11T13:08:57+09:00"
+    },
+    {
+      "id": "1299834",
+      "time": "2026-12-07T16:00:00+09:00",
+      "code": "7678",
+      "company": "あさくま",
+      "title": "2027年1月期 11月度売上高前年対比等のお知らせ",
+      "pdf_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261207592554.pdf",
+      "exchange": "東証",
+      "markets": "",
+      "source": "yanoshin",
+      "category": "その他開示",
+      "score": 35,
+      "impact": "low",
+      "direction": "unknown",
+      "urgent": false,
+      "confidence": 40,
+      "is_correction": false,
+      "tags": [],
+      "reasons": [
+        "その他開示"
+      ],
+      "summary": "定例・補足的な開示。株価への影響は限定的とみられる。",
+      "analyzed_by": "rules",
+      "analyzed_at": "2026-12-11T13:08:57+09:00"
+    },
+    {
+      "id": "1299835",
+      "time": "2026-12-07T16:00:00+09:00",
+      "code": "7984",
+      "company": "コクヨ",
+      "title": "（開示事項の経過）Thien Long Group Corporationの連結子会社化 （特定子会社の異動）の確定に関するお知らせ",
+      "pdf_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261207592493.pdf",
+      "exchange": "東証",
+      "markets": "",
+      "source": "yanoshin",
+      "category": "M&A・統合",
+      "score": 45,
+      "impact": "medium",
+      "direction": "unknown",
+      "urgent": false,
+      "confidence": 71,
+      "is_correction": true,
+      "tags": [
+        "子会社化"
+      ],
+      "reasons": [
+        "子会社化",
+        "減衰:開示事項の経過"
+      ],
+      "summary": "M&A・経営統合。条件次第で株価インパクト大。",
+      "analyzed_by": "rules",
+      "analyzed_at": "2026-12-11T13:08:57+09:00"
+    },
+    {
+      "id": "1299836",
+      "time": "2026-12-07T16:00:00+09:00",
+      "code": "8739",
+      "company": "スパークス",
+      "title": "2026年11月度（速報値）月末運用資産残高のお知らせ",
+      "pdf_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261207592446.pdf",
+      "exchange": "東証",
+      "markets": "",
+      "source": "yanoshin",
+      "category": "その他開示",
+      "score": 35,
+      "impact": "low",
+      "direction": "unknown",
+      "urgent": false,
+      "confidence": 40,
+      "is_correction": false,
+      "tags": [],
+      "reasons": [
+        "その他開示"
+      ],
+      "summary": "定例・補足的な開示。株価への影響は限定的とみられる。",
+      "analyzed_by": "rules",
+      "analyzed_at": "2026-12-11T13:08:57+09:00"
+    },
+    {
+      "id": "1299838",
       "time": "2026-12-07T16:00:00+09:00",
       "code": "8921",
       "company": "Ｐ－シーズクリエイト",
@@ -1359,10 +1327,10 @@
       ],
       "summary": "定例・補足的な開示。株価への影響は限定的とみられる。",
       "analyzed_by": "rules",
-      "analyzed_at": "2026-12-08T23:59:47+09:00"
+      "analyzed_at": "2026-12-11T13:08:57+09:00"
     },
     {
-      "id": "140120261207592708",
+      "id": "1299839",
       "time": "2026-12-07T16:00:00+09:00",
       "code": "9982",
       "company": "タキヒヨー",
@@ -1387,10 +1355,10 @@
       ],
       "summary": "自己株式取得は需給改善・株主還元でポジティブ。",
       "analyzed_by": "rules",
-      "analyzed_at": "2026-12-08T23:59:47+09:00"
+      "analyzed_at": "2026-12-11T13:08:57+09:00"
     },
     {
-      "id": "140120261207592540",
+      "id": "1299764",
       "time": "2026-12-07T15:40:00+09:00",
       "code": "3174",
       "company": "ハピネス＆Ｄ",
@@ -1412,10 +1380,10 @@
       ],
       "summary": "月次・速報。トレンド確認材料。",
       "analyzed_by": "rules",
-      "analyzed_at": "2026-12-08T23:59:47+09:00"
+      "analyzed_at": "2026-12-11T13:08:57+09:00"
     },
     {
-      "id": "140120261204592151",
+      "id": "1299765",
       "time": "2026-12-07T15:40:00+09:00",
       "code": "3854",
       "company": "アイル",
@@ -1437,7 +1405,7 @@
       ],
       "summary": "決算発表。コンセンサス比で方向が決まる(本文要確認)。",
       "analyzed_by": "rules",
-      "analyzed_at": "2026-12-08T23:59:47+09:00",
+      "analyzed_at": "2026-12-11T13:08:57+09:00",
       "earnings": {
         "period": "2027年７月期  第１四半期",
         "figures": [
@@ -1450,7 +1418,7 @@
       }
     },
     {
-      "id": "140120261207592698",
+      "id": "1299766",
       "time": "2026-12-07T15:40:00+09:00",
       "code": "3983",
       "company": "オロ",
@@ -1472,10 +1440,10 @@
       ],
       "summary": "定例・補足的な開示。株価への影響は限定的とみられる。",
       "analyzed_by": "rules",
-      "analyzed_at": "2026-12-08T23:59:47+09:00"
+      "analyzed_at": "2026-12-11T13:08:57+09:00"
     },
     {
-      "id": "140120261204592029",
+      "id": "1299767",
       "time": "2026-12-07T15:40:00+09:00",
       "code": "5971",
       "company": "共和工業",
@@ -1497,7 +1465,7 @@
       ],
       "summary": "決算発表。コンセンサス比で方向が決まる(本文要確認)。",
       "analyzed_by": "rules",
-      "analyzed_at": "2026-12-08T23:59:47+09:00",
+      "analyzed_at": "2026-12-11T13:08:57+09:00",
       "earnings": {
         "period": "2027年４月期  第２四半期",
         "figures": [
@@ -1510,7 +1478,7 @@
       }
     },
     {
-      "id": "140120261204592081",
+      "id": "1299768",
       "time": "2026-12-07T15:40:00+09:00",
       "code": "5971",
       "company": "共和工業",
@@ -1532,10 +1500,10 @@
       ],
       "summary": "業績予想の修正。上下いずれかを本文で要確認。",
       "analyzed_by": "rules",
-      "analyzed_at": "2026-12-08T23:59:47+09:00"
+      "analyzed_at": "2026-12-11T13:08:57+09:00"
     },
     {
-      "id": "140120261207592530",
+      "id": "1299769",
       "time": "2026-12-07T15:40:00+09:00",
       "code": "7927",
       "company": "ムトー精工",
@@ -1560,813 +1528,7 @@
       ],
       "summary": "自己株式取得は需給改善・株主還元でポジティブ。",
       "analyzed_by": "rules",
-      "analyzed_at": "2026-12-08T23:59:47+09:00"
-    },
-    {
-      "id": "140120261204592198",
-      "time": "2026-12-07T15:30:00+09:00",
-      "code": "130A",
-      "company": "Ｇ－ＶＩＳ",
-      "title": "筋萎縮性側索硬化症（ALS）の治療に向けた新たな核酸医薬品の事業化方針に関するお知らせ",
-      "pdf_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261204592198.pdf",
-      "exchange": "東証",
-      "markets": "",
-      "source": "yanoshin",
-      "category": "その他開示",
-      "score": 35,
-      "impact": "low",
-      "direction": "unknown",
-      "urgent": false,
-      "confidence": 40,
-      "is_correction": false,
-      "tags": [],
-      "reasons": [
-        "その他開示"
-      ],
-      "summary": "定例・補足的な開示。株価への影響は限定的とみられる。",
-      "analyzed_by": "rules",
-      "analyzed_at": "2026-12-08T23:59:47+09:00"
-    },
-    {
-      "id": "140120261207592432",
-      "time": "2026-12-07T15:30:00+09:00",
-      "code": "138A",
-      "company": "Ｇ－光フードサービス",
-      "title": "2026年11月期11月度 売上速報についてのお知らせ",
-      "pdf_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261207592432.pdf",
-      "exchange": "東証",
-      "markets": "",
-      "source": "yanoshin",
-      "category": "その他開示",
-      "score": 35,
-      "impact": "low",
-      "direction": "unknown",
-      "urgent": false,
-      "confidence": 40,
-      "is_correction": false,
-      "tags": [],
-      "reasons": [
-        "その他開示"
-      ],
-      "summary": "定例・補足的な開示。株価への影響は限定的とみられる。",
-      "analyzed_by": "rules",
-      "analyzed_at": "2026-12-08T23:59:47+09:00"
-    },
-    {
-      "id": "140120261207592663",
-      "time": "2026-12-07T15:30:00+09:00",
-      "code": "1724",
-      "company": "シンクレイヤ",
-      "title": "取締役の職務委嘱変更に関するお知らせ",
-      "pdf_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261207592663.pdf",
-      "exchange": "東証",
-      "markets": "",
-      "source": "yanoshin",
-      "category": "その他開示",
-      "score": 35,
-      "impact": "low",
-      "direction": "unknown",
-      "urgent": false,
-      "confidence": 40,
-      "is_correction": false,
-      "tags": [],
-      "reasons": [
-        "その他開示"
-      ],
-      "summary": "定例・補足的な開示。株価への影響は限定的とみられる。",
-      "analyzed_by": "rules",
-      "analyzed_at": "2026-12-08T23:59:47+09:00"
-    },
-    {
-      "id": "140120261207592523",
-      "time": "2026-12-07T15:30:00+09:00",
-      "code": "2502",
-      "company": "アサヒ",
-      "title": "業績連動型株式報酬制度に係る自己株式の処分に関するお知らせ",
-      "pdf_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261207592523.pdf",
-      "exchange": "東証",
-      "markets": "",
-      "source": "yanoshin",
-      "category": "自己株処分",
-      "score": 61,
-      "impact": "medium",
-      "direction": "negative",
-      "urgent": false,
-      "confidence": 52,
-      "is_correction": false,
-      "tags": [],
-      "reasons": [
-        "自己株式の処分"
-      ],
-      "summary": "自己株式の処分。目的(提携/報酬等)を要確認。",
-      "analyzed_by": "rules",
-      "analyzed_at": "2026-12-08T23:59:47+09:00"
-    },
-    {
-      "id": "140120261207592529",
-      "time": "2026-12-07T15:30:00+09:00",
-      "code": "2502",
-      "company": "アサヒ",
-      "title": "株式報酬制度における株式取得に係る事項の決定に関するお知らせ",
-      "pdf_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261207592529.pdf",
-      "exchange": "東証",
-      "markets": "",
-      "source": "yanoshin",
-      "category": "M&A・統合",
-      "score": 83,
-      "impact": "high",
-      "direction": "positive",
-      "urgent": true,
-      "confidence": 55,
-      "is_correction": false,
-      "tags": [],
-      "reasons": [
-        "株式取得"
-      ],
-      "summary": "M&A・経営統合。条件次第で株価インパクト大。",
-      "analyzed_by": "rules",
-      "analyzed_at": "2026-12-08T23:59:47+09:00"
-    },
-    {
-      "id": "140120261207592376",
-      "time": "2026-12-07T15:30:00+09:00",
-      "code": "2669",
-      "company": "カネ美食品",
-      "title": "2026年11月度の売上高のお知らせ",
-      "pdf_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261207592376.pdf",
-      "exchange": "東証",
-      "markets": "",
-      "source": "yanoshin",
-      "category": "その他開示",
-      "score": 35,
-      "impact": "low",
-      "direction": "unknown",
-      "urgent": false,
-      "confidence": 40,
-      "is_correction": false,
-      "tags": [],
-      "reasons": [
-        "その他開示"
-      ],
-      "summary": "定例・補足的な開示。株価への影響は限定的とみられる。",
-      "analyzed_by": "rules",
-      "analyzed_at": "2026-12-08T23:59:47+09:00"
-    },
-    {
-      "id": "140120261207592392",
-      "time": "2026-12-07T15:30:00+09:00",
-      "code": "2735",
-      "company": "ワッツ",
-      "title": "2027年８月期11月度 月次売上高対前年同月比及び店舗数推移に関するお知らせ",
-      "pdf_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261207592392.pdf",
-      "exchange": "東証",
-      "markets": "",
-      "source": "yanoshin",
-      "category": "月次",
-      "score": 50,
-      "impact": "medium",
-      "direction": "unknown",
-      "urgent": false,
-      "confidence": 65,
-      "is_correction": false,
-      "tags": [],
-      "reasons": [
-        "月次"
-      ],
-      "summary": "月次・速報。トレンド確認材料。",
-      "analyzed_by": "rules",
-      "analyzed_at": "2026-12-08T23:59:47+09:00"
-    },
-    {
-      "id": "140120261207592461",
-      "time": "2026-12-07T15:30:00+09:00",
-      "code": "274A",
-      "company": "ガーデン",
-      "title": "2027年２月期11月度 直営店売上速報についてのお知らせ",
-      "pdf_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261207592461.pdf",
-      "exchange": "東証",
-      "markets": "",
-      "source": "yanoshin",
-      "category": "その他開示",
-      "score": 35,
-      "impact": "low",
-      "direction": "unknown",
-      "urgent": false,
-      "confidence": 40,
-      "is_correction": false,
-      "tags": [],
-      "reasons": [
-        "その他開示"
-      ],
-      "summary": "定例・補足的な開示。株価への影響は限定的とみられる。",
-      "analyzed_by": "rules",
-      "analyzed_at": "2026-12-08T23:59:47+09:00"
-    },
-    {
-      "id": "140120261207592340",
-      "time": "2026-12-07T15:30:00+09:00",
-      "code": "2782",
-      "company": "セリア",
-      "title": "2026年11月度の月次売上高前年比及び店舗数",
-      "pdf_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261207592340.pdf",
-      "exchange": "東証",
-      "markets": "",
-      "source": "yanoshin",
-      "category": "月次",
-      "score": 50,
-      "impact": "medium",
-      "direction": "unknown",
-      "urgent": false,
-      "confidence": 65,
-      "is_correction": false,
-      "tags": [],
-      "reasons": [
-        "月次"
-      ],
-      "summary": "月次・速報。トレンド確認材料。",
-      "analyzed_by": "rules",
-      "analyzed_at": "2026-12-08T23:59:47+09:00"
-    },
-    {
-      "id": "140120261204592083",
-      "time": "2026-12-07T15:30:00+09:00",
-      "code": "3002",
-      "company": "グンゼ",
-      "title": "自己株式の取得状況に関するお知らせ",
-      "pdf_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261204592083.pdf",
-      "exchange": "東証",
-      "markets": "",
-      "source": "yanoshin",
-      "category": "自社株買い",
-      "score": 53,
-      "impact": "medium",
-      "direction": "positive",
-      "urgent": false,
-      "confidence": 51,
-      "is_correction": true,
-      "tags": [
-        "自己株式の取得"
-      ],
-      "reasons": [
-        "自己株式の取得",
-        "減衰:状況に関するお知らせ"
-      ],
-      "summary": "自己株式取得は需給改善・株主還元でポジティブ。",
-      "analyzed_by": "rules",
-      "analyzed_at": "2026-12-08T23:59:47+09:00"
-    },
-    {
-      "id": "140120261207592689",
-      "time": "2026-12-07T15:30:00+09:00",
-      "code": "3093",
-      "company": "トレファク",
-      "title": "2026年11月 月次売上概況（単体）",
-      "pdf_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261207592689.pdf",
-      "exchange": "東証",
-      "markets": "",
-      "source": "yanoshin",
-      "category": "月次",
-      "score": 50,
-      "impact": "medium",
-      "direction": "unknown",
-      "urgent": false,
-      "confidence": 65,
-      "is_correction": false,
-      "tags": [],
-      "reasons": [
-        "月次"
-      ],
-      "summary": "月次・速報。トレンド確認材料。",
-      "analyzed_by": "rules",
-      "analyzed_at": "2026-12-08T23:59:47+09:00"
-    },
-    {
-      "id": "140120261207592582",
-      "time": "2026-12-07T15:30:00+09:00",
-      "code": "3133",
-      "company": "Ｇ－海帆",
-      "title": "連結子会社における運営店舗の事業譲渡及び特別利益の計上見込みに関するお知らせ",
-      "pdf_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261207592582.pdf",
-      "exchange": "東証",
-      "markets": "",
-      "source": "yanoshin",
-      "category": "M&A・統合",
-      "score": 80,
-      "impact": "high",
-      "direction": "unknown",
-      "urgent": true,
-      "confidence": 83,
-      "is_correction": false,
-      "tags": [
-        "特別利益"
-      ],
-      "reasons": [
-        "事業譲渡"
-      ],
-      "summary": "M&A・経営統合。条件次第で株価インパクト大。",
-      "analyzed_by": "rules",
-      "analyzed_at": "2026-12-08T23:59:47+09:00"
-    },
-    {
-      "id": "140120261204592191",
-      "time": "2026-12-07T15:30:00+09:00",
-      "code": "3160",
-      "company": "大光",
-      "title": "月次売上高及び前年比についてのお知らせ",
-      "pdf_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261204592191.pdf",
-      "exchange": "東証",
-      "markets": "",
-      "source": "yanoshin",
-      "category": "月次",
-      "score": 50,
-      "impact": "medium",
-      "direction": "unknown",
-      "urgent": false,
-      "confidence": 65,
-      "is_correction": false,
-      "tags": [],
-      "reasons": [
-        "月次"
-      ],
-      "summary": "月次・速報。トレンド確認材料。",
-      "analyzed_by": "rules",
-      "analyzed_at": "2026-12-08T23:59:47+09:00"
-    },
-    {
-      "id": "140120261207592559",
-      "time": "2026-12-07T15:30:00+09:00",
-      "code": "3193",
-      "company": "エターナルホスピＧ",
-      "title": "月次報告（2026年11月度）",
-      "pdf_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261207592559.pdf",
-      "exchange": "東証",
-      "markets": "",
-      "source": "yanoshin",
-      "category": "月次",
-      "score": 50,
-      "impact": "medium",
-      "direction": "unknown",
-      "urgent": false,
-      "confidence": 65,
-      "is_correction": false,
-      "tags": [],
-      "reasons": [
-        "月次"
-      ],
-      "summary": "月次・速報。トレンド確認材料。",
-      "analyzed_by": "rules",
-      "analyzed_at": "2026-12-08T23:59:47+09:00"
-    },
-    {
-      "id": "140120261207592627",
-      "time": "2026-12-07T15:30:00+09:00",
-      "code": "3197",
-      "company": "すかいらーくＨＤ",
-      "title": "2026年11月度　すかいらーくグループIRレポート",
-      "pdf_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261207592627.pdf",
-      "exchange": "東証",
-      "markets": "",
-      "source": "yanoshin",
-      "category": "その他開示",
-      "score": 35,
-      "impact": "low",
-      "direction": "unknown",
-      "urgent": false,
-      "confidence": 40,
-      "is_correction": false,
-      "tags": [],
-      "reasons": [
-        "その他開示"
-      ],
-      "summary": "定例・補足的な開示。株価への影響は限定的とみられる。",
-      "analyzed_by": "rules",
-      "analyzed_at": "2026-12-08T23:59:47+09:00"
-    },
-    {
-      "id": "140120261207592599",
-      "time": "2026-12-07T15:30:00+09:00",
-      "code": "3204",
-      "company": "トーア紡",
-      "title": "投資有価証券売却益（特別利益）の計上に関するお知らせ",
-      "pdf_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261207592599.pdf",
-      "exchange": "東証",
-      "markets": "",
-      "source": "yanoshin",
-      "category": "特別利益",
-      "score": 68,
-      "impact": "medium",
-      "direction": "positive",
-      "urgent": false,
-      "confidence": 54,
-      "is_correction": false,
-      "tags": [
-        "特別利益"
-      ],
-      "reasons": [
-        "特別利益"
-      ],
-      "summary": "特別利益の計上。一時的な利益押し上げ要因。",
-      "analyzed_by": "rules",
-      "analyzed_at": "2026-12-08T23:59:47+09:00"
-    },
-    {
-      "id": "140120261201589682",
-      "time": "2026-12-07T15:30:00+09:00",
-      "code": "3371",
-      "company": "ソフトクリエＨＤ",
-      "title": "配当方針の変更（累進配当の導入）及び配当予想の修正（増配）に関するお知らせ",
-      "pdf_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261201589682.pdf",
-      "exchange": "東証",
-      "markets": "",
-      "source": "yanoshin",
-      "category": "配当",
-      "score": 83,
-      "impact": "high",
-      "direction": "positive",
-      "urgent": true,
-      "confidence": 70,
-      "is_correction": false,
-      "tags": [
-        "増配"
-      ],
-      "reasons": [
-        "配当予想の修正"
-      ],
-      "summary": "増配・株主還元の強化でポジティブ。",
-      "analyzed_by": "rules",
-      "analyzed_at": "2026-12-08T23:59:47+09:00"
-    },
-    {
-      "id": "140120261201589707",
-      "time": "2026-12-07T15:30:00+09:00",
-      "code": "3371",
-      "company": "ソフトクリエＨＤ",
-      "title": "株式分割及び株式分割に伴う定款の一部変更並びに株主優待制度の一部変更（拡充）に関するお知らせ",
-      "pdf_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261201589707.pdf",
-      "exchange": "東証",
-      "markets": "",
-      "source": "yanoshin",
-      "category": "株式分割",
-      "score": 50,
-      "impact": "medium",
-      "direction": "positive",
-      "urgent": false,
-      "confidence": 72,
-      "is_correction": true,
-      "tags": [
-        "株式分割",
-        "株主優待"
-      ],
-      "reasons": [
-        "株式分割",
-        "減衰:定款"
-      ],
-      "summary": "株式分割。流動性向上で個人の買いを呼びやすい。",
-      "analyzed_by": "rules",
-      "analyzed_at": "2026-12-08T23:59:47+09:00"
-    },
-    {
-      "id": "140120261207592624",
-      "time": "2026-12-07T15:30:00+09:00",
-      "code": "3466",
-      "company": "Ｒ－ラサールロジ",
-      "title": "国内資産の取得（LPC1合同会社 B号匿名組合出資持分）に関するお知らせ",
-      "pdf_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261207592624.pdf",
-      "exchange": "東証",
-      "markets": "",
-      "source": "yanoshin",
-      "category": "その他開示",
-      "score": 38,
-      "impact": "low",
-      "direction": "positive",
-      "urgent": false,
-      "confidence": 51,
-      "is_correction": false,
-      "tags": [],
-      "reasons": [
-        "その他開示"
-      ],
-      "summary": "定例・補足的な開示。株価への影響は限定的とみられる。",
-      "analyzed_by": "rules",
-      "analyzed_at": "2026-12-08T23:59:47+09:00"
-    },
-    {
-      "id": "140120261207592600",
-      "time": "2026-12-07T15:30:00+09:00",
-      "code": "3466",
-      "company": "Ｒ－ラサールロジ",
-      "title": "国内不動産信託受益権の譲渡に係る譲渡先変更に関するお知らせ",
-      "pdf_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261207592600.pdf",
-      "exchange": "東証",
-      "markets": "",
-      "source": "yanoshin",
-      "category": "その他開示",
-      "score": 35,
-      "impact": "low",
-      "direction": "unknown",
-      "urgent": false,
-      "confidence": 40,
-      "is_correction": false,
-      "tags": [],
-      "reasons": [
-        "その他開示"
-      ],
-      "summary": "定例・補足的な開示。株価への影響は限定的とみられる。",
-      "analyzed_by": "rules",
-      "analyzed_at": "2026-12-08T23:59:47+09:00"
-    },
-    {
-      "id": "140120261207592580",
-      "time": "2026-12-07T15:30:00+09:00",
-      "code": "3484",
-      "company": "イノベーションＨＤ",
-      "title": "（開示事項の経過）第３回新株予約権（行使価額修正条項及び停止要請条項付）の取得及び消却に関するお知らせ",
-      "pdf_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261207592580.pdf",
-      "exchange": "東証",
-      "markets": "",
-      "source": "yanoshin",
-      "category": "増資・希薄化",
-      "score": 50,
-      "impact": "medium",
-      "direction": "positive",
-      "urgent": false,
-      "confidence": 35,
-      "is_correction": true,
-      "tags": [
-        "新株予約権"
-      ],
-      "reasons": [
-        "行使価額修正",
-        "減衰:開示事項の経過"
-      ],
-      "summary": "新株発行・希薄化は短期的に売られやすい。",
-      "analyzed_by": "rules",
-      "analyzed_at": "2026-12-08T23:59:47+09:00"
-    },
-    {
-      "id": "140120261204592019",
-      "time": "2026-12-07T15:30:00+09:00",
-      "code": "3542",
-      "company": "Ｇ－ＶＥＧＡ",
-      "title": "自己株式の取得状況及び取得終了に関するお知らせ",
-      "pdf_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261204592019.pdf",
-      "exchange": "東証",
-      "markets": "",
-      "source": "yanoshin",
-      "category": "自社株買い",
-      "score": 51,
-      "impact": "medium",
-      "direction": "positive",
-      "urgent": false,
-      "confidence": 51,
-      "is_correction": true,
-      "tags": [
-        "自己株式の取得"
-      ],
-      "reasons": [
-        "自己株式の取得",
-        "減衰:取得状況"
-      ],
-      "summary": "自己株式取得は需給改善・株主還元でポジティブ。",
-      "analyzed_by": "rules",
-      "analyzed_at": "2026-12-08T23:59:47+09:00"
-    },
-    {
-      "id": "140120261207592514",
-      "time": "2026-12-07T15:30:00+09:00",
-      "code": "3549",
-      "company": "クスリのアオキＨＤ",
-      "title": "2026年11月度 月次営業速報に関するお知らせ",
-      "pdf_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261207592514.pdf",
-      "exchange": "東証",
-      "markets": "",
-      "source": "yanoshin",
-      "category": "月次",
-      "score": 50,
-      "impact": "medium",
-      "direction": "unknown",
-      "urgent": false,
-      "confidence": 65,
-      "is_correction": false,
-      "tags": [],
-      "reasons": [
-        "月次"
-      ],
-      "summary": "月次・速報。トレンド確認材料。",
-      "analyzed_by": "rules",
-      "analyzed_at": "2026-12-08T23:59:47+09:00"
-    },
-    {
-      "id": "140120261204592205",
-      "time": "2026-12-07T15:30:00+09:00",
-      "code": "3608",
-      "company": "ＴＳＩ　ＨＤ",
-      "title": "月次売上情報（前年比）のお知らせ",
-      "pdf_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261204592205.pdf",
-      "exchange": "東証",
-      "markets": "",
-      "source": "yanoshin",
-      "category": "月次",
-      "score": 50,
-      "impact": "medium",
-      "direction": "unknown",
-      "urgent": false,
-      "confidence": 65,
-      "is_correction": false,
-      "tags": [],
-      "reasons": [
-        "月次"
-      ],
-      "summary": "月次・速報。トレンド確認材料。",
-      "analyzed_by": "rules",
-      "analyzed_at": "2026-12-08T23:59:47+09:00"
-    },
-    {
-      "id": "140120261207592623",
-      "time": "2026-12-07T15:30:00+09:00",
-      "code": "369A",
-      "company": "Ｇ－エータイ",
-      "title": "当社主要KPIに関するお知らせ（2026年11月実績）",
-      "pdf_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261207592623.pdf",
-      "exchange": "東証",
-      "markets": "",
-      "source": "yanoshin",
-      "category": "その他開示",
-      "score": 35,
-      "impact": "low",
-      "direction": "unknown",
-      "urgent": false,
-      "confidence": 40,
-      "is_correction": false,
-      "tags": [],
-      "reasons": [
-        "その他開示"
-      ],
-      "summary": "定例・補足的な開示。株価への影響は限定的とみられる。",
-      "analyzed_by": "rules",
-      "analyzed_at": "2026-12-08T23:59:47+09:00"
-    },
-    {
-      "id": "140120261207592611",
-      "time": "2026-12-07T15:30:00+09:00",
-      "code": "3817",
-      "company": "ＳＲＡＨＤ",
-      "title": "自己株式の取得状況に関するお知らせ",
-      "pdf_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261207592611.pdf",
-      "exchange": "東証",
-      "markets": "",
-      "source": "yanoshin",
-      "category": "自社株買い",
-      "score": 53,
-      "impact": "medium",
-      "direction": "positive",
-      "urgent": false,
-      "confidence": 51,
-      "is_correction": true,
-      "tags": [
-        "自己株式の取得"
-      ],
-      "reasons": [
-        "自己株式の取得",
-        "減衰:状況に関するお知らせ"
-      ],
-      "summary": "自己株式取得は需給改善・株主還元でポジティブ。",
-      "analyzed_by": "rules",
-      "analyzed_at": "2026-12-08T23:59:47+09:00"
-    },
-    {
-      "id": "140120261207592471",
-      "time": "2026-12-07T15:30:00+09:00",
-      "code": "4251",
-      "company": "恵和",
-      "title": "自己株式の取得状況に関するお知らせ",
-      "pdf_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261207592471.pdf",
-      "exchange": "東証",
-      "markets": "",
-      "source": "yanoshin",
-      "category": "自社株買い",
-      "score": 53,
-      "impact": "medium",
-      "direction": "positive",
-      "urgent": false,
-      "confidence": 51,
-      "is_correction": true,
-      "tags": [
-        "自己株式の取得"
-      ],
-      "reasons": [
-        "自己株式の取得",
-        "減衰:状況に関するお知らせ"
-      ],
-      "summary": "自己株式取得は需給改善・株主還元でポジティブ。",
-      "analyzed_by": "rules",
-      "analyzed_at": "2026-12-08T23:59:47+09:00"
-    },
-    {
-      "id": "140120261207592407",
-      "time": "2026-12-07T15:30:00+09:00",
-      "code": "4320",
-      "company": "ＣＥＨＤ",
-      "title": "資本金及び資本準備金の額の減少に関するお知らせ",
-      "pdf_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261207592407.pdf",
-      "exchange": "東証",
-      "markets": "",
-      "source": "yanoshin",
-      "category": "減資",
-      "score": 50,
-      "impact": "medium",
-      "direction": "neutral",
-      "urgent": false,
-      "confidence": 65,
-      "is_correction": false,
-      "tags": [],
-      "reasons": [
-        "資本準備金の額の減少"
-      ],
-      "summary": "資本金の減少。欠損填補や税務目的が多く影響は限定的なことも。",
-      "analyzed_by": "rules",
-      "analyzed_at": "2026-12-08T23:59:47+09:00"
-    },
-    {
-      "id": "140120261207592341",
-      "time": "2026-12-07T15:30:00+09:00",
-      "code": "4444",
-      "company": "Ｇ－インフォネットＧ",
-      "title": "第三者割当による第3回新株予約権及び第4回新株予約権（固定行使価額型）の払込完了に関するお知らせ",
-      "pdf_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261207592341.pdf",
-      "exchange": "東証",
-      "markets": "",
-      "source": "yanoshin",
-      "category": "増資・希薄化",
-      "score": 47,
-      "impact": "medium",
-      "direction": "negative",
-      "urgent": false,
-      "confidence": 54,
-      "is_correction": true,
-      "tags": [
-        "第三者割当",
-        "新株予約権"
-      ],
-      "reasons": [
-        "第三者割当",
-        "減衰:払込完了"
-      ],
-      "summary": "新株発行・希薄化は短期的に売られやすい。",
-      "analyzed_by": "rules",
-      "analyzed_at": "2026-12-08T23:59:47+09:00"
-    },
-    {
-      "id": "140120261207592347",
-      "time": "2026-12-07T15:30:00+09:00",
-      "code": "4922",
-      "company": "コーセーＨＤ",
-      "title": "株主優待制度の変更に関するお知らせ",
-      "pdf_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261207592347.pdf",
-      "exchange": "東証",
-      "markets": "",
-      "source": "yanoshin",
-      "category": "株主還元・優待",
-      "score": 58,
-      "impact": "medium",
-      "direction": "positive",
-      "urgent": false,
-      "confidence": 66,
-      "is_correction": false,
-      "tags": [
-        "株主優待"
-      ],
-      "reasons": [
-        "株主優待"
-      ],
-      "summary": "株主優待の新設・変更。個人投資家の関心材料。",
-      "analyzed_by": "rules",
-      "analyzed_at": "2026-12-08T23:59:47+09:00"
-    },
-    {
-      "id": "140120261207592419",
-      "time": "2026-12-07T15:30:00+09:00",
-      "code": "6050",
-      "company": "Ｅガーディアン",
-      "title": "2026年９月期 決算説明動画公開のお知らせ",
-      "pdf_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261207592419.pdf",
-      "exchange": "東証",
-      "markets": "",
-      "source": "yanoshin",
-      "category": "その他開示",
-      "score": 35,
-      "impact": "low",
-      "direction": "unknown",
-      "urgent": false,
-      "confidence": 40,
-      "is_correction": false,
-      "tags": [],
-      "reasons": [
-        "その他開示"
-      ],
-      "summary": "定例・補足的な開示。株価への影響は限定的とみられる。",
-      "analyzed_by": "rules",
-      "analyzed_at": "2026-12-08T23:59:47+09:00"
+      "analyzed_at": "2026-12-11T13:08:57+09:00"
     },
     {
       "id": "140120261207592693",
@@ -2388,303 +1550,6 @@
       "tags": [],
       "reasons": [
         "減衰:開示事項の経過"
-      ],
-      "summary": "定例・補足的な開示。株価への影響は限定的とみられる。",
-      "analyzed_by": "rules",
-      "analyzed_at": "2026-12-08T23:59:47+09:00"
-    },
-    {
-      "id": "140120261207592588",
-      "time": "2026-12-07T15:30:00+09:00",
-      "code": "6310",
-      "company": "井関農",
-      "title": "自己株式の取得状況に関するお知らせ",
-      "pdf_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261207592588.pdf",
-      "exchange": "東証",
-      "markets": "",
-      "source": "yanoshin",
-      "category": "自社株買い",
-      "score": 53,
-      "impact": "medium",
-      "direction": "positive",
-      "urgent": false,
-      "confidence": 51,
-      "is_correction": true,
-      "tags": [
-        "自己株式の取得"
-      ],
-      "reasons": [
-        "自己株式の取得",
-        "減衰:状況に関するお知らせ"
-      ],
-      "summary": "自己株式取得は需給改善・株主還元でポジティブ。",
-      "analyzed_by": "rules",
-      "analyzed_at": "2026-12-08T23:59:47+09:00"
-    },
-    {
-      "id": "140120261207592324",
-      "time": "2026-12-07T15:30:00+09:00",
-      "code": "6724",
-      "company": "エプソン",
-      "title": "自己株式の取得状況に関するお知らせ",
-      "pdf_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261207592324.pdf",
-      "exchange": "東証",
-      "markets": "",
-      "source": "yanoshin",
-      "category": "自社株買い",
-      "score": 53,
-      "impact": "medium",
-      "direction": "positive",
-      "urgent": false,
-      "confidence": 51,
-      "is_correction": true,
-      "tags": [
-        "自己株式の取得"
-      ],
-      "reasons": [
-        "自己株式の取得",
-        "減衰:状況に関するお知らせ"
-      ],
-      "summary": "自己株式取得は需給改善・株主還元でポジティブ。",
-      "analyzed_by": "rules",
-      "analyzed_at": "2026-12-08T23:59:47+09:00"
-    },
-    {
-      "id": "140120261020553320",
-      "time": "2026-12-07T15:30:00+09:00",
-      "code": "7064",
-      "company": "ハウテレビジョン",
-      "title": "譲渡制限付株式報酬としての新株式発行の払込完了に関するお知らせ",
-      "pdf_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261020553320.pdf",
-      "exchange": "東証",
-      "markets": "",
-      "source": "yanoshin",
-      "category": "増資・希薄化",
-      "score": 35,
-      "impact": "low",
-      "direction": "negative",
-      "urgent": false,
-      "confidence": 54,
-      "is_correction": true,
-      "tags": [],
-      "reasons": [
-        "新株式発行",
-        "減衰:譲渡制限付株式報酬"
-      ],
-      "summary": "新株発行・希薄化は短期的に売られやすい。",
-      "analyzed_by": "rules",
-      "analyzed_at": "2026-12-08T23:59:47+09:00"
-    },
-    {
-      "id": "140120261207592426",
-      "time": "2026-12-07T15:30:00+09:00",
-      "code": "7127",
-      "company": "一家ホールディングス",
-      "title": "（株）一家ダイニングプロジェクト　飲食事業部　月次報告（2026年11月度）",
-      "pdf_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261207592426.pdf",
-      "exchange": "東証",
-      "markets": "",
-      "source": "yanoshin",
-      "category": "月次",
-      "score": 50,
-      "impact": "medium",
-      "direction": "unknown",
-      "urgent": false,
-      "confidence": 65,
-      "is_correction": false,
-      "tags": [],
-      "reasons": [
-        "月次"
-      ],
-      "summary": "月次・速報。トレンド確認材料。",
-      "analyzed_by": "rules",
-      "analyzed_at": "2026-12-08T23:59:47+09:00"
-    },
-    {
-      "id": "140120261207592412",
-      "time": "2026-12-07T15:30:00+09:00",
-      "code": "7134",
-      "company": "アップガレージＧ",
-      "title": "2027年３月期 11月度月次売上状況（速報）等について",
-      "pdf_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261207592412.pdf",
-      "exchange": "東証",
-      "markets": "",
-      "source": "yanoshin",
-      "category": "月次",
-      "score": 50,
-      "impact": "medium",
-      "direction": "unknown",
-      "urgent": false,
-      "confidence": 65,
-      "is_correction": false,
-      "tags": [],
-      "reasons": [
-        "月次"
-      ],
-      "summary": "月次・速報。トレンド確認材料。",
-      "analyzed_by": "rules",
-      "analyzed_at": "2026-12-08T23:59:47+09:00"
-    },
-    {
-      "id": "140120261207592495",
-      "time": "2026-12-07T15:30:00+09:00",
-      "code": "7164",
-      "company": "全国保証",
-      "title": "自己株式の取得状況に関するお知らせ",
-      "pdf_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261207592495.pdf",
-      "exchange": "東証",
-      "markets": "",
-      "source": "yanoshin",
-      "category": "自社株買い",
-      "score": 53,
-      "impact": "medium",
-      "direction": "positive",
-      "urgent": false,
-      "confidence": 51,
-      "is_correction": true,
-      "tags": [
-        "自己株式の取得"
-      ],
-      "reasons": [
-        "自己株式の取得",
-        "減衰:状況に関するお知らせ"
-      ],
-      "summary": "自己株式取得は需給改善・株主還元でポジティブ。",
-      "analyzed_by": "rules",
-      "analyzed_at": "2026-12-08T23:59:47+09:00"
-    },
-    {
-      "id": "140120261204591664",
-      "time": "2026-12-07T15:30:00+09:00",
-      "code": "7282",
-      "company": "豊田合",
-      "title": "自己株式の取得状況に関するお知らせ",
-      "pdf_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261204591664.pdf",
-      "exchange": "東証",
-      "markets": "",
-      "source": "yanoshin",
-      "category": "自社株買い",
-      "score": 53,
-      "impact": "medium",
-      "direction": "positive",
-      "urgent": false,
-      "confidence": 51,
-      "is_correction": true,
-      "tags": [
-        "自己株式の取得"
-      ],
-      "reasons": [
-        "自己株式の取得",
-        "減衰:状況に関するお知らせ"
-      ],
-      "summary": "自己株式取得は需給改善・株主還元でポジティブ。",
-      "analyzed_by": "rules",
-      "analyzed_at": "2026-12-08T23:59:47+09:00"
-    },
-    {
-      "id": "140120261207592589",
-      "time": "2026-12-07T15:30:00+09:00",
-      "code": "7603",
-      "company": "ジーイエット",
-      "title": "新株予約権の行使価額の調整に関するお知らせ",
-      "pdf_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261207592589.pdf",
-      "exchange": "東証",
-      "markets": "",
-      "source": "yanoshin",
-      "category": "その他開示",
-      "score": 35,
-      "impact": "low",
-      "direction": "unknown",
-      "urgent": false,
-      "confidence": 40,
-      "is_correction": false,
-      "tags": [
-        "新株予約権"
-      ],
-      "reasons": [
-        "その他開示"
-      ],
-      "summary": "定例・補足的な開示。株価への影響は限定的とみられる。",
-      "analyzed_by": "rules",
-      "analyzed_at": "2026-12-08T23:59:47+09:00"
-    },
-    {
-      "id": "140120261207592519",
-      "time": "2026-12-07T15:30:00+09:00",
-      "code": "7603",
-      "company": "ジーイエット",
-      "title": "第三者割当による第13回新株予約権及び第14回新株予約権（行使価額修正条項付）の発行価額の払込完了に関するお知らせ",
-      "pdf_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261207592519.pdf",
-      "exchange": "東証",
-      "markets": "",
-      "source": "yanoshin",
-      "category": "増資・希薄化",
-      "score": 47,
-      "impact": "medium",
-      "direction": "negative",
-      "urgent": false,
-      "confidence": 54,
-      "is_correction": true,
-      "tags": [
-        "第三者割当",
-        "新株予約権"
-      ],
-      "reasons": [
-        "第三者割当",
-        "減衰:払込完了"
-      ],
-      "summary": "新株発行・希薄化は短期的に売られやすい。",
-      "analyzed_by": "rules",
-      "analyzed_at": "2026-12-08T23:59:47+09:00"
-    },
-    {
-      "id": "140120261204591744",
-      "time": "2026-12-07T15:30:00+09:00",
-      "code": "9221",
-      "company": "フルハシＥＰＯ",
-      "title": "第三者割当による新株式発行に係る払込完了に関するお知らせ",
-      "pdf_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261204591744.pdf",
-      "exchange": "東証",
-      "markets": "",
-      "source": "yanoshin",
-      "category": "増資・希薄化",
-      "score": 47,
-      "impact": "medium",
-      "direction": "negative",
-      "urgent": false,
-      "confidence": 54,
-      "is_correction": true,
-      "tags": [
-        "第三者割当"
-      ],
-      "reasons": [
-        "第三者割当",
-        "減衰:払込完了"
-      ],
-      "summary": "新株発行・希薄化は短期的に売られやすい。",
-      "analyzed_by": "rules",
-      "analyzed_at": "2026-12-08T23:59:47+09:00"
-    },
-    {
-      "id": "140120261207592431",
-      "time": "2026-12-07T15:30:00+09:00",
-      "code": "9245",
-      "company": "Ｇ－リベロ",
-      "title": "株式会社リベロ（証券コード9245）に対する開買付けに準ずる行為として政令で定める買集め行為に関するお知らせ",
-      "pdf_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261207592431.pdf",
-      "exchange": "東証",
-      "markets": "",
-      "source": "yanoshin",
-      "category": "その他開示",
-      "score": 35,
-      "impact": "low",
-      "direction": "unknown",
-      "urgent": false,
-      "confidence": 40,
-      "is_correction": false,
-      "tags": [],
-      "reasons": [
-        "その他開示"
       ],
       "summary": "定例・補足的な開示。株価への影響は限定的とみられる。",
       "analyzed_by": "rules",
@@ -2717,7 +1582,1110 @@
       "analyzed_at": "2026-12-08T23:59:47+09:00"
     },
     {
-      "id": "140120261207592504",
+      "id": "1299770",
+      "time": "2026-12-07T15:30:00+09:00",
+      "code": "130A",
+      "company": "Ｇ－ＶＩＳ",
+      "title": "筋萎縮性側索硬化症（ALS）の治療に向けた新たな核酸医薬品の事業化方針に関するお知らせ",
+      "pdf_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261204592198.pdf",
+      "exchange": "東証",
+      "markets": "",
+      "source": "yanoshin",
+      "category": "その他開示",
+      "score": 35,
+      "impact": "low",
+      "direction": "unknown",
+      "urgent": false,
+      "confidence": 40,
+      "is_correction": false,
+      "tags": [],
+      "reasons": [
+        "その他開示"
+      ],
+      "summary": "定例・補足的な開示。株価への影響は限定的とみられる。",
+      "analyzed_by": "rules",
+      "analyzed_at": "2026-12-11T13:08:57+09:00"
+    },
+    {
+      "id": "1299771",
+      "time": "2026-12-07T15:30:00+09:00",
+      "code": "138A",
+      "company": "Ｇ－光フードサービス",
+      "title": "2026年11月期11月度 売上速報についてのお知らせ",
+      "pdf_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261207592432.pdf",
+      "exchange": "東証",
+      "markets": "",
+      "source": "yanoshin",
+      "category": "その他開示",
+      "score": 35,
+      "impact": "low",
+      "direction": "unknown",
+      "urgent": false,
+      "confidence": 40,
+      "is_correction": false,
+      "tags": [],
+      "reasons": [
+        "その他開示"
+      ],
+      "summary": "定例・補足的な開示。株価への影響は限定的とみられる。",
+      "analyzed_by": "rules",
+      "analyzed_at": "2026-12-11T13:08:57+09:00"
+    },
+    {
+      "id": "1299772",
+      "time": "2026-12-07T15:30:00+09:00",
+      "code": "1724",
+      "company": "シンクレイヤ",
+      "title": "取締役の職務委嘱変更に関するお知らせ",
+      "pdf_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261207592663.pdf",
+      "exchange": "東証",
+      "markets": "",
+      "source": "yanoshin",
+      "category": "その他開示",
+      "score": 35,
+      "impact": "low",
+      "direction": "unknown",
+      "urgent": false,
+      "confidence": 40,
+      "is_correction": false,
+      "tags": [],
+      "reasons": [
+        "その他開示"
+      ],
+      "summary": "定例・補足的な開示。株価への影響は限定的とみられる。",
+      "analyzed_by": "rules",
+      "analyzed_at": "2026-12-11T13:08:57+09:00"
+    },
+    {
+      "id": "1299773",
+      "time": "2026-12-07T15:30:00+09:00",
+      "code": "2502",
+      "company": "アサヒ",
+      "title": "業績連動型株式報酬制度に係る自己株式の処分に関するお知らせ",
+      "pdf_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261207592523.pdf",
+      "exchange": "東証",
+      "markets": "",
+      "source": "yanoshin",
+      "category": "自己株処分",
+      "score": 61,
+      "impact": "medium",
+      "direction": "negative",
+      "urgent": false,
+      "confidence": 52,
+      "is_correction": false,
+      "tags": [],
+      "reasons": [
+        "自己株式の処分"
+      ],
+      "summary": "自己株式の処分。目的(提携/報酬等)を要確認。",
+      "analyzed_by": "rules",
+      "analyzed_at": "2026-12-11T13:08:57+09:00"
+    },
+    {
+      "id": "1299774",
+      "time": "2026-12-07T15:30:00+09:00",
+      "code": "2502",
+      "company": "アサヒ",
+      "title": "株式報酬制度における株式取得に係る事項の決定に関するお知らせ",
+      "pdf_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261207592529.pdf",
+      "exchange": "東証",
+      "markets": "",
+      "source": "yanoshin",
+      "category": "M&A・統合",
+      "score": 83,
+      "impact": "high",
+      "direction": "positive",
+      "urgent": true,
+      "confidence": 55,
+      "is_correction": false,
+      "tags": [],
+      "reasons": [
+        "株式取得"
+      ],
+      "summary": "M&A・経営統合。条件次第で株価インパクト大。",
+      "analyzed_by": "rules",
+      "analyzed_at": "2026-12-11T13:08:57+09:00"
+    },
+    {
+      "id": "1299775",
+      "time": "2026-12-07T15:30:00+09:00",
+      "code": "2669",
+      "company": "カネ美食品",
+      "title": "2026年11月度の売上高のお知らせ",
+      "pdf_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261207592376.pdf",
+      "exchange": "東証",
+      "markets": "",
+      "source": "yanoshin",
+      "category": "その他開示",
+      "score": 35,
+      "impact": "low",
+      "direction": "unknown",
+      "urgent": false,
+      "confidence": 40,
+      "is_correction": false,
+      "tags": [],
+      "reasons": [
+        "その他開示"
+      ],
+      "summary": "定例・補足的な開示。株価への影響は限定的とみられる。",
+      "analyzed_by": "rules",
+      "analyzed_at": "2026-12-11T13:08:57+09:00"
+    },
+    {
+      "id": "1299776",
+      "time": "2026-12-07T15:30:00+09:00",
+      "code": "2735",
+      "company": "ワッツ",
+      "title": "2027年８月期11月度 月次売上高対前年同月比及び店舗数推移に関するお知らせ",
+      "pdf_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261207592392.pdf",
+      "exchange": "東証",
+      "markets": "",
+      "source": "yanoshin",
+      "category": "月次",
+      "score": 50,
+      "impact": "medium",
+      "direction": "unknown",
+      "urgent": false,
+      "confidence": 65,
+      "is_correction": false,
+      "tags": [],
+      "reasons": [
+        "月次"
+      ],
+      "summary": "月次・速報。トレンド確認材料。",
+      "analyzed_by": "rules",
+      "analyzed_at": "2026-12-11T13:08:57+09:00"
+    },
+    {
+      "id": "1299777",
+      "time": "2026-12-07T15:30:00+09:00",
+      "code": "274A",
+      "company": "ガーデン",
+      "title": "2027年２月期11月度 直営店売上速報についてのお知らせ",
+      "pdf_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261207592461.pdf",
+      "exchange": "東証",
+      "markets": "",
+      "source": "yanoshin",
+      "category": "その他開示",
+      "score": 35,
+      "impact": "low",
+      "direction": "unknown",
+      "urgent": false,
+      "confidence": 40,
+      "is_correction": false,
+      "tags": [],
+      "reasons": [
+        "その他開示"
+      ],
+      "summary": "定例・補足的な開示。株価への影響は限定的とみられる。",
+      "analyzed_by": "rules",
+      "analyzed_at": "2026-12-11T13:08:57+09:00"
+    },
+    {
+      "id": "1299778",
+      "time": "2026-12-07T15:30:00+09:00",
+      "code": "2782",
+      "company": "セリア",
+      "title": "2026年11月度の月次売上高前年比及び店舗数",
+      "pdf_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261207592340.pdf",
+      "exchange": "東証",
+      "markets": "",
+      "source": "yanoshin",
+      "category": "月次",
+      "score": 50,
+      "impact": "medium",
+      "direction": "unknown",
+      "urgent": false,
+      "confidence": 65,
+      "is_correction": false,
+      "tags": [],
+      "reasons": [
+        "月次"
+      ],
+      "summary": "月次・速報。トレンド確認材料。",
+      "analyzed_by": "rules",
+      "analyzed_at": "2026-12-11T13:08:57+09:00"
+    },
+    {
+      "id": "1299779",
+      "time": "2026-12-07T15:30:00+09:00",
+      "code": "3002",
+      "company": "グンゼ",
+      "title": "自己株式の取得状況に関するお知らせ",
+      "pdf_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261204592083.pdf",
+      "exchange": "東証",
+      "markets": "",
+      "source": "yanoshin",
+      "category": "自社株買い",
+      "score": 53,
+      "impact": "medium",
+      "direction": "positive",
+      "urgent": false,
+      "confidence": 51,
+      "is_correction": true,
+      "tags": [
+        "自己株式の取得"
+      ],
+      "reasons": [
+        "自己株式の取得",
+        "減衰:状況に関するお知らせ"
+      ],
+      "summary": "自己株式取得は需給改善・株主還元でポジティブ。",
+      "analyzed_by": "rules",
+      "analyzed_at": "2026-12-11T13:08:57+09:00"
+    },
+    {
+      "id": "1299780",
+      "time": "2026-12-07T15:30:00+09:00",
+      "code": "3093",
+      "company": "トレファク",
+      "title": "2026年11月 月次売上概況（単体）",
+      "pdf_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261207592689.pdf",
+      "exchange": "東証",
+      "markets": "",
+      "source": "yanoshin",
+      "category": "月次",
+      "score": 50,
+      "impact": "medium",
+      "direction": "unknown",
+      "urgent": false,
+      "confidence": 65,
+      "is_correction": false,
+      "tags": [],
+      "reasons": [
+        "月次"
+      ],
+      "summary": "月次・速報。トレンド確認材料。",
+      "analyzed_by": "rules",
+      "analyzed_at": "2026-12-11T13:08:57+09:00"
+    },
+    {
+      "id": "1299781",
+      "time": "2026-12-07T15:30:00+09:00",
+      "code": "3133",
+      "company": "Ｇ－海帆",
+      "title": "連結子会社における運営店舗の事業譲渡及び特別利益の計上見込みに関するお知らせ",
+      "pdf_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261207592582.pdf",
+      "exchange": "東証",
+      "markets": "",
+      "source": "yanoshin",
+      "category": "M&A・統合",
+      "score": 80,
+      "impact": "high",
+      "direction": "unknown",
+      "urgent": true,
+      "confidence": 83,
+      "is_correction": false,
+      "tags": [
+        "特別利益"
+      ],
+      "reasons": [
+        "事業譲渡"
+      ],
+      "summary": "M&A・経営統合。条件次第で株価インパクト大。",
+      "analyzed_by": "rules",
+      "analyzed_at": "2026-12-11T13:08:57+09:00"
+    },
+    {
+      "id": "1299782",
+      "time": "2026-12-07T15:30:00+09:00",
+      "code": "3160",
+      "company": "大光",
+      "title": "月次売上高及び前年比についてのお知らせ",
+      "pdf_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261204592191.pdf",
+      "exchange": "東証",
+      "markets": "",
+      "source": "yanoshin",
+      "category": "月次",
+      "score": 50,
+      "impact": "medium",
+      "direction": "unknown",
+      "urgent": false,
+      "confidence": 65,
+      "is_correction": false,
+      "tags": [],
+      "reasons": [
+        "月次"
+      ],
+      "summary": "月次・速報。トレンド確認材料。",
+      "analyzed_by": "rules",
+      "analyzed_at": "2026-12-11T13:08:57+09:00"
+    },
+    {
+      "id": "1299783",
+      "time": "2026-12-07T15:30:00+09:00",
+      "code": "3193",
+      "company": "エターナルホスピＧ",
+      "title": "月次報告（2026年11月度）",
+      "pdf_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261207592559.pdf",
+      "exchange": "東証",
+      "markets": "",
+      "source": "yanoshin",
+      "category": "月次",
+      "score": 50,
+      "impact": "medium",
+      "direction": "unknown",
+      "urgent": false,
+      "confidence": 65,
+      "is_correction": false,
+      "tags": [],
+      "reasons": [
+        "月次"
+      ],
+      "summary": "月次・速報。トレンド確認材料。",
+      "analyzed_by": "rules",
+      "analyzed_at": "2026-12-11T13:08:57+09:00"
+    },
+    {
+      "id": "1299784",
+      "time": "2026-12-07T15:30:00+09:00",
+      "code": "3197",
+      "company": "すかいらーくＨＤ",
+      "title": "2026年11月度　すかいらーくグループIRレポート",
+      "pdf_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261207592627.pdf",
+      "exchange": "東証",
+      "markets": "",
+      "source": "yanoshin",
+      "category": "その他開示",
+      "score": 35,
+      "impact": "low",
+      "direction": "unknown",
+      "urgent": false,
+      "confidence": 40,
+      "is_correction": false,
+      "tags": [],
+      "reasons": [
+        "その他開示"
+      ],
+      "summary": "定例・補足的な開示。株価への影響は限定的とみられる。",
+      "analyzed_by": "rules",
+      "analyzed_at": "2026-12-11T13:08:57+09:00"
+    },
+    {
+      "id": "1299785",
+      "time": "2026-12-07T15:30:00+09:00",
+      "code": "3204",
+      "company": "トーア紡",
+      "title": "投資有価証券売却益（特別利益）の計上に関するお知らせ",
+      "pdf_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261207592599.pdf",
+      "exchange": "東証",
+      "markets": "",
+      "source": "yanoshin",
+      "category": "特別利益",
+      "score": 68,
+      "impact": "medium",
+      "direction": "positive",
+      "urgent": false,
+      "confidence": 54,
+      "is_correction": false,
+      "tags": [
+        "特別利益"
+      ],
+      "reasons": [
+        "特別利益"
+      ],
+      "summary": "特別利益の計上。一時的な利益押し上げ要因。",
+      "analyzed_by": "rules",
+      "analyzed_at": "2026-12-11T13:08:57+09:00"
+    },
+    {
+      "id": "1299786",
+      "time": "2026-12-07T15:30:00+09:00",
+      "code": "3371",
+      "company": "ソフトクリエＨＤ",
+      "title": "配当方針の変更（累進配当の導入）及び配当予想の修正（増配）に関するお知らせ",
+      "pdf_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261201589682.pdf",
+      "exchange": "東証",
+      "markets": "",
+      "source": "yanoshin",
+      "category": "配当",
+      "score": 83,
+      "impact": "high",
+      "direction": "positive",
+      "urgent": true,
+      "confidence": 70,
+      "is_correction": false,
+      "tags": [
+        "増配"
+      ],
+      "reasons": [
+        "配当予想の修正"
+      ],
+      "summary": "増配・株主還元の強化でポジティブ。",
+      "analyzed_by": "rules",
+      "analyzed_at": "2026-12-11T13:08:57+09:00"
+    },
+    {
+      "id": "1299787",
+      "time": "2026-12-07T15:30:00+09:00",
+      "code": "3371",
+      "company": "ソフトクリエＨＤ",
+      "title": "株式分割及び株式分割に伴う定款の一部変更並びに株主優待制度の一部変更（拡充）に関するお知らせ",
+      "pdf_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261201589707.pdf",
+      "exchange": "東証",
+      "markets": "",
+      "source": "yanoshin",
+      "category": "株式分割",
+      "score": 50,
+      "impact": "medium",
+      "direction": "positive",
+      "urgent": false,
+      "confidence": 72,
+      "is_correction": true,
+      "tags": [
+        "株式分割",
+        "株主優待"
+      ],
+      "reasons": [
+        "株式分割",
+        "減衰:定款"
+      ],
+      "summary": "株式分割。流動性向上で個人の買いを呼びやすい。",
+      "analyzed_by": "rules",
+      "analyzed_at": "2026-12-11T13:08:57+09:00"
+    },
+    {
+      "id": "1299788",
+      "time": "2026-12-07T15:30:00+09:00",
+      "code": "3466",
+      "company": "Ｒ－ラサールロジ",
+      "title": "国内資産の取得（LPC1合同会社 B号匿名組合出資持分）に関するお知らせ",
+      "pdf_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261207592624.pdf",
+      "exchange": "東証",
+      "markets": "",
+      "source": "yanoshin",
+      "category": "その他開示",
+      "score": 38,
+      "impact": "low",
+      "direction": "positive",
+      "urgent": false,
+      "confidence": 51,
+      "is_correction": false,
+      "tags": [],
+      "reasons": [
+        "その他開示"
+      ],
+      "summary": "定例・補足的な開示。株価への影響は限定的とみられる。",
+      "analyzed_by": "rules",
+      "analyzed_at": "2026-12-11T13:08:57+09:00"
+    },
+    {
+      "id": "1299789",
+      "time": "2026-12-07T15:30:00+09:00",
+      "code": "3466",
+      "company": "Ｒ－ラサールロジ",
+      "title": "国内不動産信託受益権の譲渡に係る譲渡先変更に関するお知らせ",
+      "pdf_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261207592600.pdf",
+      "exchange": "東証",
+      "markets": "",
+      "source": "yanoshin",
+      "category": "その他開示",
+      "score": 35,
+      "impact": "low",
+      "direction": "unknown",
+      "urgent": false,
+      "confidence": 40,
+      "is_correction": false,
+      "tags": [],
+      "reasons": [
+        "その他開示"
+      ],
+      "summary": "定例・補足的な開示。株価への影響は限定的とみられる。",
+      "analyzed_by": "rules",
+      "analyzed_at": "2026-12-11T13:08:57+09:00"
+    },
+    {
+      "id": "1299790",
+      "time": "2026-12-07T15:30:00+09:00",
+      "code": "3484",
+      "company": "イノベーションＨＤ",
+      "title": "（開示事項の経過）第３回新株予約権（行使価額修正条項及び停止要請条項付）の取得及び消却に関するお知らせ",
+      "pdf_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261207592580.pdf",
+      "exchange": "東証",
+      "markets": "",
+      "source": "yanoshin",
+      "category": "増資・希薄化",
+      "score": 50,
+      "impact": "medium",
+      "direction": "positive",
+      "urgent": false,
+      "confidence": 35,
+      "is_correction": true,
+      "tags": [
+        "新株予約権"
+      ],
+      "reasons": [
+        "行使価額修正",
+        "減衰:開示事項の経過"
+      ],
+      "summary": "新株発行・希薄化は短期的に売られやすい。",
+      "analyzed_by": "rules",
+      "analyzed_at": "2026-12-11T13:08:57+09:00"
+    },
+    {
+      "id": "1299791",
+      "time": "2026-12-07T15:30:00+09:00",
+      "code": "3542",
+      "company": "Ｇ－ＶＥＧＡ",
+      "title": "自己株式の取得状況及び取得終了に関するお知らせ",
+      "pdf_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261204592019.pdf",
+      "exchange": "東証",
+      "markets": "",
+      "source": "yanoshin",
+      "category": "自社株買い",
+      "score": 51,
+      "impact": "medium",
+      "direction": "positive",
+      "urgent": false,
+      "confidence": 51,
+      "is_correction": true,
+      "tags": [
+        "自己株式の取得"
+      ],
+      "reasons": [
+        "自己株式の取得",
+        "減衰:取得状況"
+      ],
+      "summary": "自己株式取得は需給改善・株主還元でポジティブ。",
+      "analyzed_by": "rules",
+      "analyzed_at": "2026-12-11T13:08:57+09:00"
+    },
+    {
+      "id": "1299792",
+      "time": "2026-12-07T15:30:00+09:00",
+      "code": "3549",
+      "company": "クスリのアオキＨＤ",
+      "title": "2026年11月度 月次営業速報に関するお知らせ",
+      "pdf_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261207592514.pdf",
+      "exchange": "東証",
+      "markets": "",
+      "source": "yanoshin",
+      "category": "月次",
+      "score": 50,
+      "impact": "medium",
+      "direction": "unknown",
+      "urgent": false,
+      "confidence": 65,
+      "is_correction": false,
+      "tags": [],
+      "reasons": [
+        "月次"
+      ],
+      "summary": "月次・速報。トレンド確認材料。",
+      "analyzed_by": "rules",
+      "analyzed_at": "2026-12-11T13:08:57+09:00"
+    },
+    {
+      "id": "1299793",
+      "time": "2026-12-07T15:30:00+09:00",
+      "code": "3608",
+      "company": "ＴＳＩ　ＨＤ",
+      "title": "月次売上情報（前年比）のお知らせ",
+      "pdf_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261204592205.pdf",
+      "exchange": "東証",
+      "markets": "",
+      "source": "yanoshin",
+      "category": "月次",
+      "score": 50,
+      "impact": "medium",
+      "direction": "unknown",
+      "urgent": false,
+      "confidence": 65,
+      "is_correction": false,
+      "tags": [],
+      "reasons": [
+        "月次"
+      ],
+      "summary": "月次・速報。トレンド確認材料。",
+      "analyzed_by": "rules",
+      "analyzed_at": "2026-12-11T13:08:57+09:00"
+    },
+    {
+      "id": "1299794",
+      "time": "2026-12-07T15:30:00+09:00",
+      "code": "369A",
+      "company": "Ｇ－エータイ",
+      "title": "当社主要KPIに関するお知らせ（2026年11月実績）",
+      "pdf_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261207592623.pdf",
+      "exchange": "東証",
+      "markets": "",
+      "source": "yanoshin",
+      "category": "その他開示",
+      "score": 35,
+      "impact": "low",
+      "direction": "unknown",
+      "urgent": false,
+      "confidence": 40,
+      "is_correction": false,
+      "tags": [],
+      "reasons": [
+        "その他開示"
+      ],
+      "summary": "定例・補足的な開示。株価への影響は限定的とみられる。",
+      "analyzed_by": "rules",
+      "analyzed_at": "2026-12-11T13:08:57+09:00"
+    },
+    {
+      "id": "1299795",
+      "time": "2026-12-07T15:30:00+09:00",
+      "code": "3817",
+      "company": "ＳＲＡＨＤ",
+      "title": "自己株式の取得状況に関するお知らせ",
+      "pdf_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261207592611.pdf",
+      "exchange": "東証",
+      "markets": "",
+      "source": "yanoshin",
+      "category": "自社株買い",
+      "score": 53,
+      "impact": "medium",
+      "direction": "positive",
+      "urgent": false,
+      "confidence": 51,
+      "is_correction": true,
+      "tags": [
+        "自己株式の取得"
+      ],
+      "reasons": [
+        "自己株式の取得",
+        "減衰:状況に関するお知らせ"
+      ],
+      "summary": "自己株式取得は需給改善・株主還元でポジティブ。",
+      "analyzed_by": "rules",
+      "analyzed_at": "2026-12-11T13:08:57+09:00"
+    },
+    {
+      "id": "1299796",
+      "time": "2026-12-07T15:30:00+09:00",
+      "code": "4251",
+      "company": "恵和",
+      "title": "自己株式の取得状況に関するお知らせ",
+      "pdf_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261207592471.pdf",
+      "exchange": "東証",
+      "markets": "",
+      "source": "yanoshin",
+      "category": "自社株買い",
+      "score": 53,
+      "impact": "medium",
+      "direction": "positive",
+      "urgent": false,
+      "confidence": 51,
+      "is_correction": true,
+      "tags": [
+        "自己株式の取得"
+      ],
+      "reasons": [
+        "自己株式の取得",
+        "減衰:状況に関するお知らせ"
+      ],
+      "summary": "自己株式取得は需給改善・株主還元でポジティブ。",
+      "analyzed_by": "rules",
+      "analyzed_at": "2026-12-11T13:08:57+09:00"
+    },
+    {
+      "id": "1299797",
+      "time": "2026-12-07T15:30:00+09:00",
+      "code": "4320",
+      "company": "ＣＥＨＤ",
+      "title": "資本金及び資本準備金の額の減少に関するお知らせ",
+      "pdf_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261207592407.pdf",
+      "exchange": "東証",
+      "markets": "",
+      "source": "yanoshin",
+      "category": "減資",
+      "score": 50,
+      "impact": "medium",
+      "direction": "neutral",
+      "urgent": false,
+      "confidence": 65,
+      "is_correction": false,
+      "tags": [],
+      "reasons": [
+        "資本準備金の額の減少"
+      ],
+      "summary": "資本金の減少。欠損填補や税務目的が多く影響は限定的なことも。",
+      "analyzed_by": "rules",
+      "analyzed_at": "2026-12-11T13:08:57+09:00"
+    },
+    {
+      "id": "1299798",
+      "time": "2026-12-07T15:30:00+09:00",
+      "code": "4444",
+      "company": "Ｇ－インフォネットＧ",
+      "title": "第三者割当による第3回新株予約権及び第4回新株予約権（固定行使価額型）の払込完了に関するお知らせ",
+      "pdf_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261207592341.pdf",
+      "exchange": "東証",
+      "markets": "",
+      "source": "yanoshin",
+      "category": "増資・希薄化",
+      "score": 47,
+      "impact": "medium",
+      "direction": "negative",
+      "urgent": false,
+      "confidence": 54,
+      "is_correction": true,
+      "tags": [
+        "第三者割当",
+        "新株予約権"
+      ],
+      "reasons": [
+        "第三者割当",
+        "減衰:払込完了"
+      ],
+      "summary": "新株発行・希薄化は短期的に売られやすい。",
+      "analyzed_by": "rules",
+      "analyzed_at": "2026-12-11T13:08:57+09:00"
+    },
+    {
+      "id": "1299799",
+      "time": "2026-12-07T15:30:00+09:00",
+      "code": "4922",
+      "company": "コーセーＨＤ",
+      "title": "株主優待制度の変更に関するお知らせ",
+      "pdf_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261207592347.pdf",
+      "exchange": "東証",
+      "markets": "",
+      "source": "yanoshin",
+      "category": "株主還元・優待",
+      "score": 58,
+      "impact": "medium",
+      "direction": "positive",
+      "urgent": false,
+      "confidence": 66,
+      "is_correction": false,
+      "tags": [
+        "株主優待"
+      ],
+      "reasons": [
+        "株主優待"
+      ],
+      "summary": "株主優待の新設・変更。個人投資家の関心材料。",
+      "analyzed_by": "rules",
+      "analyzed_at": "2026-12-11T13:08:57+09:00"
+    },
+    {
+      "id": "1299800",
+      "time": "2026-12-07T15:30:00+09:00",
+      "code": "6050",
+      "company": "Ｅガーディアン",
+      "title": "2026年９月期 決算説明動画公開のお知らせ",
+      "pdf_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261207592419.pdf",
+      "exchange": "東証",
+      "markets": "",
+      "source": "yanoshin",
+      "category": "その他開示",
+      "score": 35,
+      "impact": "low",
+      "direction": "unknown",
+      "urgent": false,
+      "confidence": 40,
+      "is_correction": false,
+      "tags": [],
+      "reasons": [
+        "その他開示"
+      ],
+      "summary": "定例・補足的な開示。株価への影響は限定的とみられる。",
+      "analyzed_by": "rules",
+      "analyzed_at": "2026-12-11T13:08:57+09:00"
+    },
+    {
+      "id": "1299802",
+      "time": "2026-12-07T15:30:00+09:00",
+      "code": "6310",
+      "company": "井関農",
+      "title": "自己株式の取得状況に関するお知らせ",
+      "pdf_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261207592588.pdf",
+      "exchange": "東証",
+      "markets": "",
+      "source": "yanoshin",
+      "category": "自社株買い",
+      "score": 53,
+      "impact": "medium",
+      "direction": "positive",
+      "urgent": false,
+      "confidence": 51,
+      "is_correction": true,
+      "tags": [
+        "自己株式の取得"
+      ],
+      "reasons": [
+        "自己株式の取得",
+        "減衰:状況に関するお知らせ"
+      ],
+      "summary": "自己株式取得は需給改善・株主還元でポジティブ。",
+      "analyzed_by": "rules",
+      "analyzed_at": "2026-12-11T13:08:57+09:00"
+    },
+    {
+      "id": "1299803",
+      "time": "2026-12-07T15:30:00+09:00",
+      "code": "6724",
+      "company": "エプソン",
+      "title": "自己株式の取得状況に関するお知らせ",
+      "pdf_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261207592324.pdf",
+      "exchange": "東証",
+      "markets": "",
+      "source": "yanoshin",
+      "category": "自社株買い",
+      "score": 53,
+      "impact": "medium",
+      "direction": "positive",
+      "urgent": false,
+      "confidence": 51,
+      "is_correction": true,
+      "tags": [
+        "自己株式の取得"
+      ],
+      "reasons": [
+        "自己株式の取得",
+        "減衰:状況に関するお知らせ"
+      ],
+      "summary": "自己株式取得は需給改善・株主還元でポジティブ。",
+      "analyzed_by": "rules",
+      "analyzed_at": "2026-12-11T13:08:57+09:00"
+    },
+    {
+      "id": "1299804",
+      "time": "2026-12-07T15:30:00+09:00",
+      "code": "7064",
+      "company": "ハウテレビジョン",
+      "title": "譲渡制限付株式報酬としての新株式発行の払込完了に関するお知らせ",
+      "pdf_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261020553320.pdf",
+      "exchange": "東証",
+      "markets": "",
+      "source": "yanoshin",
+      "category": "増資・希薄化",
+      "score": 35,
+      "impact": "low",
+      "direction": "negative",
+      "urgent": false,
+      "confidence": 54,
+      "is_correction": true,
+      "tags": [],
+      "reasons": [
+        "新株式発行",
+        "減衰:譲渡制限付株式報酬"
+      ],
+      "summary": "新株発行・希薄化は短期的に売られやすい。",
+      "analyzed_by": "rules",
+      "analyzed_at": "2026-12-11T13:08:57+09:00"
+    },
+    {
+      "id": "1299805",
+      "time": "2026-12-07T15:30:00+09:00",
+      "code": "7127",
+      "company": "一家ホールディングス",
+      "title": "（株）一家ダイニングプロジェクト　飲食事業部　月次報告（2026年11月度）",
+      "pdf_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261207592426.pdf",
+      "exchange": "東証",
+      "markets": "",
+      "source": "yanoshin",
+      "category": "月次",
+      "score": 50,
+      "impact": "medium",
+      "direction": "unknown",
+      "urgent": false,
+      "confidence": 65,
+      "is_correction": false,
+      "tags": [],
+      "reasons": [
+        "月次"
+      ],
+      "summary": "月次・速報。トレンド確認材料。",
+      "analyzed_by": "rules",
+      "analyzed_at": "2026-12-11T13:08:57+09:00"
+    },
+    {
+      "id": "1299806",
+      "time": "2026-12-07T15:30:00+09:00",
+      "code": "7134",
+      "company": "アップガレージＧ",
+      "title": "2027年３月期 11月度月次売上状況（速報）等について",
+      "pdf_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261207592412.pdf",
+      "exchange": "東証",
+      "markets": "",
+      "source": "yanoshin",
+      "category": "月次",
+      "score": 50,
+      "impact": "medium",
+      "direction": "unknown",
+      "urgent": false,
+      "confidence": 65,
+      "is_correction": false,
+      "tags": [],
+      "reasons": [
+        "月次"
+      ],
+      "summary": "月次・速報。トレンド確認材料。",
+      "analyzed_by": "rules",
+      "analyzed_at": "2026-12-11T13:08:57+09:00"
+    },
+    {
+      "id": "1299807",
+      "time": "2026-12-07T15:30:00+09:00",
+      "code": "7164",
+      "company": "全国保証",
+      "title": "自己株式の取得状況に関するお知らせ",
+      "pdf_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261207592495.pdf",
+      "exchange": "東証",
+      "markets": "",
+      "source": "yanoshin",
+      "category": "自社株買い",
+      "score": 53,
+      "impact": "medium",
+      "direction": "positive",
+      "urgent": false,
+      "confidence": 51,
+      "is_correction": true,
+      "tags": [
+        "自己株式の取得"
+      ],
+      "reasons": [
+        "自己株式の取得",
+        "減衰:状況に関するお知らせ"
+      ],
+      "summary": "自己株式取得は需給改善・株主還元でポジティブ。",
+      "analyzed_by": "rules",
+      "analyzed_at": "2026-12-11T13:08:57+09:00"
+    },
+    {
+      "id": "1299808",
+      "time": "2026-12-07T15:30:00+09:00",
+      "code": "7282",
+      "company": "豊田合",
+      "title": "自己株式の取得状況に関するお知らせ",
+      "pdf_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261204591664.pdf",
+      "exchange": "東証",
+      "markets": "",
+      "source": "yanoshin",
+      "category": "自社株買い",
+      "score": 53,
+      "impact": "medium",
+      "direction": "positive",
+      "urgent": false,
+      "confidence": 51,
+      "is_correction": true,
+      "tags": [
+        "自己株式の取得"
+      ],
+      "reasons": [
+        "自己株式の取得",
+        "減衰:状況に関するお知らせ"
+      ],
+      "summary": "自己株式取得は需給改善・株主還元でポジティブ。",
+      "analyzed_by": "rules",
+      "analyzed_at": "2026-12-11T13:08:57+09:00"
+    },
+    {
+      "id": "1299809",
+      "time": "2026-12-07T15:30:00+09:00",
+      "code": "7603",
+      "company": "ジーイエット",
+      "title": "新株予約権の行使価額の調整に関するお知らせ",
+      "pdf_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261207592589.pdf",
+      "exchange": "東証",
+      "markets": "",
+      "source": "yanoshin",
+      "category": "その他開示",
+      "score": 35,
+      "impact": "low",
+      "direction": "unknown",
+      "urgent": false,
+      "confidence": 40,
+      "is_correction": false,
+      "tags": [
+        "新株予約権"
+      ],
+      "reasons": [
+        "その他開示"
+      ],
+      "summary": "定例・補足的な開示。株価への影響は限定的とみられる。",
+      "analyzed_by": "rules",
+      "analyzed_at": "2026-12-11T13:08:57+09:00"
+    },
+    {
+      "id": "1299810",
+      "time": "2026-12-07T15:30:00+09:00",
+      "code": "7603",
+      "company": "ジーイエット",
+      "title": "第三者割当による第13回新株予約権及び第14回新株予約権（行使価額修正条項付）の発行価額の払込完了に関するお知らせ",
+      "pdf_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261207592519.pdf",
+      "exchange": "東証",
+      "markets": "",
+      "source": "yanoshin",
+      "category": "増資・希薄化",
+      "score": 47,
+      "impact": "medium",
+      "direction": "negative",
+      "urgent": false,
+      "confidence": 54,
+      "is_correction": true,
+      "tags": [
+        "第三者割当",
+        "新株予約権"
+      ],
+      "reasons": [
+        "第三者割当",
+        "減衰:払込完了"
+      ],
+      "summary": "新株発行・希薄化は短期的に売られやすい。",
+      "analyzed_by": "rules",
+      "analyzed_at": "2026-12-11T13:08:57+09:00"
+    },
+    {
+      "id": "1299811",
+      "time": "2026-12-07T15:30:00+09:00",
+      "code": "9221",
+      "company": "フルハシＥＰＯ",
+      "title": "第三者割当による新株式発行に係る払込完了に関するお知らせ",
+      "pdf_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261204591744.pdf",
+      "exchange": "東証",
+      "markets": "",
+      "source": "yanoshin",
+      "category": "増資・希薄化",
+      "score": 47,
+      "impact": "medium",
+      "direction": "negative",
+      "urgent": false,
+      "confidence": 54,
+      "is_correction": true,
+      "tags": [
+        "第三者割当"
+      ],
+      "reasons": [
+        "第三者割当",
+        "減衰:払込完了"
+      ],
+      "summary": "新株発行・希薄化は短期的に売られやすい。",
+      "analyzed_by": "rules",
+      "analyzed_at": "2026-12-11T13:08:57+09:00"
+    },
+    {
+      "id": "1299812",
+      "time": "2026-12-07T15:30:00+09:00",
+      "code": "9245",
+      "company": "Ｇ－リベロ",
+      "title": "株式会社リベロ（証券コード9245）に対する開買付けに準ずる行為として政令で定める買集め行為に関するお知らせ",
+      "pdf_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261207592431.pdf",
+      "exchange": "東証",
+      "markets": "",
+      "source": "yanoshin",
+      "category": "その他開示",
+      "score": 35,
+      "impact": "low",
+      "direction": "unknown",
+      "urgent": false,
+      "confidence": 40,
+      "is_correction": false,
+      "tags": [],
+      "reasons": [
+        "その他開示"
+      ],
+      "summary": "定例・補足的な開示。株価への影響は限定的とみられる。",
+      "analyzed_by": "rules",
+      "analyzed_at": "2026-12-11T13:08:57+09:00"
+    },
+    {
+      "id": "1299814",
       "time": "2026-12-07T15:30:00+09:00",
       "code": "9621",
       "company": "建設技研",
@@ -2741,10 +2709,10 @@
       ],
       "summary": "自己株式の消却。発行株数の減少で1株価値にプラス。",
       "analyzed_by": "rules",
-      "analyzed_at": "2026-12-08T23:59:47+09:00"
+      "analyzed_at": "2026-12-11T13:08:57+09:00"
     },
     {
-      "id": "140120261207592508",
+      "id": "1299815",
       "time": "2026-12-07T15:30:00+09:00",
       "code": "9621",
       "company": "建設技研",
@@ -2766,10 +2734,10 @@
       ],
       "summary": "株式の売出し・分売は短期的な需給悪化要因。",
       "analyzed_by": "rules",
-      "analyzed_at": "2026-12-08T23:59:47+09:00"
+      "analyzed_at": "2026-12-11T13:08:57+09:00"
     },
     {
-      "id": "140120261207592401",
+      "id": "1299816",
       "time": "2026-12-07T15:30:00+09:00",
       "code": "9876",
       "company": "コックス",
@@ -2791,116 +2759,7 @@
       ],
       "summary": "月次・速報。トレンド確認材料。",
       "analyzed_by": "rules",
-      "analyzed_at": "2026-12-08T23:59:47+09:00"
-    },
-    {
-      "id": "140120261204592097",
-      "time": "2026-12-07T15:00:00+09:00",
-      "code": "3066",
-      "company": "ＪＢイレブン",
-      "title": "2027年３月期 11月度 店舗月次売上・店舗数のお知らせ",
-      "pdf_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261204592097.pdf",
-      "exchange": "東証",
-      "markets": "",
-      "source": "yanoshin",
-      "category": "月次",
-      "score": 50,
-      "impact": "medium",
-      "direction": "unknown",
-      "urgent": false,
-      "confidence": 65,
-      "is_correction": false,
-      "tags": [],
-      "reasons": [
-        "月次"
-      ],
-      "summary": "月次・速報。トレンド確認材料。",
-      "analyzed_by": "rules",
-      "analyzed_at": "2026-12-08T23:59:47+09:00"
-    },
-    {
-      "id": "140120261207592618",
-      "time": "2026-12-07T15:00:00+09:00",
-      "code": "3988",
-      "company": "ＳＹＳＨＤ",
-      "title": "株式会社高橋技建の株式取得（子会社化）完了及び当該子会社役員人事に関するお知らせ",
-      "pdf_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261207592618.pdf",
-      "exchange": "東証",
-      "markets": "",
-      "source": "yanoshin",
-      "category": "M&A・統合",
-      "score": 65,
-      "impact": "medium",
-      "direction": "positive",
-      "urgent": false,
-      "confidence": 55,
-      "is_correction": true,
-      "tags": [
-        "子会社化"
-      ],
-      "reasons": [
-        "子会社化",
-        "減衰:人事"
-      ],
-      "summary": "M&A・経営統合。条件次第で株価インパクト大。",
-      "analyzed_by": "rules",
-      "analyzed_at": "2026-12-08T23:59:47+09:00"
-    },
-    {
-      "id": "140120261207592668",
-      "time": "2026-12-07T15:00:00+09:00",
-      "code": "4345",
-      "company": "シーティーエス",
-      "title": "自己株式の取得状況及び取得終了に関するお知らせ",
-      "pdf_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261207592668.pdf",
-      "exchange": "東証",
-      "markets": "",
-      "source": "yanoshin",
-      "category": "自社株買い",
-      "score": 51,
-      "impact": "medium",
-      "direction": "positive",
-      "urgent": false,
-      "confidence": 51,
-      "is_correction": true,
-      "tags": [
-        "自己株式の取得"
-      ],
-      "reasons": [
-        "自己株式の取得",
-        "減衰:取得状況"
-      ],
-      "summary": "自己株式取得は需給改善・株主還元でポジティブ。",
-      "analyzed_by": "rules",
-      "analyzed_at": "2026-12-08T23:59:47+09:00"
-    },
-    {
-      "id": "140120261207592481",
-      "time": "2026-12-07T15:00:00+09:00",
-      "code": "6143",
-      "company": "ソディック",
-      "title": "自己株式の取得状況及び取得終了に関するお知らせ",
-      "pdf_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261207592481.pdf",
-      "exchange": "東証",
-      "markets": "",
-      "source": "yanoshin",
-      "category": "自社株買い",
-      "score": 51,
-      "impact": "medium",
-      "direction": "positive",
-      "urgent": false,
-      "confidence": 51,
-      "is_correction": true,
-      "tags": [
-        "自己株式の取得"
-      ],
-      "reasons": [
-        "自己株式の取得",
-        "減衰:取得状況"
-      ],
-      "summary": "自己株式取得は需給改善・株主還元でポジティブ。",
-      "analyzed_by": "rules",
-      "analyzed_at": "2026-12-08T23:59:47+09:00"
+      "analyzed_at": "2026-12-11T13:08:57+09:00"
     },
     {
       "id": "140120261207592639",
@@ -2928,7 +2787,116 @@
       "analyzed_at": "2026-12-08T23:59:47+09:00"
     },
     {
-      "id": "140120261207592609",
+      "id": "1299756",
+      "time": "2026-12-07T15:00:00+09:00",
+      "code": "3066",
+      "company": "ＪＢイレブン",
+      "title": "2027年３月期 11月度 店舗月次売上・店舗数のお知らせ",
+      "pdf_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261204592097.pdf",
+      "exchange": "東証",
+      "markets": "",
+      "source": "yanoshin",
+      "category": "月次",
+      "score": 50,
+      "impact": "medium",
+      "direction": "unknown",
+      "urgent": false,
+      "confidence": 65,
+      "is_correction": false,
+      "tags": [],
+      "reasons": [
+        "月次"
+      ],
+      "summary": "月次・速報。トレンド確認材料。",
+      "analyzed_by": "rules",
+      "analyzed_at": "2026-12-11T13:08:57+09:00"
+    },
+    {
+      "id": "1299757",
+      "time": "2026-12-07T15:00:00+09:00",
+      "code": "3988",
+      "company": "ＳＹＳＨＤ",
+      "title": "株式会社高橋技建の株式取得（子会社化）完了及び当該子会社役員人事に関するお知らせ",
+      "pdf_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261207592618.pdf",
+      "exchange": "東証",
+      "markets": "",
+      "source": "yanoshin",
+      "category": "M&A・統合",
+      "score": 65,
+      "impact": "medium",
+      "direction": "positive",
+      "urgent": false,
+      "confidence": 55,
+      "is_correction": true,
+      "tags": [
+        "子会社化"
+      ],
+      "reasons": [
+        "子会社化",
+        "減衰:人事"
+      ],
+      "summary": "M&A・経営統合。条件次第で株価インパクト大。",
+      "analyzed_by": "rules",
+      "analyzed_at": "2026-12-11T13:08:57+09:00"
+    },
+    {
+      "id": "1299758",
+      "time": "2026-12-07T15:00:00+09:00",
+      "code": "4345",
+      "company": "シーティーエス",
+      "title": "自己株式の取得状況及び取得終了に関するお知らせ",
+      "pdf_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261207592668.pdf",
+      "exchange": "東証",
+      "markets": "",
+      "source": "yanoshin",
+      "category": "自社株買い",
+      "score": 51,
+      "impact": "medium",
+      "direction": "positive",
+      "urgent": false,
+      "confidence": 51,
+      "is_correction": true,
+      "tags": [
+        "自己株式の取得"
+      ],
+      "reasons": [
+        "自己株式の取得",
+        "減衰:取得状況"
+      ],
+      "summary": "自己株式取得は需給改善・株主還元でポジティブ。",
+      "analyzed_by": "rules",
+      "analyzed_at": "2026-12-11T13:08:57+09:00"
+    },
+    {
+      "id": "1299759",
+      "time": "2026-12-07T15:00:00+09:00",
+      "code": "6143",
+      "company": "ソディック",
+      "title": "自己株式の取得状況及び取得終了に関するお知らせ",
+      "pdf_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261207592481.pdf",
+      "exchange": "東証",
+      "markets": "",
+      "source": "yanoshin",
+      "category": "自社株買い",
+      "score": 51,
+      "impact": "medium",
+      "direction": "positive",
+      "urgent": false,
+      "confidence": 51,
+      "is_correction": true,
+      "tags": [
+        "自己株式の取得"
+      ],
+      "reasons": [
+        "自己株式の取得",
+        "減衰:取得状況"
+      ],
+      "summary": "自己株式取得は需給改善・株主還元でポジティブ。",
+      "analyzed_by": "rules",
+      "analyzed_at": "2026-12-11T13:08:57+09:00"
+    },
+    {
+      "id": "1299761",
       "time": "2026-12-07T15:00:00+09:00",
       "code": "8203",
       "company": "ＭｒＭａｘＨＤ",
@@ -2950,10 +2918,10 @@
       ],
       "summary": "月次・速報。トレンド確認材料。",
       "analyzed_by": "rules",
-      "analyzed_at": "2026-12-08T23:59:47+09:00"
+      "analyzed_at": "2026-12-11T13:08:57+09:00"
     },
     {
-      "id": "140120261203591143",
+      "id": "1299762",
       "time": "2026-12-07T15:00:00+09:00",
       "code": "9428",
       "company": "クロップス",
@@ -2977,10 +2945,10 @@
       ],
       "summary": "特別利益の計上。一時的な利益押し上げ要因。",
       "analyzed_by": "rules",
-      "analyzed_at": "2026-12-08T23:59:47+09:00"
+      "analyzed_at": "2026-12-11T13:08:57+09:00"
     },
     {
-      "id": "140120261203591158",
+      "id": "1299763",
       "time": "2026-12-07T15:00:00+09:00",
       "code": "9428",
       "company": "クロップス",
@@ -3002,10 +2970,10 @@
       ],
       "summary": "業績予想の修正。上下いずれかを本文で要確認。",
       "analyzed_by": "rules",
-      "analyzed_at": "2026-12-08T23:59:47+09:00"
+      "analyzed_at": "2026-12-11T13:08:57+09:00"
     },
     {
-      "id": "140120261207592333",
+      "id": "1299754",
       "time": "2026-12-07T14:30:00+09:00",
       "code": "3181",
       "company": "買取王国",
@@ -3027,10 +2995,10 @@
       ],
       "summary": "月次・速報。トレンド確認材料。",
       "analyzed_by": "rules",
-      "analyzed_at": "2026-12-08T23:59:47+09:00"
+      "analyzed_at": "2026-12-11T13:08:57+09:00"
     },
     {
-      "id": "140120261207592440",
+      "id": "1299755",
       "time": "2026-12-07T14:30:00+09:00",
       "code": "8200",
       "company": "リンガーハット",
@@ -3052,32 +3020,7 @@
       ],
       "summary": "月次・速報。トレンド確認材料。",
       "analyzed_by": "rules",
-      "analyzed_at": "2026-12-08T23:59:47+09:00"
-    },
-    {
-      "id": "140120261207592486",
-      "time": "2026-12-07T14:00:00+09:00",
-      "code": "2998",
-      "company": "Ｇ－クリアル",
-      "title": "当社主要ＫＰＩ（2026年11月度）に関するお知らせ",
-      "pdf_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261207592486.pdf",
-      "exchange": "東証",
-      "markets": "",
-      "source": "yanoshin",
-      "category": "その他開示",
-      "score": 35,
-      "impact": "low",
-      "direction": "unknown",
-      "urgent": false,
-      "confidence": 40,
-      "is_correction": false,
-      "tags": [],
-      "reasons": [
-        "その他開示"
-      ],
-      "summary": "定例・補足的な開示。株価への影響は限定的とみられる。",
-      "analyzed_by": "rules",
-      "analyzed_at": "2026-12-08T23:59:47+09:00"
+      "analyzed_at": "2026-12-11T13:08:57+09:00"
     },
     {
       "id": "140120261207592602",
@@ -3107,7 +3050,32 @@
       "analyzed_at": "2026-12-08T23:59:47+09:00"
     },
     {
-      "id": "140120261207592351",
+      "id": "1299750",
+      "time": "2026-12-07T14:00:00+09:00",
+      "code": "2998",
+      "company": "Ｇ－クリアル",
+      "title": "当社主要ＫＰＩ（2026年11月度）に関するお知らせ",
+      "pdf_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261207592486.pdf",
+      "exchange": "東証",
+      "markets": "",
+      "source": "yanoshin",
+      "category": "その他開示",
+      "score": 35,
+      "impact": "low",
+      "direction": "unknown",
+      "urgent": false,
+      "confidence": 40,
+      "is_correction": false,
+      "tags": [],
+      "reasons": [
+        "その他開示"
+      ],
+      "summary": "定例・補足的な開示。株価への影響は限定的とみられる。",
+      "analyzed_by": "rules",
+      "analyzed_at": "2026-12-11T13:08:57+09:00"
+    },
+    {
+      "id": "1299752",
       "time": "2026-12-07T14:00:00+09:00",
       "code": "6981",
       "company": "村田製",
@@ -3132,10 +3100,10 @@
       ],
       "summary": "自己株式取得は需給改善・株主還元でポジティブ。",
       "analyzed_by": "rules",
-      "analyzed_at": "2026-12-08T23:59:47+09:00"
+      "analyzed_at": "2026-12-11T13:08:57+09:00"
     },
     {
-      "id": "140120261202590596",
+      "id": "1299753",
       "time": "2026-12-07T14:00:00+09:00",
       "code": "7506",
       "company": "ハウスローゼ",
@@ -3157,60 +3125,7 @@
       ],
       "summary": "定例・補足的な開示。株価への影響は限定的とみられる。",
       "analyzed_by": "rules",
-      "analyzed_at": "2026-12-08T23:59:47+09:00"
-    },
-    {
-      "id": "140120261202590433",
-      "time": "2026-12-07T13:00:00+09:00",
-      "code": "4212",
-      "company": "積水樹脂",
-      "title": "自己株式の取得状況に関するお知らせ",
-      "pdf_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261202590433.pdf",
-      "exchange": "東証",
-      "markets": "",
-      "source": "yanoshin",
-      "category": "自社株買い",
-      "score": 53,
-      "impact": "medium",
-      "direction": "positive",
-      "urgent": false,
-      "confidence": 51,
-      "is_correction": true,
-      "tags": [
-        "自己株式の取得"
-      ],
-      "reasons": [
-        "自己株式の取得",
-        "減衰:状況に関するお知らせ"
-      ],
-      "summary": "自己株式取得は需給改善・株主還元でポジティブ。",
-      "analyzed_by": "rules",
-      "analyzed_at": "2026-12-08T23:59:47+09:00"
-    },
-    {
-      "id": "140120261204592158",
-      "time": "2026-12-07T13:00:00+09:00",
-      "code": "5283",
-      "company": "高見澤",
-      "title": "中国子会社の設立に関するお知らせ",
-      "pdf_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261204592158.pdf",
-      "exchange": "東証",
-      "markets": "",
-      "source": "yanoshin",
-      "category": "その他開示",
-      "score": 35,
-      "impact": "low",
-      "direction": "unknown",
-      "urgent": false,
-      "confidence": 40,
-      "is_correction": false,
-      "tags": [],
-      "reasons": [
-        "その他開示"
-      ],
-      "summary": "定例・補足的な開示。株価への影響は限定的とみられる。",
-      "analyzed_by": "rules",
-      "analyzed_at": "2026-12-08T23:59:47+09:00"
+      "analyzed_at": "2026-12-11T13:08:57+09:00"
     },
     {
       "id": "140120261207592552",
@@ -3290,7 +3205,60 @@
       "analyzed_at": "2026-12-08T23:59:47+09:00"
     },
     {
-      "id": "140120261207592402",
+      "id": "1299745",
+      "time": "2026-12-07T13:00:00+09:00",
+      "code": "4212",
+      "company": "積水樹脂",
+      "title": "自己株式の取得状況に関するお知らせ",
+      "pdf_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261202590433.pdf",
+      "exchange": "東証",
+      "markets": "",
+      "source": "yanoshin",
+      "category": "自社株買い",
+      "score": 53,
+      "impact": "medium",
+      "direction": "positive",
+      "urgent": false,
+      "confidence": 51,
+      "is_correction": true,
+      "tags": [
+        "自己株式の取得"
+      ],
+      "reasons": [
+        "自己株式の取得",
+        "減衰:状況に関するお知らせ"
+      ],
+      "summary": "自己株式取得は需給改善・株主還元でポジティブ。",
+      "analyzed_by": "rules",
+      "analyzed_at": "2026-12-11T13:08:57+09:00"
+    },
+    {
+      "id": "1299746",
+      "time": "2026-12-07T13:00:00+09:00",
+      "code": "5283",
+      "company": "高見澤",
+      "title": "中国子会社の設立に関するお知らせ",
+      "pdf_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261204592158.pdf",
+      "exchange": "東証",
+      "markets": "",
+      "source": "yanoshin",
+      "category": "その他開示",
+      "score": 35,
+      "impact": "low",
+      "direction": "unknown",
+      "urgent": false,
+      "confidence": 40,
+      "is_correction": false,
+      "tags": [],
+      "reasons": [
+        "その他開示"
+      ],
+      "summary": "定例・補足的な開示。株価への影響は限定的とみられる。",
+      "analyzed_by": "rules",
+      "analyzed_at": "2026-12-11T13:08:57+09:00"
+    },
+    {
+      "id": "1299749",
       "time": "2026-12-07T13:00:00+09:00",
       "code": "9904",
       "company": "ベリテ",
@@ -3312,10 +3280,10 @@
       ],
       "summary": "定例・補足的な開示。株価への影響は限定的とみられる。",
       "analyzed_by": "rules",
-      "analyzed_at": "2026-12-08T23:59:47+09:00"
+      "analyzed_at": "2026-12-11T13:08:57+09:00"
     },
     {
-      "id": "140120261207592553",
+      "id": "1299739",
       "time": "2026-12-07T12:50:00+09:00",
       "code": "4884",
       "company": "Ｇ－クリングル",
@@ -3341,7 +3309,7 @@
       ],
       "summary": "新株発行・希薄化は短期的に売られやすい。",
       "analyzed_by": "rules",
-      "analyzed_at": "2026-12-08T23:59:47+09:00"
+      "analyzed_at": "2026-12-11T13:08:57+09:00"
     },
     {
       "id": "140120261204591770",
@@ -3369,7 +3337,7 @@
       "analyzed_at": "2026-12-08T23:59:47+09:00"
     },
     {
-      "id": "140120261207592556",
+      "id": "1299741",
       "time": "2026-12-07T12:40:00+09:00",
       "code": "7856",
       "company": "萩原工業",
@@ -3391,7 +3359,7 @@
       ],
       "summary": "決算発表。コンセンサス比で方向が決まる(本文要確認)。",
       "analyzed_by": "rules",
-      "analyzed_at": "2026-12-08T23:59:47+09:00",
+      "analyzed_at": "2026-12-11T13:08:57+09:00",
       "earnings": {
         "period": "2026年10月期",
         "figures": [
@@ -3404,7 +3372,7 @@
       }
     },
     {
-      "id": "140120261207592503",
+      "id": "1299742",
       "time": "2026-12-07T12:30:00+09:00",
       "code": "2437",
       "company": "シンワワイズ",
@@ -3426,10 +3394,10 @@
       ],
       "summary": "定例・補足的な開示。株価への影響は限定的とみられる。",
       "analyzed_by": "rules",
-      "analyzed_at": "2026-12-08T23:59:47+09:00"
+      "analyzed_at": "2026-12-11T13:08:57+09:00"
     },
     {
-      "id": "140120261106566843",
+      "id": "1299743",
       "time": "2026-12-07T12:30:00+09:00",
       "code": "3287",
       "company": "Ｒ－星野",
@@ -3451,10 +3419,10 @@
       ],
       "summary": "定例・補足的な開示。株価への影響は限定的とみられる。",
       "analyzed_by": "rules",
-      "analyzed_at": "2026-12-08T23:59:47+09:00"
+      "analyzed_at": "2026-12-11T13:08:57+09:00"
     },
     {
-      "id": "140120261204591696",
+      "id": "1299744",
       "time": "2026-12-07T12:30:00+09:00",
       "code": "8255",
       "company": "アクシアル",
@@ -3476,35 +3444,7 @@
       ],
       "summary": "月次・速報。トレンド確認材料。",
       "analyzed_by": "rules",
-      "analyzed_at": "2026-12-08T23:59:47+09:00"
-    },
-    {
-      "id": "140120261202590945",
-      "time": "2026-12-07T12:00:00+09:00",
-      "code": "1417",
-      "company": "ミライト・ワン",
-      "title": "自己株式の取得状況に関するお知らせ",
-      "pdf_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261202590945.pdf",
-      "exchange": "東証",
-      "markets": "",
-      "source": "yanoshin",
-      "category": "自社株買い",
-      "score": 53,
-      "impact": "medium",
-      "direction": "positive",
-      "urgent": false,
-      "confidence": 51,
-      "is_correction": true,
-      "tags": [
-        "自己株式の取得"
-      ],
-      "reasons": [
-        "自己株式の取得",
-        "減衰:状況に関するお知らせ"
-      ],
-      "summary": "自己株式取得は需給改善・株主還元でポジティブ。",
-      "analyzed_by": "rules",
-      "analyzed_at": "2026-12-08T23:59:47+09:00"
+      "analyzed_at": "2026-12-11T13:08:57+09:00"
     },
     {
       "id": "140120261207592468",
@@ -3530,6 +3470,34 @@
       "summary": "ETF/ETNの定例開示。個別株の材料性は無い。",
       "analyzed_by": "rules",
       "analyzed_at": "2026-12-08T23:59:47+09:00"
+    },
+    {
+      "id": "1299737",
+      "time": "2026-12-07T12:00:00+09:00",
+      "code": "1417",
+      "company": "ミライト・ワン",
+      "title": "自己株式の取得状況に関するお知らせ",
+      "pdf_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261202590945.pdf",
+      "exchange": "東証",
+      "markets": "",
+      "source": "yanoshin",
+      "category": "自社株買い",
+      "score": 53,
+      "impact": "medium",
+      "direction": "positive",
+      "urgent": false,
+      "confidence": 51,
+      "is_correction": true,
+      "tags": [
+        "自己株式の取得"
+      ],
+      "reasons": [
+        "自己株式の取得",
+        "減衰:状況に関するお知らせ"
+      ],
+      "summary": "自己株式取得は需給改善・株主還元でポジティブ。",
+      "analyzed_by": "rules",
+      "analyzed_at": "2026-12-11T13:08:57+09:00"
     },
     {
       "id": "140120261207592455",
@@ -3632,7 +3600,7 @@
       "analyzed_at": "2026-12-08T23:59:47+09:00"
     },
     {
-      "id": "140120261207592398",
+      "id": "1299735",
       "time": "2026-12-07T11:30:00+09:00",
       "code": "7636",
       "company": "ハンズマン",
@@ -3654,10 +3622,10 @@
       ],
       "summary": "定例・補足的な開示。株価への影響は限定的とみられる。",
       "analyzed_by": "rules",
-      "analyzed_at": "2026-12-08T23:59:47+09:00"
+      "analyzed_at": "2026-12-11T13:08:57+09:00"
     },
     {
-      "id": "140120261207592447",
+      "id": "1299736",
       "time": "2026-12-07T11:30:00+09:00",
       "code": "9832",
       "company": "オートバックス",
@@ -3679,10 +3647,10 @@
       ],
       "summary": "月次・速報。トレンド確認材料。",
       "analyzed_by": "rules",
-      "analyzed_at": "2026-12-08T23:59:47+09:00"
+      "analyzed_at": "2026-12-11T13:08:57+09:00"
     },
     {
-      "id": "140120261204592115",
+      "id": "1299728",
       "time": "2026-12-07T11:00:00+09:00",
       "code": "7502",
       "company": "プラザＨＤ",
@@ -3706,10 +3674,10 @@
       ],
       "summary": "M&A・経営統合。条件次第で株価インパクト大。",
       "analyzed_by": "rules",
-      "analyzed_at": "2026-12-08T23:59:47+09:00"
+      "analyzed_at": "2026-12-11T13:08:57+09:00"
     },
     {
-      "id": "140120261204592117",
+      "id": "1299729",
       "time": "2026-12-07T11:00:00+09:00",
       "code": "7502",
       "company": "プラザＨＤ",
@@ -3733,10 +3701,10 @@
       ],
       "summary": "M&A・経営統合。条件次第で株価インパクト大。",
       "analyzed_by": "rules",
-      "analyzed_at": "2026-12-08T23:59:47+09:00"
+      "analyzed_at": "2026-12-11T13:08:57+09:00"
     },
     {
-      "id": "140120261202590779",
+      "id": "1299730",
       "time": "2026-12-07T11:00:00+09:00",
       "code": "9532",
       "company": "大瓦斯",
@@ -3761,10 +3729,10 @@
       ],
       "summary": "自己株式取得は需給改善・株主還元でポジティブ。",
       "analyzed_by": "rules",
-      "analyzed_at": "2026-12-08T23:59:47+09:00"
+      "analyzed_at": "2026-12-11T13:08:57+09:00"
     },
     {
-      "id": "140120261207592367",
+      "id": "1299727",
       "time": "2026-12-07T10:55:00+09:00",
       "code": "7809",
       "company": "壽屋",
@@ -3787,7 +3755,7 @@
       ],
       "summary": "主要株主・親会社の異動。支配構造の変化。",
       "analyzed_by": "rules",
-      "analyzed_at": "2026-12-08T23:59:47+09:00"
+      "analyzed_at": "2026-12-11T13:08:57+09:00"
     },
     {
       "id": "140120261207592379",
@@ -3815,7 +3783,7 @@
       "analyzed_at": "2026-12-08T23:59:47+09:00"
     },
     {
-      "id": "140120261204592244",
+      "id": "1299725",
       "time": "2026-12-07T10:30:00+09:00",
       "code": "8219",
       "company": "青山商",
@@ -3837,10 +3805,10 @@
       ],
       "summary": "月次・速報。トレンド確認材料。",
       "analyzed_by": "rules",
-      "analyzed_at": "2026-12-08T23:59:47+09:00"
+      "analyzed_at": "2026-12-11T13:08:57+09:00"
     },
     {
-      "id": "140120261207592381",
+      "id": "1299726",
       "time": "2026-12-07T10:30:00+09:00",
       "code": "9036",
       "company": "東部ネット",
@@ -3862,10 +3830,10 @@
       ],
       "summary": "定例・補足的な開示。株価への影響は限定的とみられる。",
       "analyzed_by": "rules",
-      "analyzed_at": "2026-12-08T23:59:47+09:00"
+      "analyzed_at": "2026-12-11T13:08:57+09:00"
     },
     {
-      "id": "140120261207592384",
+      "id": "1299717",
       "time": "2026-12-07T10:20:00+09:00",
       "code": "587A",
       "company": "インベスコＱＱＱ",
@@ -3887,7 +3855,7 @@
       ],
       "summary": "定例・補足的な開示。株価への影響は限定的とみられる。",
       "analyzed_by": "rules",
-      "analyzed_at": "2026-12-08T23:59:47+09:00"
+      "analyzed_at": "2026-12-11T13:08:57+09:00"
     },
     {
       "id": "140120261207592389",
@@ -3965,7 +3933,7 @@
       "analyzed_at": "2026-12-08T23:59:47+09:00"
     },
     {
-      "id": "140120261204592110",
+      "id": "1299721",
       "time": "2026-12-07T10:00:00+09:00",
       "code": "6859",
       "company": "エスペック",
@@ -3990,10 +3958,10 @@
       ],
       "summary": "自己株式取得は需給改善・株主還元でポジティブ。",
       "analyzed_by": "rules",
-      "analyzed_at": "2026-12-08T23:59:47+09:00"
+      "analyzed_at": "2026-12-11T13:08:57+09:00"
     },
     {
-      "id": "140120261202590904",
+      "id": "1299722",
       "time": "2026-12-07T10:00:00+09:00",
       "code": "7327",
       "company": "第四北越ＦＧ",
@@ -4015,10 +3983,10 @@
       ],
       "summary": "定例・補足的な開示。株価への影響は限定的とみられる。",
       "analyzed_by": "rules",
-      "analyzed_at": "2026-12-08T23:59:47+09:00"
+      "analyzed_at": "2026-12-11T13:08:57+09:00"
     },
     {
-      "id": "140120261204592235",
+      "id": "1299723",
       "time": "2026-12-07T10:00:00+09:00",
       "code": "8334",
       "company": "群馬銀",
@@ -4040,10 +4008,10 @@
       ],
       "summary": "定例・補足的な開示。株価への影響は限定的とみられる。",
       "analyzed_by": "rules",
-      "analyzed_at": "2026-12-08T23:59:47+09:00"
+      "analyzed_at": "2026-12-11T13:08:57+09:00"
     },
     {
-      "id": "140120261204592234",
+      "id": "1299715",
       "time": "2026-12-07T09:30:00+09:00",
       "code": "3825",
       "company": "ＲＥＭＩＸ",
@@ -4065,10 +4033,10 @@
       ],
       "summary": "定例・補足的な開示。株価への影響は限定的とみられる。",
       "analyzed_by": "rules",
-      "analyzed_at": "2026-12-08T23:59:47+09:00"
+      "analyzed_at": "2026-12-11T13:08:57+09:00"
     },
     {
-      "id": "140120261204592254",
+      "id": "1299716",
       "time": "2026-12-07T09:30:00+09:00",
       "code": "7173",
       "company": "東京きらぼしＦＧ",
@@ -4090,10 +4058,10 @@
       ],
       "summary": "主要株主・親会社の異動。支配構造の変化。",
       "analyzed_by": "rules",
-      "analyzed_at": "2026-12-08T23:59:47+09:00"
+      "analyzed_at": "2026-12-11T13:08:57+09:00"
     },
     {
-      "id": "140120261207592297",
+      "id": "1299711",
       "time": "2026-12-07T09:00:00+09:00",
       "code": "4888",
       "company": "Ｇ－ステラファーマ",
@@ -4117,10 +4085,10 @@
       ],
       "summary": "承認・治験等の進展。将来収益の期待材料。",
       "analyzed_by": "rules",
-      "analyzed_at": "2026-12-08T23:59:47+09:00"
+      "analyzed_at": "2026-12-11T13:08:57+09:00"
     },
     {
-      "id": "140120261207592290",
+      "id": "1299712",
       "time": "2026-12-07T08:53:00+09:00",
       "code": "7809",
       "company": "壽屋",
@@ -4142,7 +4110,7 @@
       ],
       "summary": "主要株主・親会社の異動。支配構造の変化。",
       "analyzed_by": "rules",
-      "analyzed_at": "2026-12-08T23:59:47+09:00"
+      "analyzed_at": "2026-12-11T13:08:57+09:00"
     },
     {
       "id": "140120261204591883",
@@ -4172,7 +4140,7 @@
       "analyzed_at": "2026-12-08T23:59:47+09:00"
     },
     {
-      "id": "140120261204591860",
+      "id": "1299714",
       "time": "2026-12-07T08:50:00+09:00",
       "code": "6522",
       "company": "Ｇ－アスタリスク",
@@ -4194,7 +4162,7 @@
       ],
       "summary": "定例・補足的な開示。株価への影響は限定的とみられる。",
       "analyzed_by": "rules",
-      "analyzed_at": "2026-12-08T23:59:47+09:00"
+      "analyzed_at": "2026-12-11T13:08:57+09:00"
     },
     {
       "id": "140120261207592310",
@@ -4247,7 +4215,7 @@
       "analyzed_at": "2026-12-08T23:59:47+09:00"
     },
     {
-      "id": "140120261206592282",
+      "id": "1299708",
       "time": "2026-12-07T08:30:00+09:00",
       "code": "4578",
       "company": "大塚ＨＤ",
@@ -4269,10 +4237,10 @@
       ],
       "summary": "定例・補足的な開示。株価への影響は限定的とみられる。",
       "analyzed_by": "rules",
-      "analyzed_at": "2026-12-08T23:59:47+09:00"
+      "analyzed_at": "2026-12-11T13:08:57+09:00"
     },
     {
-      "id": "140120261202590764",
+      "id": "1299709",
       "time": "2026-12-07T08:30:00+09:00",
       "code": "8331",
       "company": "千葉銀",
@@ -4294,10 +4262,10 @@
       ],
       "summary": "定例・補足的な開示。株価への影響は限定的とみられる。",
       "analyzed_by": "rules",
-      "analyzed_at": "2026-12-08T23:59:47+09:00"
+      "analyzed_at": "2026-12-11T13:08:57+09:00"
     },
     {
-      "id": "140120261201589730",
+      "id": "1299710",
       "time": "2026-12-07T08:30:00+09:00",
       "code": "8337",
       "company": "千葉興銀",
@@ -4319,10 +4287,10 @@
       ],
       "summary": "定例・補足的な開示。株価への影響は限定的とみられる。",
       "analyzed_by": "rules",
-      "analyzed_at": "2026-12-08T23:59:47+09:00"
+      "analyzed_at": "2026-12-11T13:08:57+09:00"
     },
     {
-      "id": "140120261207592287",
+      "id": "1299702",
       "time": "2026-12-07T08:00:00+09:00",
       "code": "672A",
       "company": "Ｐ－Ｇｉｎｚａ",
@@ -4344,10 +4312,10 @@
       ],
       "summary": "定例・補足的な開示。株価への影響は限定的とみられる。",
       "analyzed_by": "rules",
-      "analyzed_at": "2026-12-08T23:59:47+09:00"
+      "analyzed_at": "2026-12-11T13:08:57+09:00"
     },
     {
-      "id": "140120261207592288",
+      "id": "1299703",
       "time": "2026-12-07T08:00:00+09:00",
       "code": "672A",
       "company": "Ｐ－Ｇｉｎｚａ",
@@ -4369,10 +4337,10 @@
       ],
       "summary": "定例・補足的な開示。株価への影響は限定的とみられる。",
       "analyzed_by": "rules",
-      "analyzed_at": "2026-12-08T23:59:47+09:00"
+      "analyzed_at": "2026-12-11T13:08:57+09:00"
     },
     {
-      "id": "140120261207592289",
+      "id": "1299704",
       "time": "2026-12-07T08:00:00+09:00",
       "code": "672A",
       "company": "Ｐ－Ｇｉｎｚａ",
@@ -4394,10 +4362,10 @@
       ],
       "summary": "定例・補足的な開示。株価への影響は限定的とみられる。",
       "analyzed_by": "rules",
-      "analyzed_at": "2026-12-08T23:59:47+09:00"
+      "analyzed_at": "2026-12-11T13:08:57+09:00"
     },
     {
-      "id": "140120261207592291",
+      "id": "1299705",
       "time": "2026-12-07T08:00:00+09:00",
       "code": "672A",
       "company": "Ｐ－Ｇｉｎｚａ",
@@ -4419,7 +4387,7 @@
       ],
       "summary": "定例・補足的な開示。株価への影響は限定的とみられる。",
       "analyzed_by": "rules",
-      "analyzed_at": "2026-12-08T23:59:47+09:00"
+      "analyzed_at": "2026-12-11T13:08:57+09:00"
     },
     {
       "id": "9753869c8d441b89",

@@ -1,7 +1,61 @@
 {
-  "updated_at": "2026-12-29T11:30:19+09:00",
-  "count": 18,
+  "updated_at": "2026-12-29T11:32:20+09:00",
+  "count": 20,
   "items": [
+    {
+      "id": "140120261229504791",
+      "time": "2026-12-29T11:30:00+09:00",
+      "code": "20704",
+      "company": "Ｎ－三菱ＵＦＪ証ＨＤ",
+      "title": "上場ETN（発行者：三菱UFJ証券ホールディングス株式会社）に関する日々の開示事項",
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120261229504791.pdf",
+      "xbrl_url": "",
+      "exchange": "東証",
+      "markets": "",
+      "source": "scraper",
+      "category": "ETF・定例",
+      "score": 7,
+      "impact": "low",
+      "direction": "neutral",
+      "urgent": false,
+      "confidence": 65,
+      "is_correction": false,
+      "tags": [],
+      "reasons": [
+        "日々の開示事項"
+      ],
+      "summary": "ETF/ETNの定例開示。個別株の材料性は無い。",
+      "analyzed_by": "rules",
+      "analyzed_at": "2026-12-29T11:32:09+09:00"
+    },
+    {
+      "id": "140120261228504731",
+      "time": "2026-12-29T11:30:00+09:00",
+      "code": "3297",
+      "company": "東武住販",
+      "title": "当社株式の上場廃止のお知らせ",
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120261228504731.pdf",
+      "xbrl_url": "",
+      "exchange": "東証",
+      "markets": "",
+      "source": "scraper",
+      "category": "上場廃止・整理",
+      "score": 93,
+      "impact": "high",
+      "direction": "negative",
+      "urgent": true,
+      "confidence": 76,
+      "is_correction": false,
+      "tags": [
+        "上場廃止"
+      ],
+      "reasons": [
+        "上場廃止"
+      ],
+      "summary": "上場廃止・監理/整理。重大な下落リスク。",
+      "analyzed_by": "rules",
+      "analyzed_at": "2026-12-29T11:32:09+09:00"
+    },
     {
       "id": "140120261229504766",
       "time": "2026-12-29T11:10:00+09:00",
@@ -28,7 +82,7 @@
       ],
       "summary": "公開買付け(TOB/MBO)。買付価格次第で株価が大きく動く。",
       "analyzed_by": "rules",
-      "analyzed_at": "2026-12-29T11:30:03+09:00"
+      "analyzed_at": "2026-12-29T11:32:09+09:00"
     },
     {
       "id": "140120261228504630",
@@ -56,7 +110,7 @@
       ],
       "summary": "特別利益の計上。一時的な利益押し上げ要因。",
       "analyzed_by": "rules",
-      "analyzed_at": "2026-12-29T11:30:03+09:00"
+      "analyzed_at": "2026-12-29T11:32:09+09:00"
     },
     {
       "id": "140120261229504792",
@@ -82,7 +136,7 @@
       ],
       "summary": "定例・補足的な開示。株価への影響は限定的とみられる。",
       "analyzed_by": "rules",
-      "analyzed_at": "2026-12-29T11:30:03+09:00"
+      "analyzed_at": "2026-12-29T11:32:09+09:00"
     },
     {
       "id": "140120261229504788",
@@ -111,7 +165,7 @@
       ],
       "summary": "自己株式取得は需給改善・株主還元でポジティブ。",
       "analyzed_by": "rules",
-      "analyzed_at": "2026-12-29T11:30:03+09:00"
+      "analyzed_at": "2026-12-29T11:32:09+09:00"
     },
     {
       "id": "140120261229504786",
@@ -137,7 +191,7 @@
       ],
       "summary": "ETF/ETNの定例開示。個別株の材料性は無い。",
       "analyzed_by": "rules",
-      "analyzed_at": "2026-12-29T11:30:03+09:00"
+      "analyzed_at": "2026-12-29T11:32:09+09:00"
     },
     {
       "id": "140120261229504787",
@@ -163,7 +217,7 @@
       ],
       "summary": "ETF/ETNの定例開示。個別株の材料性は無い。",
       "analyzed_by": "rules",
-      "analyzed_at": "2026-12-29T11:30:03+09:00"
+      "analyzed_at": "2026-12-29T11:32:09+09:00"
     },
     {
       "id": "140120261229504781",
@@ -189,7 +243,7 @@
       ],
       "summary": "ETF/ETNの定例開示。個別株の材料性は無い。",
       "analyzed_by": "rules",
-      "analyzed_at": "2026-12-29T11:30:03+09:00"
+      "analyzed_at": "2026-12-29T11:32:09+09:00"
     },
     {
       "id": "140120261229504767",
@@ -218,7 +272,7 @@
       ],
       "summary": "自己株式取得は需給改善・株主還元でポジティブ。",
       "analyzed_by": "rules",
-      "analyzed_at": "2026-12-29T11:30:03+09:00"
+      "analyzed_at": "2026-12-29T11:32:09+09:00"
     },
     {
       "id": "140120261229504782",
@@ -244,7 +298,7 @@
       ],
       "summary": "決算発表。コンセンサス比で方向が決まる(本文要確認)。",
       "analyzed_by": "rules",
-      "analyzed_at": "2026-12-29T11:30:03+09:00",
+      "analyzed_at": "2026-12-29T11:32:09+09:00",
       "earnings": {
         "period": "2027年3月期",
         "figures": [],
@@ -275,7 +329,7 @@
       ],
       "summary": "決算発表。コンセンサス比で方向が決まる(本文要確認)。",
       "analyzed_by": "rules",
-      "analyzed_at": "2026-12-29T11:30:03+09:00",
+      "analyzed_at": "2026-12-29T11:32:09+09:00",
       "earnings": {
         "period": "2026年11月期",
         "figures": [
@@ -312,7 +366,7 @@
       ],
       "summary": "月次・速報。トレンド確認材料。",
       "analyzed_by": "rules",
-      "analyzed_at": "2026-12-29T11:30:03+09:00"
+      "analyzed_at": "2026-12-29T11:32:09+09:00"
     },
     {
       "id": "140120261228504265",
@@ -343,7 +397,7 @@
       ],
       "summary": "減配(120円→60円)。配当予想の修正。増減を本文で要確認。",
       "analyzed_by": "rules+pdf",
-      "analyzed_at": "2026-12-29T11:30:03+09:00",
+      "analyzed_at": "2026-12-29T11:32:09+09:00",
       "content_analysis": {
         "direction": "negative",
         "score_bonus": 4,
@@ -376,7 +430,7 @@
       ],
       "summary": "ETF/ETNの定例開示。個別株の材料性は無い。",
       "analyzed_by": "rules",
-      "analyzed_at": "2026-12-29T11:30:03+09:00"
+      "analyzed_at": "2026-12-29T11:32:09+09:00"
     },
     {
       "id": "140120261224502772",
@@ -402,7 +456,7 @@
       ],
       "summary": "定例・補足的な開示。株価への影響は限定的とみられる。",
       "analyzed_by": "rules",
-      "analyzed_at": "2026-12-29T11:30:03+09:00"
+      "analyzed_at": "2026-12-29T11:32:09+09:00"
     },
     {
       "id": "140120261229504758",
@@ -428,7 +482,7 @@
       ],
       "summary": "ETF/ETNの定例開示。個別株の材料性は無い。",
       "analyzed_by": "rules",
-      "analyzed_at": "2026-12-29T11:30:03+09:00"
+      "analyzed_at": "2026-12-29T11:32:09+09:00"
     },
     {
       "id": "140120261229504760",
@@ -454,7 +508,7 @@
       ],
       "summary": "ETF/ETNの定例開示。個別株の材料性は無い。",
       "analyzed_by": "rules",
-      "analyzed_at": "2026-12-29T11:30:03+09:00"
+      "analyzed_at": "2026-12-29T11:32:09+09:00"
     },
     {
       "id": "9753869c8d441b89",

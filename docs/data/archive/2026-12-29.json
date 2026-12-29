@@ -1,7 +1,45 @@
 {
-  "updated_at": "2026-12-29T08:59:11+09:00",
-  "count": 6,
+  "updated_at": "2026-12-29T09:01:18+09:00",
+  "count": 7,
   "items": [
+    {
+      "id": "140120261228504265",
+      "time": "2026-12-29T09:00:00+09:00",
+      "code": "9778",
+      "company": "昴",
+      "title": "（訂正・数値データ訂正） 「株式分割、株式分割に伴う定款の一部変更、配当予想の修正および株主優待制度の変更に関するお知らせ」の一部訂正について",
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120261228504265.pdf",
+      "xbrl_url": "https://www.release.tdnet.info/inbs/091220261228504265.zip",
+      "exchange": "東証",
+      "markets": "",
+      "source": "scraper",
+      "category": "配当",
+      "score": 54,
+      "impact": "medium",
+      "direction": "negative",
+      "urgent": false,
+      "confidence": 85,
+      "is_correction": true,
+      "tags": [
+        "株式分割",
+        "株主優待"
+      ],
+      "reasons": [
+        "配当予想の修正",
+        "減衰:一部訂正",
+        "本文:減配(120円→60円)"
+      ],
+      "summary": "減配(120円→60円)。配当予想の修正。増減を本文で要確認。",
+      "analyzed_by": "rules+pdf",
+      "analyzed_at": "2026-12-29T09:01:02+09:00",
+      "content_analysis": {
+        "direction": "negative",
+        "score_bonus": 4,
+        "note": "減配(120円→60円)",
+        "confidence": 85,
+        "source": "pdf"
+      }
+    },
     {
       "id": "140120261228504719",
       "time": "2026-12-29T08:50:00+09:00",
@@ -26,7 +64,7 @@
       ],
       "summary": "ETF/ETNの定例開示。個別株の材料性は無い。",
       "analyzed_by": "rules",
-      "analyzed_at": "2026-12-29T08:59:00+09:00"
+      "analyzed_at": "2026-12-29T09:01:02+09:00"
     },
     {
       "id": "140120261224502772",
@@ -51,7 +89,7 @@
       ],
       "summary": "定例・補足的な開示。株価への影響は限定的とみられる。",
       "analyzed_by": "rules",
-      "analyzed_at": "2026-12-29T08:59:00+09:00"
+      "analyzed_at": "2026-12-29T09:01:02+09:00"
     },
     {
       "id": "140120261229504758",
@@ -76,7 +114,7 @@
       ],
       "summary": "ETF/ETNの定例開示。個別株の材料性は無い。",
       "analyzed_by": "rules",
-      "analyzed_at": "2026-12-29T08:59:00+09:00"
+      "analyzed_at": "2026-12-29T09:01:02+09:00"
     },
     {
       "id": "140120261229504760",
@@ -101,7 +139,7 @@
       ],
       "summary": "ETF/ETNの定例開示。個別株の材料性は無い。",
       "analyzed_by": "rules",
-      "analyzed_at": "2026-12-29T08:59:00+09:00"
+      "analyzed_at": "2026-12-29T09:01:02+09:00"
     },
     {
       "id": "9753869c8d441b89",
